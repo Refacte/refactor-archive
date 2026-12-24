@@ -1,0 +1,20 @@
+{
+  "site": "https://refactor.press",
+  "version": 428,
+  "source_commit": "aa7b89497f6d6f4ca272a10e7d27955d8d4ce107",
+  "capture_tag": "snapshot-2026-12-24T084030Z-v428",
+  "captured_from_utc": "2026-12-24T08:40:30.046Z",
+  "captured_to_utc": "2026-12-24T08:40:49.048Z",
+  "captured_urls": 833,
+  "distinct_response_bodies": 787,
+  "sitemap_urls": 93,
+  "staged_files": 826,
+  "staged_bytes": 152652927,
+  "exact_live_matches": 726,
+  "normalized_html_matches": 100,
+  "parsed_json_responses": 108,
+  "verified_redirects": 34,
+  "capture_manifest_sha256": "bea23deba30cabe6c62f78e04aa67787e7fd45c13139cb847e7a913acb38394a",
+  "deployment_upload_gzip_sha256": "670c7f3ec20934faee48b1ce9015915ed92655549708f2eb5c03c25ed257260e",
+  "hosting_archive_sha256": "60714af8d186dc18936750cf699f9ed5490cc554383cbaf7cbd8d15ffea22071"
+}

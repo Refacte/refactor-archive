@@ -2,7 +2,19 @@
 
 Mathematical writing by Henry Shin at [refactor.press](https://refactor.press).
 
-The [November 25, 2026 capture of version 372](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-11-26T052657Z-v372) is available as an immutable release. Its versioned files are in [`snapshots/v372/`](snapshots/v372/). The original archive files documented below are the November 16 capture of version 287.
+## Full website snapshots
+
+| Capture date in California | Release | Archived files |
+| --- | --- | --- |
+| December 24, 2026 | [Version 428](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-24T084030Z-v428) | [Snapshot and viewer](snapshots/v428/) |
+| November 25, 2026 | [Version 372](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-11-26T052657Z-v372) | [Snapshot and viewer](snapshots/v372/) |
+| November 16, 2026 | [Version 287](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-11-17T005206Z-v287) | [Original file tree](site/) |
+
+Version 428 includes *What Is an Unplayed Move Worth?*, *How Long Can You Look Away?* and *The Idle Shuttle*, their downloads and interactive material. Its [verification and replay guide](snapshots/v428/README.md) accompanies the snapshot.
+
+For a single edition, download its named ZIP from the release. The repository’s main README serves as a directory. Each release tag preserves the repository and README as they stood at that release.
+
+## Original archive · version 287
 
 This snapshot preserves the published file tree of site version **287**, source commit **ee4cfe272f253e3d8beaf72caa9fd246bd7fb289**. The fresh capture ran from **2026-11-17T00:52:06.263Z** through **2026-11-17T00:52:22.460Z**, on **16 November 2026** in America/Los_Angeles.
 

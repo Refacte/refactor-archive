@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Which grid errors reach the thermometer? — Refactor</title><meta name="description" content="Give the center, edges, and corners three weights. Follow one temperature reading backward to find its sharp error bound on a square of nine cells, then carry the calculation to larger grids."><meta name="refactor-page-path" content="/refactors/heat-grid.html"><meta name="refactor-collection" content="refactor"><meta name="robots" content="index,follow"><meta name="theme-color" content="#08141b"><link rel="canonical" href="https://refactor.press/refactors/heat-grid"><meta property="og:title" content="Which grid errors reach the thermometer? — Refactor"><meta property="og:description" content="Give the center, edges, and corners three weights. Follow one temperature reading backward to find its sharp error bound on a square of nine cells, then carry the calculation to larger grids."><meta property="og:type" content="website"><meta property="og:url" content="https://refactor.press/refactors/heat-grid"><meta property="og:image" content="https://refactor.press/assets/brand/refactor-social.png?v=8be7135d0d95"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Refactor — changing what becomes elementary"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://refactor.press/assets/brand/refactor-social.png?v=8be7135d0d95"><link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png?v=8be7135d0d95"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=8be7135d0d95"><link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png?v=8be7135d0d95"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/personal.css"><link rel="stylesheet" href="/assets/interests.css"><link rel="stylesheet" href="/assets/expositions.css"><link rel="stylesheet" href="/assets/navy-metal.css"><link rel="stylesheet" href="/assets/calculi.css"><link rel="stylesheet" href="/assets/refactor.css"><script defer src="/assets/heat-grid.js"></script><script defer src="/assets/analytics.js" data-tensorgami-analytics="v1"></script></head><body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="masthead"><a class="brand" href="/" aria-label="Refactor home"><img class="brand-emblem" src="/assets/brand/refactor-mark.svg?v=8be7135d0d95" width="48" height="48" alt="Refactor monogram" fetchpriority="high">Refactor</a><nav class="nav" aria-label="Main navigation"><a href="/papers">Research</a><a href="/expositions" aria-current="true">Mathematics</a><a href="/essays">Essays</a><a href="/about">About</a></nav></header><main id="main"><header class="refactor-article-heading"><p class="eyebrow"><a href="/expositions">Mathematics</a> / Grid recurrences · Numerical analysis</p><h1>Which grid errors reach the thermometer?</h1><p class="lead">Give the center, edges, and corners three weights. Follow one temperature reading backward to find its sharp error bound on a square of nine cells, then carry the calculation to larger grids.</p><p class="byline">Henry Shin · November 27, 2026 · 14 min read</p><p class="reader-background"><strong>Begin with:</strong> Weighted averages, fractions, and geometric decay. The matrix form is derived from the grid update.</p><div class="text-links"><a href="/assets/refactor/heat-grid.md" download>Download reading text</a><a href="/expositions">All mathematics</a><a href="/expositions#heat-grid-roadmap">Recurrences and heat grids roadmap</a></div></header><div class="refactor-reading-layout"><aside class="refactor-reading-sidebar"><nav aria-label="Article contents"><a href="#choose-three-weights">Choose three weights and move them back one step</a><a href="#make-the-errors-add">Make the errors add up</a><a href="#where-77-over-16-comes-from">Where does 77/16 come from?</a><a href="#enlarge-the-grid">Enlarge the grid</a><a href="#related-reading">Related reading</a></nav><a href="/refactor">The Refactor approach</a></aside><article class="refactor-prose"><p class="opening">Give the center of a square grid a weight <em>c</em>, each of its four edge cells a weight <em>b</em>, and each corner a weight <em>k</em>. We want to know whether the center is warmer than its four neighbors on average. At the moment we take the reading, the weights are easy to choose. Can we choose three weights for the moment <em>before</em> it, so they predict exactly the same reading?</p>
+
+<h2 id="choose-three-weights">Choose three weights and move them back one step</h2>
+<p>Start with nine temperatures on a 3 × 3 square. At every tick a cell keeps half its old temperature and takes one eighth of the old temperature at each of its four neighbors, north, south, east, and west. The cells just outside the square stay at zero. All nine updates use the same old grid.</p>
+<p>Our thermometer subtracts the mean of the four edge cells from the center. Call its reading J. For a weighted sum to give J on any grid, its final weights must be c = 1, b = −1/4, and k = 0. A rotation or reflection preserves both the update and the reading. That suggests keeping one unknown per kind of cell when we move the reading backward. A weight always belongs to <em>one</em> cell of its kind.</p>
+<p>Imagine adding one degree at an old edge cell. Half a degree stays there. An eighth goes to the center, an eighth to each of two corners, and an eighth goes outside. If the new reading uses weights (c, b, k), the old edge cell therefore has weight c/8 + b/2 + k/4. Send a degree from the center and then from a corner to get the other two equations. Writing primes for weights one tick earlier gives</p>
+<div class="refactor-equation-lines"><p>c′ = c/2 + b/2,</p><p>b′ = c/8 + b/2 + k/4,</p><p>k′ = b/4 + k/2.</p></div>
+<p>Matching the effect of a unit at each kind of cell proves the rule for every temperature field, since the update and reading are linear. One backward step takes (1, −1/4, 0) to (3/8, 0, −1/16). Look at the middle entry. An old edge cell contributes 1/8 through the center and (1/2)(−1/4) through itself. Its two contributions cancel. An error at that cell one tick before the reading is invisible to the thermometer.</p>
+
+<h2 id="make-the-errors-add">Make the errors add up</h2>
+<p>Suppose we start with the exact grid. Each computed update is allowed to add an error between −ε and +ε at each cell. More precisely, apply the stated averaging rule to the <em>computed</em> old grid. Subtract that prediction from the computed new value at each cell to obtain its signed local error. The errors can take any combination of values in their intervals. We want a guarantee on the final reading relative to the exact discrete recurrence.</p>
+<p>An error at the last update is multiplied by a final weight. An error at the preceding update is multiplied by a weight one tick back. To make the reading as high as possible, put +ε where the weight is positive and −ε where it is negative. Zero weights can be left alone. The largest error after two updates is precisely</p>
+<div class="refactor-equation-lines"><p>(1 + 4 · 1/4)ε = 2ε from the last update,</p><p>(3/8 + 4 · 1/16)ε = (5/8)ε from the preceding update,</p><p>giving (21/8)ε in total.</p></div>
+<p>Reversing all the signs gives the other endpoint. This is what makes the bound sharp. We can describe an admissible run attaining it. For N updates, let (c<sub>j</sub>, b<sub>j</sub>, k<sub>j</sub>) be the weights j ticks back, starting with j = 0 at the reading. The same choice of signs at every cell and time gives the exact worst-case factor</p>
+<p class="refactor-equation">C<sub>N</sub> = ∑<sub>j=0</sub><sup>N−1</sup> (|c<sub>j</sub>| + 4|b<sub>j</sub>| + 4|k<sub>j</sub>|).</p>
+
+<h2 id="where-77-over-16-comes-from">Where does 77/16 come from?</h2>
+<p>How large can C<sub>N</sub> get if the grid runs all day? A signed sum is easier to calculate than a sum of absolute values. To convert one to the other, we only need the total magnitude of the negative entries. The three-weight recurrence gives the entire list of ticks at which a negative weight occurs.</p>
+<table class="heat-grid-proof-table"><caption>Backward weights per cell. The last column adds the magnitudes of all negative cells, with their multiplicities.</caption><thead><tr><th scope="col">Ticks back</th><th scope="col">Center</th><th scope="col">Edge</th><th scope="col">Corner</th><th scope="col">Negative mass</th></tr></thead><tbody>
+<tr><th scope="row">0</th><td>1</td><td>−1/4</td><td>0</td><td>1</td></tr>
+<tr><th scope="row">1</th><td>3/8</td><td>0</td><td>−1/16</td><td>1/4</td></tr>
+<tr><th scope="row">2</th><td>3/16</td><td>1/32</td><td>−1/32</td><td>1/8</td></tr>
+<tr><th scope="row">3</th><td>7/64</td><td>1/32</td><td>−1/128</td><td>1/32</td></tr>
+<tr><th scope="row">4</th><td>9/128</td><td>7/256</td><td>1/256</td><td>0</td></tr>
+</tbody></table>
+<p>At four ticks back all three weights are positive. Each earlier weight is a sum of these with nonnegative coefficients, so every remaining row stays positive. The total negative mass over all time is 1 + 1/4 + 1/8 + 1/32 = 45/32.</p>
+<p>To get the signed total, put a 1 at every interior cell, let the grid run without errors, and call the center value after j ticks h<sub>j</sub>. Reading this uniform starting grid with the weights j ticks back adds all the weights in row j. Equivalently, we can take the thermometer reading at tick j. The center’s next value is halfway between its present value and the mean of its neighbors, so that reading is twice the center’s loss in one tick.</p>
+<p class="refactor-equation">c<sub>j</sub> + 4b<sub>j</sub> + 4k<sub>j</sub> = 2(h<sub>j</sub> − h<sub>j+1</sub>).</p>
+<p>Add the rows through j = N − 1. All intermediate center values cancel, leaving 2(1 − h<sub>N</sub>). Heat leaks out of the boundary. Starting from ones, the largest entry after two ticks is the center at 15/16. By linearity and nonnegative weights, every further pair of ticks reduces the maximum by at least the same proportion. Thus h<sub>N</sub> tends to zero and the signed total tends to 2.</p>
+<p>Replacing a negative entry −a by its absolute value adds 2a. The least error factor that works for <em>every</em> run length is therefore</p>
+<p class="refactor-equation">sup<sub>N</sub> C<sub>N</sub> = 2 + 2 · (45/32) = <strong>77/16</strong>.</p>
+<p>Every finite C<sub>N</sub> is attained by the sign choice above. Those finite factors increase to 77/16, so any smaller uniform factor eventually fails. If ε = 0.01 °C, the error in the reading is at most 0.048125 °C, however long the run. A computed center excess of 0.060 °C certifies an excess of at least <strong>0.011875 °C</strong> in the exact grid. For a physical experiment, measurement error and the accuracy of the heat model would enter as separate inputs.</p>
+
+<h2 id="enlarge-the-grid">Enlarge the grid</h2>
+<p>Keep the thermometer at the center of a 5 × 5 square. The final reading still uses its four immediate neighbors. One tick earlier, though, an error two places due north can reach the northern neighbor. Its weight is (1/8)(−1/4) = −1/32. The same holds due south, east, and west. Those four cells sat outside the old 3 × 3 square. They add 4/32 to the one-tick-back absolute sum, changing the sharp two-update factor from 21/8 to <strong>11/4</strong>.</p>
+<p>Six weights now suffice by square symmetry. Measured from the center, representatives are (0,0), (1,0), (1,1), (2,0), (2,1), and (2,2). Their multiplicities are 1, 4, 4, 4, 8, and 4. Switch grid sizes in the calculation below and compare the two-update readings. Then move back a few more ticks and watch where negative weights survive.</p>
+<section class="refactor-demo heat-grid-demo" id="backward-weight-grid" aria-labelledby="heat-grid-demo-title">
+  <div class="demo-heading">
+    <h3 id="heat-grid-demo-title">Trace an error from the first update</h3>
+    <p>Choose a grid and a run length. Each cell shows how much a one-degree error made there during the first update changes the final center-to-neighbor reading.</p>
+  </div>
+  <div class="heat-grid-controls" data-heat-controls hidden>
+    <label>Interior grid
+      <select data-heat-size>
+        <option value="3" selected>3 × 3</option>
+        <option value="5">5 × 5</option>
+      </select>
+    </label>
+    <label>Number of updates
+      <select data-heat-steps>
+        <option>1</option><option selected>2</option><option>3</option><option>4</option>
+        <option>5</option><option>6</option><option>7</option><option>8</option>
+        <option>9</option><option>10</option><option>11</option><option>12</option>
+      </select>
+    </label>
+  </div>
+  <table class="heat-grid-table">
+    <caption data-heat-caption>First-update weights on the 3 × 3 grid after one backward step</caption>
+    <tbody data-heat-cells>
+      <tr><td class="heat-negative">−1/16</td><td>0</td><td class="heat-negative">−1/16</td></tr>
+      <tr><td>0</td><td class="heat-positive">3/8</td><td>0</td></tr>
+      <tr><td class="heat-negative">−1/16</td><td>0</td><td class="heat-negative">−1/16</td></tr>
+    </tbody>
+  </table>
+  <p class="heat-grid-note" data-heat-note>The four immediate neighbors have weight zero. An error made at any of them during the first update cancels in the final reading.</p>
+  <p class="demo-status" data-heat-result role="status" aria-atomic="true">If every local error is at most ε in magnitude, the first update can contribute at most (5/8)ε. Across both updates the sharp bound is (21/8)ε.</p>
+</section>
+
+
+<h3>Carry a reading backward on any grid</h3>
+<p>Write one forward update as x′ = Ax and the final reading as qᵀx, the sum of the cell values times their weights. We want an earlier weight vector w that gives the same reading for every x. The equation wᵀx = qᵀAx forces w = Aᵀq. Repeating this step gives w₀ = q and w<sub>j+1</sub> = Aᵀw<sub>j</sub>. This is the <em>discrete adjoint</em>. On our square, a cell sends and receives the same fractions, so the backward update uses the same stencil. For a directed update the transpose reverses which cell sends a coefficient to which.</p>
+<p>If the actual signed error at cell v and tick t is r<sub>t</sub>(v), its contribution to the final reading is w<sub>N−t</sub>(v) r<sub>t</sub>(v). Add over all cells and ticks for the exact error. If only bounds |r<sub>t</sub>(v)| ≤ ε<sub>t</sub>(v) are available, the sharp bound under those separate intervals is</p>
+<p class="refactor-equation">∑<sub>t=1</sub><sup>N</sup> ∑<sub>v</sub> |w<sub>N−t</sub>(v)| ε<sub>t</sub>(v).</p>
+<p>This formula works for any fixed linear update and any linear reading. For the common bound ε, each backward tick consists of applying the stencil once and adding the absolute cell weights to a running total. On an m × m square the direct calculation takes O(Nm²) arithmetic operations and two grids of O(m²) storage. Symmetry lets us store fewer weights when the update, boundary, and reading share it.</p>
+
+<h3>Check the longer run with exact fractions</h3>
+<p>The calculation below returns the finite-run factor and, once every backward weight is nonnegative, the sharp all-time factor for the same center reading. The signed total is still 2 on any finite odd square of side at least three. The center-loss identity is unchanged, and from every cell a path of at most (m + 1)/2 outward steps reaches the zero boundary. Following that path carries a positive fraction of the heat outside. Over repeated blocks of that many ticks, the remaining maximum tends to zero. If the code has yet to see a nonnegative row, it reports only the finite-run result.</p>
+<pre><code>from fractions import Fraction
+
+def heat_bounds(side, steps):
+    """Center contrast on an odd square with zero boundary."""
+    if not (side &gt;= 3 and side % 2 == 1 and steps &gt;= 1):
+        raise ValueError("use an odd side of at least 3 and a positive run length")
+    directions = [(1, 0), (-1, 0), (0, 1), (0, -1)]
+    middle = side // 2
+    weights = {(x, y): Fraction(0) for x in range(side) for y in range(side)}
+    weights[middle, middle] = Fraction(1)
+    for dx, dy in directions:
+        weights[middle + dx, middle + dy] = Fraction(-1, 4)
+
+    finite, negative = Fraction(0), Fraction(0)
+    uniform = None
+    for _ in range(steps):
+        finite += sum(abs(w) for w in weights.values())
+        negative += sum(max(0, -w) for w in weights.values())
+        if uniform is None and min(weights.values()) &gt;= 0:
+            uniform = 2 + 2 * negative
+        weights = {
+            (x, y): (4 * w + sum(weights.get((x + dx, y + dy), 0)
+                                  for dx, dy in directions)) / 8
+            for (x, y), w in weights.items()
+        }
+    return finite, uniform</code></pre>
+<p>On the 3 × 3 grid, <code>heat_bounds(3, 5)</code> reaches the positive row in the table and returns 77/16 as its second value. On the 5 × 5 grid the first nonnegative row is eleven ticks back. With <code>heat_bounds(5, 12)</code> the accumulated negative mass is 279162711/134217728, and the sharp uniform factor is <strong>413380439/67108864</strong>, about 6.15985. With ε = 0.01 °C the all-time allowance on twenty-five cells is about 0.06160 °C. Our earlier reading of +0.060 °C now needs more information to certify its sign. We can use the smaller factor for the actual run length, or tighten the local tolerance to 0.0097 °C, which suffices for every run length.</p>
+
+<p>How much extra error should we allow when we push the walls twice as far from the center? The change from a 31 × 31 grid to a 63 × 63 grid costs about 2.044ε. The companion follows the same backward weights through a spreading pulse and proves what that cost approaches. <a href="/refactors/heat-grid-size">What does doubling the distance to the wall cost?</a></p>
+
+<h2 id="related-reading">Related reading</h2>
+<p>In <a href="/refactors/hofstadter-g#how-close-is-the-shift">the Hofstadter G digit shift</a>, each occupied digit contributes a signed copy of a decaying Fibonacci quantity. Here each local error contributes a signed backward weight. The digit rules restrict which contributions can coexist. On the heat grid the errors can choose their signs separately, which lets us exhibit a run attaining the bound.</p>
+<p>Niles Pierce and Michael Giles develop adjoint weighting for errors in selected outputs of numerical PDE calculations, including pressure integrals. Their paper puts this nine-cell thermometer in the wider setting of goal-oriented error estimation. See <a href="https://people.maths.ox.ac.uk/gilesm/files/jcp04.prepress.pdf"><cite>Adjoint and defect error bounding and correction for functional estimates</cite> (2004)</a>.</p>
+<footer class="refactor-article-footer"><p>Henry Shin · Refactor</p><a href="/expositions">More mathematics →</a></footer></article></div></main><footer class="footer"><p>© 2026 Henry Shin · Refactor</p><div><a href="/papers">Research</a><a href="/expositions">Mathematics</a><a href="/essays">Essays</a><a href="/refactor">The approach</a><a href="/archive">Tensorgami archive</a><a href="/about#dated-snapshot">Dated snapshot</a><a href="/site-map">Site map</a><a href="/interests">Interests</a><a href="mailto:hkshin@gmail.com">Email</a><a href="/privacy">Privacy</a><a href="/license">Reuse</a></div></footer></div><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6ee4da62db144b6',t:'MTc5ODEwMTY0OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6ee4da62db144b6',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
