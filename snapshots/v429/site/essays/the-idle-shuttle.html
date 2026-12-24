@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Idle Shuttle — Refactor</title><meta name="description" content="Two games against Pluto AI lead to a scheduling problem. I could move the transport early. I could move the Templar early. What if I did both?"><meta name="refactor-page-path" content="/essays/the-idle-shuttle.html"><meta name="refactor-collection" content="refactor"><meta name="robots" content="index,follow"><meta name="theme-color" content="#08141b"><link rel="canonical" href="https://refactor.press/essays/the-idle-shuttle"><meta property="og:title" content="The Idle Shuttle — Refactor"><meta property="og:description" content="Two games against Pluto AI lead to a scheduling problem. I could move the transport early. I could move the Templar early. What if I did both?"><meta property="og:type" content="article"><meta property="og:url" content="https://refactor.press/essays/the-idle-shuttle"><meta property="og:image" content="https://refactor.press/assets/brand/refactor-social.png?v=8be7135d0d95"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Refactor — changing what becomes elementary"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://refactor.press/assets/brand/refactor-social.png?v=8be7135d0d95"><link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png?v=8be7135d0d95"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=8be7135d0d95"><link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png?v=8be7135d0d95"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/personal.css"><link rel="stylesheet" href="/assets/interests.css"><link rel="stylesheet" href="/assets/expositions.css"><link rel="stylesheet" href="/assets/navy-metal.css"><link rel="stylesheet" href="/assets/calculi.css"><link rel="stylesheet" href="/assets/refactor.css"><link rel="stylesheet" href="/assets/idle-shuttle.css"><script defer src="/assets/idle-shuttle.js"></script><script defer src="/assets/analytics.js" data-tensorgami-analytics="v1"></script></head><body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="masthead"><a class="brand" href="/" aria-label="Refactor home"><img class="brand-emblem" src="/assets/brand/refactor-mark.svg?v=8be7135d0d95" width="48" height="48" alt="Refactor monogram" fetchpriority="high">Refactor</a><nav class="nav" aria-label="Main navigation"><a href="/papers">Research</a><a href="/expositions">Mathematics</a><a href="/essays" aria-current="true">Essays</a><a href="/about">About</a></nav></header><main id="main">
+      <header class="page-heading essay-heading"><p class="eyebrow"><a href="/essays">Essays</a> / AI and expertise</p><h1>The Idle Shuttle</h1><p class="essay-deck">Two wins against Pluto AI, and a question about when to give the next order</p><p class="byline">Henry Shin · 21 min read · <time datetime="2026-12-24">December 24, 2026</time></p><div class="text-links essay-download-actions" role="group" aria-label="Download editions of The Idle Shuttle" data-essay-downloads="the-idle-shuttle"><span class="essay-download-label" aria-hidden="true">Download</span><a href="/assets/essays/the-idle-shuttle.28db197a6fefd77f.pdf" aria-label="Download PDF of The Idle Shuttle">PDF</a><a href="/assets/essays/the-idle-shuttle.032f954e6b7a653b.md" aria-label="Download text of The Idle Shuttle (.md)">Text (.md)</a></div></header>
+      <div class="essay-layout"><aside class="essay-sidebar"><nav aria-label="Essay contents"><h2>In this essay</h2><ol><li><a href="#the-return-flight">The return flight</a></li><li><a href="#how-far-did-the-attack-get">How far did the attack get?</a></li><li><a href="#the-last-ten-zerglings">The last ten Zerglings</a></li><li><a href="#a-change-of-one-frame">A change of one frame</a></li><li><a href="#who-gets-left-alone">Who gets left alone?</a></li><li><a href="#when-the-mail-comes-in-bursts">When the mail comes in bursts</a></li><li><a href="#a-one-line-change-to-the-problem">A one-line change to the problem</a></li><li><a href="#where-does-the-work-live">Where does the work live?</a></li><li><a href="#the-trip-back">The trip back</a></li><li><a href="#notes-and-sources">Notes and sources</a></li></ol></nav><a class="back-link" href="/essays">All essays</a></aside>
+        <div class="essay-main"><details class="mobile-contents"><summary>In this essay</summary><nav aria-label="Essay contents on small screens"><ol><li><a href="#the-return-flight">The return flight</a></li><li><a href="#how-far-did-the-attack-get">How far did the attack get?</a></li><li><a href="#the-last-ten-zerglings">The last ten Zerglings</a></li><li><a href="#a-change-of-one-frame">A change of one frame</a></li><li><a href="#who-gets-left-alone">Who gets left alone?</a></li><li><a href="#when-the-mail-comes-in-bursts">When the mail comes in bursts</a></li><li><a href="#a-one-line-change-to-the-problem">A one-line change to the problem</a></li><li><a href="#where-does-the-work-live">Where does the work live?</a></li><li><a href="#the-trip-back">The trip back</a></li><li><a href="#notes-and-sources">Notes and sources</a></li></ol></nav></details><article class="essay-body prose" aria-label="The Idle Shuttle"><!-- source-sha256:88ed6984117691f8b85380aaa65ac30553b6f59e596c259a1e003836b6db1aae -->
+<p class="opening">I sent an empty transport to a mineral line. The man I needed there walked.</p>
+<p>The screen showed ten hit points left. Six Zerglings had gone after him in the northwest corner of the map. The troops with him killed all six. A little over two minutes later he would kill twenty-three workers with a single spell.</p>
+<p>The transport got there first. In twenty-three successive samples, about a second apart, the replay reconstruction describes its activity as <code>PickupIdle</code>.</p>
+<p>I would have been sorry to see it put to work.</p>
+<h2 id="the-return-flight">The return flight</h2>
+
+
+<p>I won two games against Pluto AI on the same Fastest map in <em>StarCraft: Brood War</em>. I played Protoss under the name Refactor. Pluto played <a href="https://youtu.be/8bHGhJwq_Og">Terran in the first game</a> and <a href="https://youtu.be/-qwTP-SR5Js">Zerg in the second</a>.<sup id="cite-1-1"><a href="#note-1" role="doc-noteref" aria-label="Source 1">1</a></sup></p>
+<p>On this map a great many workers can mine almost on top of one another. A High Templar can cast a spell called Psionic Storm over a small patch of ground. The combination gives a little transport called a Shuttle a thoroughly disproportionate importance.</p>
+<p>In the first game I sent <a href="https://youtu.be/8bHGhJwq_Og?t=419">a Shuttle up the right edge</a> with a High Templar and a Dark Templar aboard. At 7:04 I ordered the Storm over the workers at the far end. At 7:05 I sent the Shuttle home.</p>
+<p>The first worker in that raid died seven frames <strong>after</strong> I had given the return order.</p>
+<p>Seventeen died to the High Templar and two to the Dark Templar. At 8:02 thirty of the thirty-two Terran fighting units I counted were in my half of the map. I had sixty-two workers to Pluto’s nineteen. There was still the matter of the thirty.</p>
+<p>I had the Shuttle back.</p>
+<p><a href="https://youtu.be/8bHGhJwq_Og?t=495">Look just to the right of my waiting troops</a>. The Shuttle there is the one that came back. At 8:20 it was carrying two High Templars and a Dragoon into the defense. Follow one of those Templars. A Storm costs 75 energy. The reconstruction gives him 69 aboard, 74 on the ground and 75 when I gave the order at 8:28. Five Marines and a Medic died to his Storm. He lived a little over two seconds after the order.<sup id="cite-2-1"><a href="#note-2" role="doc-noteref" aria-label="Source 2">2</a></sup></p>
+<p>If I had waited for him to be ready before sending him, I would have had to find the time for the flight somewhere else. A Templar can charge in transit. The clock for getting there and the clock for being able to act when he arrives run together.</p>
+<p>At 10:32 three Tanks already had orders to head back toward home. My <a href="https://youtu.be/8bHGhJwq_Og?t=633">next three Shuttles</a> caught the workers there. From 10:33 to 10:45 the Terran worker count fell from twenty-seven to nine. The order to turn back could arrive in time and the Tanks could still arrive too late.</p>
+<p>At 13:03 I lost a Templar near the middle of the map. I turned another Shuttle back, picked up a second Templar and sent him north. During the flight I put in nine production orders at home. I unloaded him at the Terran base and ordered a Storm. His last five kills brought the count to ten workers. Two frames later a Vulture killed him.</p>
+<p>For the first raid I could have counted the workers killed and missed the return flight entirely. It was the return flight that connected the attack to the defense.</p>
+<h2 id="how-far-did-the-attack-get">How far did the attack get?</h2>
+
+
+<p>I had a question about Pluto going into these games. Why would some of its troops stand still for so long when it had an army to attack with?</p>
+<p>In the second game, between 4:43 and 4:56, Zerglings killed nine of my workers at home.</p>
+<p>My first pair of Storms on the Zerg mineral line killed thirteen workers. By 13:10 Pluto had ninety-four workers to my eighty-five. I destroyed the starting Hatchery. At 13:44 Pluto still had eighty-six workers to my eighty-five.</p>
+<p>In the Terran game I had been able to go back to the same address. Here I had to follow the economy. I dropped Reavers, mobile artillery, at the western expansion and went back into the starting area. From 16:11 to 18:00 my forces killed forty-five workers, thirty-one of them with Reavers. There was still a mining operation along the northern edge.</p>
+<p>Meanwhile Pluto had brought up Guardians, flying siege units that could take apart my cannon line from a distance.</p>
+<p>I want to slow down one minute of this game. It is the minute I would show somebody who asked me what I enjoy about Fastest.</p>
+<p><a href="https://youtu.be/-qwTP-SR5Js?t=1124">At 18:44 the wounded Templar has three kills</a>. Keep that number in mind. At 19:02 I gave five Dragoons, two Archons and the wounded High Templar an order to advance and fight in the northwest. I gave none of the eight another order for just over a minute.</p>
+<p>At 19:09 one of the Archons finished off the Evolution Chamber. At 19:17 the same Archon finished off the Queen’s Nest. At 19:27 it finished off the Hive.</p>
+<p>The Templar got to the spot I had indicated and stood there. Between 19:11 and 20:03 his energy rose from 68 to 106. His shields recovered. Under the shields the display still showed ten hit points.</p>
+<p>At the southern front the Guardians destroyed twelve of my cannons and a Robotics Facility during that minute. I gave five other Templars orders to cast Storm there. Twelve Guardians went down, eight to the Templars, three to Dragoons and one to a cannon. I also put in twenty-eight orders to train Dragoons.<sup id="cite-3-1"><a href="#note-3" role="doc-noteref" aria-label="Source 3">3</a></sup></p>
+<p>At 19:37, seventy-seven of the ninety-seven Zerg fighters I counted were in my half of the map. None was within twenty build tiles of my starting point. There was a lot of my position I could lose before the workers mining at home came under fire.</p>
+<p>Some of Pluto’s troops, meanwhile, had scarcely moved at all.</p>
+<h2 id="the-last-ten-zerglings">The last ten Zerglings</h2>
+
+
+<p>At about 19:54 Pluto’s side issued a series of orders. It took less than three quarters of a second.</p>
+<div class="table-scroll payoff-table" role="region" aria-label="Three consecutive groups of orders" tabindex="0"><table>
+<thead>
+<tr>
+<th>Order</th>
+<th align="right">Recipients</th>
+<th align="right">Places on the middle list</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Advance and fight</td>
+<td align="right">34</td>
+<td align="right">1 through 34</td>
+</tr>
+<tr>
+<td>Hold position</td>
+<td align="right">76</td>
+<td align="right">1 through 76</td>
+</tr>
+<tr>
+<td>Right click on a friendly Larva</td>
+<td align="right">36</td>
+<td align="right">1 through 36</td>
+</tr>
+</tbody></table></div>
+<p>Read down the list of units told to hold. The other two lists begin at the top of that list and follow it name for name. The first thirty-four got all three instructions. Forty got only the middle one in this sequence.</p>
+<p>The same ten Zerglings came last, in the same order, in every large Stop or Hold sequence in the game. There were six. From 17:39 to 20:22 none of the ten got a movement or attack order. At the sampled positions none strayed so much as half a tile from where it started.</p>
+<p>Then another order to advance went out to thirty-four units. Four of the ten were numbers 31, 32, 33 and 34. In the next sample those four had the attack order. The other six were still holding. About two seconds later a different order, with a different list, reached all ten.<sup id="cite-4-1"><a href="#note-4" role="doc-noteref" aria-label="Source 4">4</a></sup></p>
+<p>I can imagine a reason to leave a Zergling somewhere. It can see. I have just made the same defense of my Shuttle. What I find hard to explain by terrain alone is why the dividing line ran between the fourth and fifth names on a list.</p>
+<p>One can make a precise argument for rotating the list. Suppose the same seventy-six units really do need the same update and I can reach thirty-four at a time. Three turns through a rotating list reach all seventy-six. Taking the first thirty-four every time can leave forty-two waiting forever.</p>
+<p>But reaching everyone is a peculiar ambition if the second instruction can undo the first. How long does the first one need?</p>
+<h2 id="a-change-of-one-frame">A change of one frame</h2>
+
+
+<p><a href="https://youtu.be/-qwTP-SR5Js?t=1198">Watch the eight units set out</a>. At 20:04 I sent them east toward the northern workers. I included an empty Shuttle in the same order. This was the transport at the beginning of the story.</p>
+<p>The Shuttle flew straight there. The Templar took the long way round on foot. At 20:14 the reconstruction shows thirty-two workers visible to me within five tiles of the point where I would cast. The Shuttle was seven and a half tiles from the point. The nearest other completed unit of mine was more than thirty-seven tiles away.</p>
+<p>The Shuttle waited over the mineral line. At each of those twenty-three observations marked <code>PickupIdle</code>, I had between twenty-seven and thirty-four workers in view near the target. I selected the Shuttle at 20:27. At 20:38 I selected the Templar.</p>
+<p><a href="https://youtu.be/-qwTP-SR5Js?t=1236">Watch the kill counter</a>. At 20:39 I ordered the Storm. Seven frames later three Mutalisks were ordered to attack him.</p>
+<p>The first twelve workers died together. Three frames later I told the Templar to move. Eleven more workers died to his Storm. The counter went from three to twenty-six. He died at 20:44.</p>
+<p>How soon could I have given that move order?</p>
+<p>I tried moving the order itself. In a replay simulator I took my first move after the Storm and shifted it earlier, leaving its destination alone. I kept the other play orders in the record, including the Mutalisks’ orders and my second move. I ran the position again for each possible delay from one frame to the thirty-seven I had actually allowed.<sup id="cite-5-1"><a href="#note-5" role="doc-noteref" aria-label="Source 5">5</a></sup></p>
+<div class="table-scroll payoff-table" role="region" aria-label="The effect of moving after the Storm order" tabindex="0"><table>
+<thead>
+<tr>
+<th>Delay after the Storm order</th>
+<th>Energy spent on Storm</th>
+<th align="right">Workers killed by this Templar in the attack</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>9 frames</td>
+<td>No</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>10 frames</td>
+<td>Yes</td>
+<td align="right">24</td>
+</tr>
+<tr>
+<td>37 frames, as played</td>
+<td>Yes</td>
+<td align="right">23</td>
+</tr>
+</tbody></table></div>
+<p>At nine frames and at ten, the move was accepted. At both instants the Templar’s current order still read <code>CastPsionicStorm</code>.</p>
+<p>At ten he had already paid for the spell.</p>
+<p>The extra worker is a small difference in a simulated fight. What interests me is how early I could release the caster. In the ten-frame trial I could send the Templar away <strong>a full second before the first worker died</strong>.</p>
+<p>The Terran game supplied the other end of the experiment. There I moved the order to <em>cast</em>. At frame 12,072 the simulator’s integer energy reading was 74. The simulator accepted the order. No spell came out. At 12,073 the readout still said 74. This time the order, also accepted, led to six kills. My actual order came twenty-two frames later, with a reading of 75, and also got six.</p>
+<p>The two experiments ask different questions. How early will the order take? How soon afterward can I replace it and keep the spell? The first worker’s death would have been an excellent sign the spell had taken effect. As a signal to give the next order it came late.</p>
+<h2 id="who-gets-left-alone">Who gets left alone?</h2>
+
+
+<p>It seemed I could send the Templar away after ten frames. What about the idle Shuttle?</p>
+<p>I went back to the moment I selected it, about twelve seconds before the Storm. This time I sent it away. I left the Templar’s orders alone. He killed twenty-three workers.</p>
+<p>I tried moving the Templar early instead. He killed twenty-four.</p>
+<p>Then I did both.</p>
+<div class="table-scroll payoff-table" role="region" aria-label="Shuttle departure and Templar movement together" tabindex="0"><table>
+<thead>
+<tr>
+<th>Workers killed by the Templar</th>
+<th align="right">Move after 37 frames</th>
+<th align="right">Move after 10 frames</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Shuttle stays</td>
+<td align="right">23</td>
+<td align="right">24</td>
+</tr>
+<tr>
+<td>Shuttle sent away</td>
+<td align="right">23</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>I could have tested each change separately, approved both and lost the spell.</p>
+<p>At the moment of the Storm order the Templar was in the same place with the same energy in all four trials. The same thirty-one workers were near the target. With the Shuttle there I could see all thirty-one. With it gone I could see none of them.</p>
+<p>How did I manage to hit them, then, in the bottom left corner of the table?</p>
+<p>The simulator had inherited my click.</p>
+<p>I had seen the mineral line earlier. I might well have chosen the same point from memory. The experiment spares me the trouble of choosing. It tells me what happened to a particular order after I took away a source of information I had when I gave it.</p>
+<p>With the Shuttle sent away and the Templar’s move left at thirty-seven frames, the spell took twenty frames to draw its energy. Moving at nineteen still spoiled it. Moving at twenty worked. The experiment changes more than sight, so I cannot say which change cost the extra ten frames. I can say that the answer to “When can I redirect the Templar?” depended on what I did with the Shuttle.<sup id="cite-5-2"><a href="#note-5" role="doc-noteref" aria-label="Source 5">5</a></sup></p>
+<p>Call a result <strong>secure</strong> once I can give the worker another job and keep that result. I have to say which result I mean, and what else I am counting on leaving in place. Keeping the spell is one promise. Keeping every kill is another.</p>
+<p>The calculation reminded me of a <a href="https://refactor.press/essays/what-is-an-unplayed-move-worth#the-other-unplayed-move">chess club with a lending library</a>. With the right to settle, a library card added one point to my score over a hundred games. Without that right it added seventy-two. The difference, seventy-one, was what I would miss if I priced the card only while I could still settle.</p>
+<p>Read the table across the two timings. Leaving the Shuttle in place buys me no extra kills at thirty-seven frames and twenty-four extra kills at ten. Count successful casts instead and the difference is one spell.</p>
+<p>At the club I could choose a new strategy after I lost the card. Here I had given the simulator the very order whose choice I wanted to understand. I can price the difference between those orders. What I would have found to do without the Shuttle is a harder question.</p>
+<p>Let me give each job a known time after which its result is secure, independent of what happens at the other desks. The Shuttle has just shown me what a considerable simplification that is.</p>
+<p>Suppose I have three AI workers. At the start of every minute I give two of them new assignments. Each assignment needs the next two minutes free from reassignment. If it gets them, it leaves a usable result. If I interrupt it, I lose the work. All results count equally.</p>
+<p>A job begun in minute one pays at the end of minute three if I leave its worker alone in minutes two and three. I can give that worker a new job in minute four.</p>
+<p>Here are two ways to run the office. I have written down the name of the worker I <strong>leave alone</strong> each minute. Repeat each line indefinitely.</p>
+<div class="table-scroll payoff-table" role="region" aria-label="Which worker each office leaves alone" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th align="center">1</th>
+<th align="center">2</th>
+<th align="center">3</th>
+<th align="center">4</th>
+<th align="center">5</th>
+<th align="center">6</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>First office</td>
+<td align="center">A</td>
+<td align="center">B</td>
+<td align="center">C</td>
+<td align="center">A</td>
+<td align="center">B</td>
+<td align="center">C</td>
+</tr>
+<tr>
+<td>Second office</td>
+<td align="center">A</td>
+<td align="center">A</td>
+<td align="center">B</td>
+<td align="center">B</td>
+<td align="center">C</td>
+<td align="center">C</td>
+</tr>
+</tbody></table></div>
+<p>In every six consecutive minutes, wherever you begin counting, each worker gets four assignments in either office. The first office never produces a result. In the second, after startup, three results come out every six minutes.</p>
+<p>Can anyone do better?</p>
+<p>Each minute I have exactly one worker I can leave alone. A result costs two such minutes on the same worker. Three in six is the limit in the long run.</p>
+<p>With <em>n</em> workers, exactly <em>k</em> new assignments to distinct workers every minute and <em>d</em> further uninterrupted minutes required, the best sustained rate is</p>
+<p><strong>min{ k, (n − k) / d } results per minute.</strong></p>
+<p>I can start only <em>k</em> jobs a minute. I can also leave only <em>n − k</em> workers alone, and every success uses up <em>d</em> of those worker-minutes. Whichever limit is lower, I can attain it.<sup id="cite-6-1"><a href="#note-6" role="doc-noteref" aria-label="Source 6">6</a></sup></p>
+<p>With twelve workers and a two-minute wait, I can get four results a minute by issuing four instructions a minute. If I insist on issuing eight, the best I can do is two.</p>
+<p>The word <em>insist</em> matters. Give me the <em>option</em> of sending eight and I can still send four.</p>
+<h2 id="when-the-mail-comes-in-bursts">When the mail comes in bursts</h2>
+
+
+<p>Perhaps I have very little choice about how much work comes in. At the start of each minute I open the mail. There can be anything from zero letters to as many letters as I have desks. I must put each new letter on a different desk immediately. The desks are interchangeable. I choose where the letters go. Nothing I do affects what comes in the mail.</p>
+<p>How much would it help to know tomorrow’s mail?</p>
+<p>Under these rules, <strong>nothing</strong>. Use the free desks first. A desk is free as soon as its result is secure. If I still need desks, I interrupt the youngest unfinished work first.</p>
+<p>This one rule gives me as many results by the end of each minute as I could have had with the whole future in view.<sup id="cite-7-1"><a href="#note-7" role="doc-noteref" aria-label="Source 7">7</a></sup></p>
+<p>Here is a proof. Start with an empty office. Pick a minute <em>i</em> and count how many of the assignments begun through <em>i</em> will ever finish. Since all take the same time, this is exactly the number finished by the end of minute <em>i + d</em>.</p>
+<p>Suppose I have already proved the claim for every earlier cutoff. If all the assignments begun in minute <em>i</em> survive, I can add the whole delivery to the best count through <em>i − 1</em>. That settles this case.</p>
+<p>Otherwise, circle the <strong>last</strong> minute <em>t</em> when I interrupted unfinished work that had begun by <em>i</em>. I lost at least one job from minute <em>i</em> itself, so <em>t</em> comes after <em>i</em>. It can be no later than <em>i + d</em>.</p>
+<p>Say that <em>c</em> letters arrived at <em>t</em>. Look at the <em>n − c</em> desks I left alone.</p>
+<p>Every one was occupied by unfinished work. Otherwise I could have used a free desk. Every one held work at least as old as the job I interrupted, since I discard the youngest first. Each of those jobs had therefore begun by <em>i</em>. And every one survived, by the choice of <em>t</em>.</p>
+<p>How far back could they have begun? At the earliest, <em>t − d</em>. Anything older would have been safe already.</p>
+<p>So I saved exactly <em>n − c</em> jobs begun from <em>t − d</em> through <em>i</em>. Nobody could save more from those minutes. Every one of them would need a desk left alone at <em>t</em>.</p>
+<p>For the jobs begun through <em>t − d − 1</em>, I already have the best possible count by induction. Add the two counts and I have the best possible total through <em>i</em>.</p>
+<p>I like the way the lost assignment supplies the proof. To explain why I could do no better, I can point to the minute I lost it and account for every desk in the room.</p>
+<p>One more thing falls out of the proof. Fix the mail for the whole week except for the size of one delivery. Let the surviving work finish after the last delivery. As I add letters to that one delivery, the best possible total can go up by one per letter, go flat, then go down by one per letter. It can skip one or more phases. <strong>It can never turn up again.</strong><sup id="cite-8-1"><a href="#note-8" role="doc-noteref" aria-label="Source 8">8</a></sup></p>
+<p>For instance, with eight desks and a two-minute wait, let the five deliveries be 1, 1, <em>k</em>, 1, 2. As <em>k</em> goes from zero to eight, the most I can get is</p>
+<p><strong>5, 6, 7, 8, 9, 10, 10, 9, 8.</strong></p>
+<p>The seventh letter in the middle delivery costs me a finished assignment. It crowds out one of the first two letters in minute three. Why can’t I make up the loss by finishing the seventh letter itself? The two arrivals in minute five leave room for just six successes from minutes three and four combined. I was already getting all six.</p>
+<h2 id="a-one-line-change-to-the-problem">A one-line change to the problem</h2>
+
+
+<p>There are two desks. I put A on one in minute one and B on the other in minute two. Both need two further minutes. In minute three I have to give one desk a new assignment. In minute four there will be either two arrivals or none. After that the mail stops.</p>
+<p>The new job in minute three will finish if the mail stops and be lost if both desks are cleared. That much is settled whichever desk I give it. I can compare just the earnings from A and B.</p>
+<p>Give every completed assignment a value of one dollar. Keeping A is optimal in either future. Now change a single entry in the accounts. Make B worth two dollars.</p>
+<p>If both desks will be cleared for new work in minute four, I should keep A. It will just make it. B cannot.</p>
+<p>If no work comes in minute four, I should keep B.</p>
+<p>Suppose the two futures are equally likely. Keeping A guarantees one dollar. Keeping B earns two half the time, again one on average. Tossing a coin of my own cannot improve on either. Knowing which future is coming earns me one or two, averaging a dollar and a half.</p>
+<p>Changing the value of one assignment has given a price to one bit of advance information. <em>Will both desks be needed next minute?</em></p>
+<p>How much of this example depends on the numbers I picked?</p>
+<p>Suppose I have at least two desks and every job needs the same <em>d</em> further minutes, with <em>d</em> at least two. I have a price list for all the minutes ahead. Every success from a given delivery earns the same positive amount, fixed by the minute it began. Allow any finite sequence of deliveries, including minutes with no mail.</p>
+<p><strong>A single rule working without a forecast can earn as much as perfect foresight on every delivery sequence if and only if the prices never rise.</strong></p>
+<p>Suppose the prices only fall or stay level. Take the price of the last delivery and pay it on every success. Now go back through the price list. Wherever the price dropped, pay the amount of the drop as a bonus on every success begun before the drop. This restores exactly the price of each job.</p>
+<p>Every bonus is paid on one of the counts I just proved I could maximize. I can collect the largest possible amount on every line of the account at once.</p>
+<p>Now let the price rise even once, between minutes <em>s</em> and <em>s + 1</em>. Begin with an empty office and send A and B in those two minutes. In minute <em>s + 2</em> send <em>n − 1</em> new letters. A and B both still need an undisturbed desk. At most one can have it.</p>
+<p>Either the mail stops there, or one last delivery fills every desk in minute <em>s + d + 1</em>. In the first future I want B, which pays more. In the second, A can finish just before the desks are cleared and B loses its last minute. The new letters from <em>s + 2</em> either all finish or all get swept away, whichever job I kept. The two futures look identical when I have to choose. Even a rule that puts B on top of A a minute earlier has already made the choice.</p>
+<p>Back at my two desks, what would I pay to get B’s result a minute sooner?</p>
+<p>If B can leave behind a usable result at the end of minute three, I keep B in either future. I get two dollars from the original pair. Before costs, the earlier result is worth a dollar to me. A perfect forecast under the old arrangement was worth fifty cents.</p>
+<p>I have made the forecast worthless by making a result easier to leave behind.</p>
+<h2 id="where-does-the-work-live">Where does the work live?</h2>
+
+
+<p>Take a mathematical errand. I have asked an assistant to find a small counterexample to a conjecture. Halfway through I think of a missing hypothesis.</p>
+<p>I can see a promising candidate on the screen. I can see a verification job running. I can also have a file containing the candidate, the precise statement it violates and a short independent check.</p>
+<p>Which of these can I keep if I now send the assistant off to investigate the stronger conjecture?</p>
+<p>If the calculation is still a child of the session I am about to cancel, I may kill it. If a separate service has accepted the job and I have its identifier, I may be able to collect the result an hour after dismissing the assistant. Even then, if I have overwritten the old statement with the new one, I may have lost the means of understanding what was checked.</p>
+<p>In the case of a counterexample there is an inexpensive precaution. Keep the witness. When I add the hypothesis, test the witness against <strong>that hypothesis</strong> first. A witness that passes it may settle the new question without another search. One that fails it shows me exactly what the qualification excludes.</p>
+<p>Now I can ask for something more useful than a progress report. <em>Give me the smallest thing you have found so far that would save your successor some work.</em></p>
+<p>The software that runs a team of agents can make the distinction quite literal. In Temporal, a workflow can start a second workflow and finish before the second one does. If I want the child to keep running, I have to arrange for it to survive the closing of its parent. I also have to wait for the record that it <strong>started</strong>. The record that I <strong>asked</strong> for it to start is a different entry in the history.<sup id="cite-9-1"><a href="#note-9" role="doc-noteref" aria-label="Source 9">9</a></sup></p>
+<p>There is a short interval in which the right answer to “Can I give you something else to do?” is “As soon as I get a receipt.”</p>
+<p>Even a perfect count of completed assignments can mislead me. Nicholas Carlini describes sixteen coding agents repeatedly coming up against the same failure while trying to build the Linux kernel. They could overwrite one another’s fixes. Compiling most files with GCC and varying the subset entrusted to the experimental compiler gave the agents different failures to investigate. Some pairs of files still failed only together.<sup id="cite-10-1"><a href="#note-10" role="doc-noteref" aria-label="Source 10">10</a></sup></p>
+<p>I would like to try a small experiment with a team doing mathematics. Save the state of a search at several points. At each point, give the original assistant a different problem. Hand what remains to a fresh assistant with a fixed budget. Can it recover the witness, check it against the right statement and decide what survives the extra hypothesis? Compare its work with starting from scratch. Repeat with the original assistant allowed to finish. Charge the time it took to prepare the handoff. Otherwise I could make a handoff look free by quietly doing all the work twice.</p>
+<p>Then repeat the test with two assistants. Suppose one assistant found the witness and another kept track of which hypotheses were in force. My new assistant might manage without the first by asking the second where to look. It might manage without the second by asking the first which version it had tested. Take both away. Can the successor still tell which conjecture is false?</p>
+<p>There is a way of spoiling this experiment that I now know quite well. Tell the successor which version the witness refutes and ask it to verify the arithmetic. I have just given it my click.</p>
+<p>That spoiled experiment has a use. Run it alongside each of the four trials. Give a fresh assistant the statement and the witness outright, with the same time allowance. In the original trial record separately whether the assistant identified the right statement, whether it verified the witness and how long it took. If the gap between the two trials grows when I dismiss both assistants, I have a place to look for the work I did in choosing the target.</p>
+<p>When did the work first become cheap to take over? When did I actually get the answer? Before I count the difference as time saved, I have one more question.</p>
+<p>Who else did I assume would still be there?</p>
+<h2 id="the-trip-back">The trip back</h2>
+
+
+<p>In <a href="https://refactor.press/essays/what-is-an-unplayed-move-worth">an earlier game against a human opponent</a> I left two ships at home for an order I never had to give. <a href="https://refactor.press/essays/how-long-can-you-look-away">Later</a> I wondered how long I could afford to look away.</p>
+<p>I went back to these two games to find out why some of Pluto’s troops had gone so long without a new order to move. I ended up looking at the stretches in which I had given very few orders to some of my own.</p>
+<p>In the first game I sent a Shuttle home before the first worker died. In the second I left one over the mineral line for a man who came on foot.</p>
+<p>I wanted the first Shuttle back. I thought I could spare the second, too.</p>
+<p>I could, if I was willing to leave the Templar alone a little longer.</p>
+<section class="essay-sources" role="doc-bibliography"><h2 id="notes-and-sources">Notes and sources</h2><ol>
+<li id="note-1">My replays of December 21 and 23, 2026, on <em>New Super Refactor Fastest 2vs2</em>, with two players. I identify the opponent as Pluto AI from the matches I arranged. The <a href="https://github.com/Refacte/pluto-replays">public replay files and viewing notes</a> give the other player the name <code>Opponent</code> and omit chat and personal details. The videos show both sides in observer mode. Their descriptions document the adjustments to local playback copies. The replays cannot certify a particular <a href="https://github.com/tscmoo/pluto">Pluto</a> build, configuration or the origin of every input. The first opponent left and the second was eliminated in the reconstruction. I used <a href="https://github.com/icza/screp">screp</a> for recorded commands and <a href="https://github.com/marianogappa/openbw-go">OpenBW-Go</a> for simulated positions, vision, deaths and attribution. A replay does not record what I noticed or what Pluto intended. Times use 42 milliseconds per frame and are rounded. Codex assisted with the replay analysis, simulations, literature search, mathematical arguments, checks and writing. <a href="#cite-1-1" role="doc-backlink" aria-label="Return to citation 1">↩</a></li>
+<li id="note-2">In the first game the Shuttle is 11008. The first Storm, return order and first worker death are at frames 10,087, 10,128 and 10,135. The defensive Templar is 19193. The later pickup used Shuttle 19341 and Templar 35613. The last five of his ten worker kills occur at 19,112, followed by his death at 19,114. The Terran counts include Marines, Vultures, tanks in either mode and Wraiths. The Zerg counts include Zerglings, Hydralisks, Mutalisks, Devourers, Scourge and Guardians. Head counts say little about the fighting strength of unlike units. <a href="#cite-2-1" role="doc-backlink" aria-label="Return to citation 2">↩</a></li>
+<li id="note-3">In game two the wounded Templar is 27044, the Archon 43802 and the empty Shuttle 18933. The interval between orders to the group runs from frames 27,201 to 28,652. The group’s final eastward order is at 28,674. The twenty-three observations are spaced 24 frames apart, from 28,968 to 29,496. Sight means visibility to my side in the reconstruction. The reconstructed health is about 9.04, which the game displays as 10. The Templar’s Storm, the first move and his death are at 29,501, 29,538 and 29,612. <a href="#cite-3-1" role="doc-backlink" aria-label="Return to citation 3">↩</a></li>
+<li id="note-4">I grouped identical consecutive single-unit orders to the same target within two frames of the first. The three runs begin at 28,426, 28,434 and 28,441. For the six Stop and Hold runs I allowed interleaved orders within that same span. Large means at least forty recipients. Of 212 single-unit attack-move runs, 55 reached exactly 34 and none exceeded it. The later split is visible at 29,112. The commands do not reveal a list of intended recipients. Neither a particular software limit nor the effect of a different policy on the result of the match follows from these observations. <a href="#cite-4-1" role="doc-backlink" aria-label="Return to citation 4">↩</a></li>
+<li id="note-5">Each trial in the first two timing sweeps retimes one command in a freshly decoded copy of the replay. Where needed, short selection changes address the same unit and restore the selection for the next recorded action. Some timings may be unavailable in a live client. I held subsequent orders fixed even when the world changed. This tests a local property of the simulator. Neither side had the opportunity to adapt. With the original Shuttle orders, delays 1–9 yielded no cast, 10–19 yielded 24 Drone kills and 20–37 yielded 23. The spell’s energy charge first appears at 29,511 and the earliest deaths at 29,535. The Terran trials cover 12,072 through 12,100. Both games have missing unit references in the reconstruction, ten and thirty respectively, including an opponent reference at 12,040. The results are conditional on the reconstructed states. Neither original replay was modified. For the two-by-two comparison I added a right click for the selected Shuttle at frame 29,220, sending it to (1550, 32). I chose this example after trying five destinations, which gave 22 to 24 kills with the recorded Templar move. Clicking the Shuttle’s own position reproduced the original counts. A diversion to (3000, 256) gave 22 kills with the recorded move and zero at ten frames. I checked delays of 10, 19, 20 and 37 frames for each of these two diversions and both controls. The public Zerg replay gave the same sixteen outcomes. The first large energy drop marks payment for the spell. <a href="#cite-5-1" role="doc-backlink" aria-label="Return to citation 5">↩</a> <a href="#cite-5-2" role="doc-backlink" aria-label="Return to citation 5">↩</a></li>
+<li id="note-6">Take positive integers <em>n</em> and <em>d</em> and an integer <em>k</em> between zero and <em>n</em>, inclusive. If <em>(d + 1)k ≤ n</em>, cycle through the workers, taking the next <em>k</em> each minute. No worker appears twice in any <em>d + 1</em> consecutive minutes. Otherwise divide the <em>n − k</em> workers left alone in the first minute into <em>d</em> groups of size at most <em>k</em>, allowing empty groups. Starting in minute two, visit one group each minute in cyclic order. Exchange all its members for the same number of workers from the previous minute’s <em>k</em>. Give the resulting <em>k</em> workers new assignments. Each worker moved into a group gets exactly <em>d</em> uninterrupted minutes before the group’s next visit. After startup this yields <em>n − k</em> results every <em>d</em> minutes. For a related example of frequent preemption in a stochastic model of information freshness, see <a href="https://user.eng.umd.edu/~ulukus/papers/journal/aoi-survey.pdf#page=7">Yates and colleagues, PDF p. 7</a>. <a href="#cite-6-1" role="doc-backlink" aria-label="Return to citation 6">↩</a></li>
+<li id="note-7">The rule is a specialization of classical interval scheduling. See <a href="https://ris.utwente.nl/ws/files/6685982/Faigle95note.pdf#page=4">Ulrich Faigle and Willem M. Nawijn, “Note on scheduling intervals on-line,” Theorem 3.1</a>. Represent each letter arriving in minute <em>s</em> by two intervals, a brief occupation from <em>s</em> to <em>s + ¼</em> and the work itself from <em>s + ½</em> to <em>s + d + 1/3</em>. Tied starts can be staggered slightly without changing any overlaps. The algorithm keeps the intervals that finish earliest. Every short interval therefore takes precedence over any earlier work still in progress, displacing the youngest work first. The long intervals can then start on the desks just released. Every office schedule completes all the short intervals in this representation, so their common count drops out of the comparison. The proof in the text gives the result directly, including optimality at every cutoff. <a href="#cite-7-1" role="doc-backlink" aria-label="Return to citation 7">↩</a></li>
+<li id="note-8">Write <em>c(i)</em> for the number of arrivals in minute <em>i</em>, zero after the last delivery. Let <em>X(i)</em> count eventual successes from the first <em>i</em> minutes under the rule, with <em>X(i) = 0</em> for <em>i ≤ 0</em>. The proof gives <em>X(i)</em> as the least of <em>X(i − 1) + c(i)</em> and all the numbers <em>X(t − d − 1) + n − c(t)</em> for <em>i &lt; t ≤ i + d</em>. Each bounds the count from above and one is attained. Expand recursively until only sums remain. A delivery size <em>k</em> can enter any one sum positively at most once, since the indices of <em>X</em> decrease. It can enter negatively at most once, since using <em>n − c(t)</em> takes the index back to <em>t − d − 1</em>, from which even a look ahead of <em>d</em> minutes cannot reach <em>t</em>. Thus the total is the minimum of affine functions of <em>k</em> with slopes drawn from 1, 0 and −1. It is concave and changes by at most one per step. Since the counts are integers, the successive differences can only be 1, 0 and −1, in that order, with any of the three possibly absent. <a href="#cite-8-1" role="doc-backlink" aria-label="Return to citation 8">↩</a></li>
+<li id="note-9">See Temporal’s <a href="https://docs.temporal.io/develop/python/workflows/child-workflows">record of the start</a> and <a href="https://docs.temporal.io/parent-close-policy">policies for closing a parent</a>. The default terminates the child. The policy called <em>Abandon</em> leaves it unaffected by the parent’s closure. A recorded start guarantees neither successful completion nor the continued validity of the question. For a second example, LangGraph can retain the writes of completed siblings while restarting an interrupted node at its beginning. See its documentation on <a href="https://docs.langchain.com/oss/python/langgraph/checkpointers#super-steps">completed writes</a>, <a href="https://docs.langchain.com/oss/python/langgraph/interrupts">resuming interrupted nodes</a> and <a href="https://docs.langchain.com/langsmith/double-texting">what the server can do when another message arrives</a>. In particular a user message need not cancel anything. The mathematical example counts actual replacements. <a href="#cite-9-1" role="doc-backlink" aria-label="Return to citation 9">↩</a></li>
+<li id="note-10">Nicholas Carlini, <a href="https://www.anthropic.com/research/building-c-compiler">“Building a C compiler with parallel Claudes,” under “Make parallelism easy”</a>. The proposed experiment with mathematical witnesses is a separate suggestion. <a href="#cite-10-1" role="doc-backlink" aria-label="Return to citation 10">↩</a></li>
+</ol></section>
+</article>
+          <section class="essay-related" aria-label="Related essays"><h2>Related essays</h2><div><h3><a href="/essays/how-long-can-you-look-away">How Long Can You Look Away?</a></h3><p>When can I leave an assistant to work on its own and still make full use of a reply?</p></div><div><h3><a href="/essays/what-is-an-unplayed-move-worth">What Is an Unplayed Move Worth?</a></h3><p>In an earlier game against a human opponent, I kept two ships at home for an order I never gave. What was that option worth?</p></div></section>
+          <footer class="essay-end"><p>Henry Shin</p><p><a href="/about">About the author</a> · <a href="mailto:hkshin@gmail.com">Correspondence</a></p><div class="text-links essay-download-actions" role="group" aria-label="Download editions of The Idle Shuttle" data-essay-downloads="the-idle-shuttle"><span class="essay-download-label" aria-hidden="true">Download</span><a href="/assets/essays/the-idle-shuttle.28db197a6fefd77f.pdf" aria-label="Download PDF of The Idle Shuttle">PDF</a><a href="/assets/essays/the-idle-shuttle.032f954e6b7a653b.md" aria-label="Download text of The Idle Shuttle (.md)">Text (.md)</a></div><a class="back-link" href="/essays">Back to essays</a></footer>
+        </div>
+      </div></main><footer class="footer"><p>© 2026 Henry Shin · Refactor</p><div><a href="/papers">Research</a><a href="/expositions">Mathematics</a><a href="/essays">Essays</a><a href="/refactor">The approach</a><a href="/archive">Tensorgami archive</a><a href="/about#dated-snapshot">Dated snapshot</a><a href="/site-map">Site map</a><a href="/interests">Interests</a><a href="mailto:hkshin@gmail.com">Email</a><a href="/privacy">Privacy</a><a href="/license">Reuse</a></div></footer></div></body></html>

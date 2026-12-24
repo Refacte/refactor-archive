@@ -1,0 +1,125 @@
+# Refactor — Henry Shin
+
+Refactor — changing what becomes elementary. Mathematical writing about inventing objects, operations, and viewpoints that expose a mechanism and make a difficult step explicit. The current collection includes original research, 9 mechanism calculi, 21 shorter worked examples, further notes, and essays. The essays ask what mathematical work makes possible, how it is judged, and how the capacity to understand and investigate is sustained. The research index connects original papers with readable case studies. Longer studies, research records, and dated editions are also preserved in the searchable Tensorgami archive.
+
+## Start here
+
+1. [Separate a recurrence](https://refactor.press/refactors/recurrence) — Find a quantity that updates on its own.
+2. [When a Description Becomes a Verdict](https://refactor.press/essays/when-a-description-becomes-a-verdict) — Ask what a description retains before allowing it to settle a judgment.
+3. [Cayley–Hamilton](https://refactor.press/refactors/cayley-hamilton) — Build a proof by exchanging walks and cycles.
+
+- [Mathematics index](https://refactor.press/expositions#start-here) — Search articles by subject or choose a reading path.
+- [Refactor — the approach](https://refactor.press/refactor) — What a refactor must construct and prove.
+- [Further constructions](https://refactor.press/calculi) — The current programme, with the operations and outputs of each construction.
+- [Refactor home](https://refactor.press/) — Featured essays, a worked Taiko case, and routes into the mathematics and wider writing.
+
+## Recurrences and heat grids
+
+[Read the path in order](https://refactor.press/expositions#recurrences-and-heat-grids) — Follow a Fibonacci pair backward, try a digit shift on a nested recurrence, then carry thermometer weights across a heat grid to measure its sharp error.
+
+1. [Find the quantity that moves on its own](https://refactor.press/refactors/recurrence)
+2. [What should you store when two modes merge?](https://refactor.press/refactors/when-two-modes-merge)
+3. [Compute Hofstadter G by shifting Fibonacci digits](https://refactor.press/refactors/hofstadter-g)
+4. [Which grid errors reach the thermometer?](https://refactor.press/refactors/heat-grid)
+5. [What does doubling the distance to the wall cost?](https://refactor.press/refactors/heat-grid-size)
+6. [When a heat pulse switches color](https://refactor.press/refactors/heat-grid-checkerboard)
+7. [When a shrinking hold gives linear error growth](https://refactor.press/refactors/shrinking-hold)
+8. [What remains after the linear error?](https://refactor.press/refactors/shrinking-hold-remainder)
+9. [How quickly does the residual doubling cost settle?](https://refactor.press/refactors/residual-doubling-rate)
+10. [Where did the 0.49 percentage points go?](https://refactor.press/refactors/line-grid-crossing-gap)
+11. [How much of the last hundredth comes from sampling?](https://refactor.press/refactors/line-grid-sampling-test)
+12. [Why did the sampling share rise from 0.45% to 0.83%?](https://refactor.press/refactors/line-grid-sampling-share-bound)
+
+## Research
+
+- [Research](https://refactor.press/papers) — Original papers, explanations, source editions, publication status and corrections.
+- [The Taiko obstruction](https://refactor.press/papers/taiko-girth-obstruction) — A group-ring construction becomes a finite incidence problem. The required constraints cannot hold together.
+
+## Further constructions
+
+- [A matrix identity by cycle exchange](https://refactor.press/refactors/cayley-hamilton) — Invent a walk with reserved cycles, then exchange the first cycle that obstructs a simple disjoint walk. Output: A term-by-term cancellation proof of Cayley–Hamilton, and a finite description of the surviving shorter walks.
+- [Remove the tree, retain the circuits](https://refactor.press/calculi/tree-gauge) — Choose a root, propagate coordinate changes along a spanning tree, and read the remaining circuit products. Output: A constructive normal form with the residual conjugation made explicit.
+- [Make a hidden cubic appear](https://refactor.press/calculi/hidden-cubic) — Measure a solved equation's error, eliminate it, and test every possible correction to a motion. Output: An exact continuation criterion, the cubic obstruction, and a reusable graph-elimination rule.
+- [Classify compatible couplings](https://refactor.press/calculi/coupled-operators) — Describe an invariant complement as a graph, classify the shared-coordinate couplings, and derive reusable correction formulas. Output: Complete class parameters, equivalence and obstruction certificates, and a stronger criterion for simultaneous splitting.
+- [Construct every tensor chain](https://refactor.press/calculi/tensor-chains) — Derive a backward move from local cancellation and degree, solve for chain starts, and construct the change of basis. Output: A chain basis and Jordan block sizes for a Kronecker sum, with ranks of all powers, in characteristic zero.
+- [Cancel the unwanted edge sets](https://refactor.press/calculi/broken-circuits) — Choose the least available edge and pair terms by an involution that reverses their signs. Output: Whitney’s broken-circuit formula, a reduced chromatic polynomial, and the first coefficients as counts of edges and triangles.
+- [Split a cyclic tuple into motion and remainder](https://refactor.press/calculi/cyclic-bar) — Separate the total sum from the remaining labels and calculate the face rules in those coordinates. Output: An explicit calculus inside a higher-algebraic construction, with its external identifications kept visible.
+- [Calculate the missing components](https://refactor.press/calculi/transporter) — Traverse the two-sided graph, retain both word labels, and calculate the intersection group attached to each component. Output: Double cosets, their intersection groups, and membership witnesses from the same finite input.
+- [Eliminate one integration variable](https://refactor.press/calculi/period-elimination) — Integrate a selected edge parameter, then track the rational or logarithmic expression left behind. Output: Exact rational and logarithmic elimination steps, with convergence assumptions and independence of the chosen affine chart.
+
+## Short worked articles
+
+- [Find the quantity that moves on its own](https://refactor.press/refactors/recurrence) — Derive two weighted differences that move independently. Multiply them to recognize consecutive Fibonacci numbers and recover their steps back to the beginning.
+- [What should you store when two modes merge?](https://refactor.press/refactors/when-two-modes-merge) — A formula returns zero for a term that equals two. Trace the error to the choice of coordinates and build an update that works through a double root.
+- [Compute Hofstadter G by shifting Fibonacci digits](https://refactor.press/refactors/hofstadter-g) — Follow a nested lookup until Fibonacci numbers suggest how to write its input. A carry proves the digit rule, and the smallest occupied place controls the error of a linear estimate.
+- [Which grid errors reach the thermometer?](https://refactor.press/refactors/heat-grid) — Give the center, edges, and corners three weights. Follow one temperature reading backward to find its sharp error bound on a square of nine cells, then carry the calculation to larger grids.
+- [What does doubling the distance to the wall cost?](https://refactor.press/refactors/heat-grid-size) — Doubling the distance from the center to the wall adds about 2.04 times the local error tolerance to the worst-case thermometer error on a large square. The change in a single heat pulse explains the logarithm.
+- [When a heat pulse switches color](https://refactor.press/refactors/heat-grid-checkerboard) — Remove the holding step from a heat grid and the thermometer error grows like the square of the wall distance. Follow the two checkerboard colors to prove the exact law, then recover the logarithmic doubling cost in higher dimensions when holding returns.
+- [When a shrinking hold gives linear error growth](https://refactor.press/refactors/shrinking-hold) — Set h = 1/d, where d is the distance to a wall. The sharp thermometer error then grows linearly in d. Follow the checkerboard color and the smooth pulse to see why quadratic and logarithmic growth have different thresholds.
+- [What remains after the linear error?](https://refactor.press/refactors/shrinking-hold-remainder) — Count the backward weights whose signs disagree with the checkerboard. Twice their combined magnitude reveals a logarithmic correction to the linear error and a definite extra cost each time the wall distance doubles.
+- [How quickly does the residual doubling cost settle?](https://refactor.press/refactors/residual-doubling-rate) — Follow the same smooth-pulse amplitude on a grid and on one twice as wide. Its later crossing on the larger grid explains why the residual doubling cost falls short of its limit by a fraction of about 1/log d.
+- [Where did the 0.49 percentage points go?](https://refactor.press/refactors/line-grid-crossing-gap) — At wall distance 1,024, the pulse model misses the measured shortfall by 0.49 percentage points. Recover the largest share from one thermometer tick, then prove how fast the discrepancy shrinks as the walls recede.
+- [How much of the last hundredth comes from sampling?](https://refactor.press/refactors/line-grid-sampling-test) — Lattice sampling accounts for 0.45% of the remaining discrepancy when a line heat grid doubles from 1,024 to 2,048. Keep the Gaussian pulses fixed to measure that share, then recover the missing shape from one tick.
+- [Why did the sampling share rise from 0.45% to 0.83%?](https://refactor.press/refactors/line-grid-sampling-share-bound) — The lattice sampling change gets smaller, yet its share rises from 0.45% to 0.83% because the total Gaussian-to-grid gap shrinks faster. Following a moving sign change proves the share tends to zero.
+- [A determinant that counts trees](https://refactor.press/refactors/graph-calculation) — Build the incidence matrix and watch its minors select exactly the spanning trees.
+- [A subgroup becomes a machine](https://refactor.press/refactors/words-to-machine) — Turn generators into loops, fold their shared moves, and read membership and intersections from paths.
+- [Build a commutator from two matchings](https://refactor.press/refactors/build-a-commutator) — Turn a group equation into a balance of red and blue edges. Recover a commutator and find the fewest swaps needed in its first, involutive factor.
+- [When one swap becomes three](https://refactor.press/refactors/one-swap-becomes-three) — Build a second six-point set from perfect matchings and recover the original points. One swap becomes three, giving an outer automorphism of S₆.
+- [From one shared point to a factorial bound](https://refactor.press/refactors/bochert-bound) — Force two supports to meet in a single point, read off a 3-cycle, and count the possible images of a base.
+- [Splice a signed cycle](https://refactor.press/refactors/splice-a-signed-cycle) — Turn a signed commutator equation into two marked matchings. Splice the relabeling into a single negative cycle and get a shortest first factor.
+- [Make first order exact](https://refactor.press/refactors/first-order) — Choose an arithmetic in which first-order change is exact, then restore the next term to expose a lifting obstruction.
+- [How far can a change of coordinates go?](https://refactor.press/refactors/coordinate-repair) — Derive the available corrections, prove when they give an exact coordinate, and locate the first failure in prime characteristic.
+- [Which root expressions can radicals recover?](https://refactor.press/refactors/which-root-expressions-can-radicals-recover) — For a generic polynomial of degree five or higher, classify the rational functions of its labeled roots that radicals can recover from its coefficients. A commutator on five labels and a monomial search give the two terms in the answer.
+
+## Selected expositions and working notes
+
+- [The library](https://refactor.press/expositions) — Current standalone mechanism calculi and further working notes. Older framework volumes are in the separate archive.
+- [When a Formal Logarithm Fails](https://refactor.press/notes/when-a-formal-logarithm-fails) — Change coordinates one degree at a time: a quadratic repair succeeds, but a cubic obstruction remains in characteristic three. A filtered complex identifies the precise failure.
+- [Divisibility of Separated Polynomials](https://refactor.press/notes/separated-polynomial-divisibility) — A free-module expansion and a diagonal remainder calculation expose when divisibility of polynomial differences forces composition through a common polynomial.
+- [IBM Ponder This July 2010](https://refactor.press/notes/ibm-ponder-this-2010) — Collect algebraic conjugates into an integer trace recurrence, then use a companion matrix to turn the rounding question into finite modular arithmetic.
+- [A Weighting Argument for Pointwise Convergence to Convergence in Measure](https://refactor.press/notes/pointwise-weighting-convergence-in-measure) — Choose a positive measurable weight that changes the scale at each point, turning almost-everywhere convergence into convergence in measure for the weighted sequence.
+- [Extracting the First Prime Greater than m](https://refactor.press/notes/extracting-first-prime) — Build a finite arithmetic selector for the first prime above a bound, using factorial congruences, greatest common divisors, and valuations.
+
+## Essays
+
+- [Essays](https://refactor.press/essays) — Understanding, explanation, authority, and the conditions of inquiry.
+
+### Featured essays
+- [Continuity as Organized Discrete Data](https://refactor.press/essays/continuity-as-organized-discrete-data) — Every row eventually becomes zero. The diagonal stays one. How far along a row must we go before the next calculation can trust its answer? Follow that question from rational approximations to a finite-element solve.
+- [Abstraction is no refuge from AI](https://refactor.press/essays/ai-research-and-reliable-numerical-computation) — A grid transfer can preserve the total while erasing the information needed for a local measurement. As detailed calculations get cheaper, what should we save? Brualdi asks what a record determines. Zeilberger asks what a computer should search for. OpenAI supplied the missing bound in the Deligne–Drinfeld conjecture. Where might a mathematician and an agent do better than two agents?
+- [Purity, Prestige, and Pettiness](https://refactor.press/essays/purity-prestige-and-pettiness) — A critical essay and 126-work annotated collection on pure mathematicians’ snobbery, the devaluation of computation, and the conversion of intellectual taste into institutional power.
+- [126 annotated works](https://refactor.press/collections/purity-prestige-and-pettiness) — Sources and annotations accompanying Purity, Prestige, and Pettiness.
+
+### Other essays
+- [Mathematical Life in the Age of AI](https://refactor.press/essays/mathematical-life-in-the-age-of-ai) — How people acquire the means to understand and pursue mathematics, and how AI changes the responsibilities of institutions that cultivate and judge those capacities.
+- [When Accountability Stops Being Reciprocal](https://refactor.press/essays/when-accountability-stops-being-reciprocal) — How accusations acquire institutional force, why scrutiny can become costly, and what makes consequential judgments open to challenge and correction.
+- [The Performance of Depth](https://refactor.press/essays/the-performance-of-depth) — A grant can help create the record later used to justify awarding it. What can that record tell us about the original applicants? A look at credentials, prestige and the incentives behind an assessment.
+- [What a New Proof Makes Possible](https://refactor.press/essays/what-a-new-proof-makes-possible) — How new proofs of familiar theorems expose mechanisms, improve estimates, and connect mathematical subjects. Comparing the arguments reveals why their constructions work, where they generalize, and what further questions they open.
+- [When a Description Becomes a Verdict](https://refactor.press/essays/when-a-description-becomes-a-verdict) — How to test whether a description retains what a conclusion needs, through eigenvalues, naturality, and the scope of judgment.
+- [The Authority of a Vision](https://refactor.press/essays/the-authority-of-a-vision) — How learned competence, extraordinary knowledge, and collective hope become claims to command in Villeneuve’s Dune.
+- [What Sustains Mathematical Expertise](https://refactor.press/essays/what-sustains-mathematical-expertise) — How the value of mathematical understanding connects to paid expertise, and what arrangements can sustain the independent capabilities on which mathematical life depends.
+- [The Direction of the Arrows](https://refactor.press/essays/the-direction-of-the-arrows) — In one benchmark, a learned solver pays for itself sooner on the problems where its error is greatest. What must survive a change of method for the comparison to mean anything? The same question takes us through proofs in probability and algebra.
+- [What the checker can see](https://refactor.press/essays/what-the-checker-can-see) — A pairing of paths and a dye transfer show how choosing what to search and what to check can become the decisive work in AI-assisted mathematics.
+- [What Is an Unplayed Move Worth?](https://refactor.press/essays/what-is-an-unplayed-move-worth) — A StarCraft replay and a chess opening lead to a four-way test of what a mathematician contributes, both alongside an AI service and as an alternative to it.
+- [How Long Can You Look Away?](https://refactor.press/essays/how-long-can-you-look-away) — Two plans make equally good use of a timely reply on average. Only one lets the mathematician finish a proof in peace. Finite geometry explains the difference.
+- [The Idle Shuttle](https://refactor.press/essays/the-idle-shuttle) — Two games against Pluto AI lead to a scheduling problem. I could move the transport early. I could move the Templar early. What if I did both?
+
+## Investigations
+
+- [Algebraic K-theory in the public record](https://refactor.press/essays/algebraic-k-theory-record) — Two journal ruptures, firsthand accounts of blocked work and pressure, and the record of how mathematicians corrected errors and restored credit.
+
+## Tensorgami archive — earlier work
+
+- [Search the Tensorgami archive](https://refactor.press/archive) — Earlier studies, research records and fixed editions, with their historical context and version details.
+- [Research records in the archive](https://refactor.press/archive?kind=papers) — Original scholarly status, versions, citations and corrections are retained.
+- [Dated editions](https://refactor.press/editions) — Preserved site snapshots and original source downloads.
+- [Earlier reading paths](https://refactor.press/mechanisms) — Maintained guide to the retained studies, with current companions and later essay comparisons.
+- [Archive sitemap](https://refactor.press/sitemap-archive.xml)
+
+## Author, interests, and sources
+
+- [About Henry Shin](https://refactor.press/about)
+- [Interests](https://refactor.press/interests) — Cube patterns and games.
+- [Site map](https://refactor.press/site-map) — The current programme and the earlier collection.
+- [Supplementary sources](https://refactor.press/verification)
+- [Correspondence](mailto:hkshin@gmail.com)
