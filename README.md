@@ -4,7 +4,7 @@ Mathematical writing by Henry Shin at [refactor.press](https://refactor.press).
 
 ## Mathematical credit and professional judgment
 
-[The December 27 reading guide](snapshots/v434/README.md) links to the three new essays, four revised essays, the interactive tree demonstration and the reproducible comparison of the Kourovka Notebook. The four checking credits in that comparison belong to three people.
+[The December 27 reading guide](snapshots/v435/README.md) links to the three new essays, four revised essays, the interactive tree demonstration and the reproducible comparison of the Kourovka Notebook. The four confirmation credits in that comparison belong to three people. See the [original publication](snapshots/v434/README.md) for the earlier synopsis and the [edition directory](https://refactor.press/editions) for the current articles.
 
 For *Only a Proxy*, choose the [fifth edition](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-e89637e3e850) or an earlier edition. [First](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-af63593ef3cf) · [Second](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-2019472ea518) · [Third](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-9f9f20f95122) · [Fourth](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-46c7b919f75e).
 
@@ -14,11 +14,14 @@ For *Only a Proxy*, choose the [fifth edition](https://github.com/Refacte/refact
 
 | Capture date in California | Release | Archived files |
 | --- | --- | --- |
+| December 27, 2026 | [Version 435](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-27T190423Z-v435) | [Snapshot and viewer](snapshots/v435/) |
 | December 27, 2026 | [Version 434](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-27T185057Z-v434) | [Snapshot and viewer](snapshots/v434/) |
 | December 24, 2026 | [Version 429](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-24T095922Z-v429) | [Snapshot and viewer](snapshots/v429/) |
 | December 24, 2026 | [Version 428](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-24T084030Z-v428) | [Snapshot and viewer](snapshots/v428/) |
 | November 25, 2026 | [Version 372](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-11-26T052657Z-v372) | [Snapshot and viewer](snapshots/v372/) |
 | November 16, 2026 | [Version 287](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-11-17T005206Z-v287) | [Original file tree](site/) |
+
+Version 435 includes the revised navigation and edition directory, the summary correction and the expanded tree demonstration. [Read the guide](snapshots/v435/README.md).
 
 Version 434 preserves the December 27 publication with 898 public files and 905 captured responses. [Read the guide](snapshots/v434/README.md).
 
