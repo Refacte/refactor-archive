@@ -2,20 +2,33 @@
 
 Mathematical writing by Henry Shin at [refactor.press](https://refactor.press).
 
+## Mathematical credit and professional judgment
+
+[The December 27 reading guide](snapshots/v434/README.md) links to the three new essays, four revised essays, the interactive tree demonstration and the reproducible comparison of the Kourovka Notebook. The four checking credits in that comparison belong to three people.
+
+For *Only a Proxy*, choose the [fifth edition](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-e89637e3e850) or an earlier edition. [First](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-af63593ef3cf) · [Second](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-2019472ea518) · [Third](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-9f9f20f95122) · [Fourth](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-46c7b919f75e).
+
+[Earlier individual releases](https://github.com/Refacte/refactor-archive/releases) include the essays on numerical research, continuity, the library card and the idle shuttle.
+
 ## Full website snapshots
 
 | Capture date in California | Release | Archived files |
 | --- | --- | --- |
+| December 27, 2026 | [Version 434](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-27T185057Z-v434) | [Snapshot and viewer](snapshots/v434/) |
 | December 24, 2026 | [Version 429](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-24T095922Z-v429) | [Snapshot and viewer](snapshots/v429/) |
 | December 24, 2026 | [Version 428](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-24T084030Z-v428) | [Snapshot and viewer](snapshots/v428/) |
 | November 25, 2026 | [Version 372](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-11-26T052657Z-v372) | [Snapshot and viewer](snapshots/v372/) |
 | November 16, 2026 | [Version 287](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-11-17T005206Z-v287) | [Original file tree](site/) |
+
+Version 434 preserves the December 27 publication with 898 public files and 905 captured responses. [Read the guide](snapshots/v434/README.md).
 
 Version 429 preserves 844 published files and 851 captured responses, including the revised essays, research pages and reproducibility files. See its [verification and replay guide](snapshots/v429/README.md).
 
 Version 428 includes *What Is an Unplayed Move Worth?*, *How Long Can You Look Away?* and *The Idle Shuttle*, their downloads and interactive material. Its [verification and replay guide](snapshots/v428/README.md) accompanies the snapshot.
 
 For a single edition, download its named ZIP from the release. The repository’s main README serves as a directory. Each release tag preserves the repository and README as they stood at that release.
+
+The [version 219 release](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-11-06T030859Z-v219) remains available separately.
 
 ## Original archive · version 287
 
