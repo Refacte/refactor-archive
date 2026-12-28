@@ -2,6 +2,10 @@
 
 Mathematical writing by Henry Shin at [refactor.press](https://refactor.press).
 
+## Which Part of It Was Service?
+
+The new [essay on credit](https://refactor.press/essays/which-part-of-it-was-service) and its [documentary record](https://refactor.press/essays/which-part-of-it-was-service/evidence) accompany 21 revised essays. See [the checks](snapshots/v443/site/assets/essays/service/verification.zip) for two applications and the four-term progression counts. [Documentary essay](https://github.com/Refacte/refactor-archive/releases/tag/essay-which-part-of-it-was-service-c595ed068a11) · [Only a Proxy, seventh edition](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-22a6caaedb05) · [The Thirty-Six, seventh edition](https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-ac462dc77b7b) · [Editions and history](https://refactor.press/editions) · [All 22 essays, PDFs and texts](snapshots/v443/README.md).
+
 ## The Thirty-Six
 
 The complete collection including the sixth edition on mathematical appointments, [evidence and calculations](snapshots/v442/site/essays/the-thirty-six/evidence.html) and the earlier essays. [All 21 essays, PDFs and texts](snapshots/v442/README.md).
@@ -24,6 +28,7 @@ For *Only a Proxy*, choose the [fifth edition](https://github.com/Refacte/refact
 
 | Capture date in California | Release | Archived files |
 | --- | --- | --- |
+| December 28, 2026 | [Version 443](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v443-service-2026-12-28) | [Snapshot and viewer](snapshots/v443/) |
 | December 28, 2026 | [Version 442](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v442-2026-12-28) | [Snapshot and viewer](snapshots/v442/) |
 | December 27, 2026 | [Version 436](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v436-other-chair-2026-12-27) | [Snapshot and viewer](snapshots/v436/) |
 | December 27, 2026 | [Version 435](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-27T190423Z-v435) | [Snapshot and viewer](snapshots/v435/) |
