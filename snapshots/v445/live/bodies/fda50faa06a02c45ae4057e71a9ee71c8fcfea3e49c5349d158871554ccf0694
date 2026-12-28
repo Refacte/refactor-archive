@@ -1,0 +1,13 @@
+﻿old_version,new_version,problem,confirmer,old_pair,new_pair,old_problem_link,new_problem_link,old_index_link,new_index_link,old_index_location
+50,51,15.42,S.-H. Kim,0,1,https://arxiv.org/pdf/1401.0300v50#page=91,https://arxiv.org/pdf/1401.0300v51#page=91,https://arxiv.org/pdf/1401.0300v50#page=308,https://arxiv.org/pdf/1401.0300v51#page=309,Name present
+50,51,15.42,Y. Lodha,0,1,https://arxiv.org/pdf/1401.0300v50#page=91,https://arxiv.org/pdf/1401.0300v51#page=91,https://arxiv.org/pdf/1401.0300v50#page=310,https://arxiv.org/pdf/1401.0300v51#page=311,Name present
+50,51,15.42,M. de la Salle,0,1,https://arxiv.org/pdf/1401.0300v50#page=91,https://arxiv.org/pdf/1401.0300v51#page=91,https://arxiv.org/pdf/1401.0300v50#page=304,https://arxiv.org/pdf/1401.0300v51#page=305,Name present
+50,51,16.60,T. Wilde,0,1,https://arxiv.org/pdf/1401.0300v50#page=106,https://arxiv.org/pdf/1401.0300v51#page=106,https://arxiv.org/pdf/1401.0300v50#page=318,https://arxiv.org/pdf/1401.0300v51#page=320,Name present
+50,51,18.62,V. D. Mazurov,1,1,https://arxiv.org/pdf/1401.0300v50#page=132,https://arxiv.org/pdf/1401.0300v51#page=132,https://arxiv.org/pdf/1401.0300v50#page=311,https://arxiv.org/pdf/1401.0300v51#page=312,Name present
+50,51,18.63,V. D. Mazurov,1,1,https://arxiv.org/pdf/1401.0300v50#page=132,https://arxiv.org/pdf/1401.0300v51#page=132,https://arxiv.org/pdf/1401.0300v50#page=311,https://arxiv.org/pdf/1401.0300v51#page=312,Name present
+50,51,18.65,G. Malle,1,1,https://arxiv.org/pdf/1401.0300v50#page=132,https://arxiv.org/pdf/1401.0300v51#page=132,https://arxiv.org/pdf/1401.0300v50#page=310,https://arxiv.org/pdf/1401.0300v51#page=311,Name present
+51,52,11.63,M. Linton,0,1,https://arxiv.org/pdf/1401.0300v51#page=54,https://arxiv.org/pdf/1401.0300v52#page=54,https://arxiv.org/pdf/1401.0300v51#page=311,https://arxiv.org/pdf/1401.0300v52#page=317,Alphabetic location only
+51,52,14.26,A. I. Budkin,1,1,https://arxiv.org/pdf/1401.0300v51#page=78,https://arxiv.org/pdf/1401.0300v52#page=78,https://arxiv.org/pdf/1401.0300v51#page=304,https://arxiv.org/pdf/1401.0300v52#page=310,Name present
+51,52,17.91,V. S. Monakhov,1,1,https://arxiv.org/pdf/1401.0300v51#page=120,https://arxiv.org/pdf/1401.0300v52#page=121,https://arxiv.org/pdf/1401.0300v51#page=312,https://arxiv.org/pdf/1401.0300v52#page=318,Name present
+51,52,19.56,V. S. Monakhov,1,1,https://arxiv.org/pdf/1401.0300v51#page=147,https://arxiv.org/pdf/1401.0300v52#page=151,https://arxiv.org/pdf/1401.0300v51#page=312,https://arxiv.org/pdf/1401.0300v52#page=318,Name present
+51,52,19.106,F. Wagner,1,1,https://arxiv.org/pdf/1401.0300v51#page=154,https://arxiv.org/pdf/1401.0300v52#page=158,https://arxiv.org/pdf/1401.0300v51#page=319,https://arxiv.org/pdf/1401.0300v52#page=325,Name present

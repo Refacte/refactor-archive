@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Thirty-Six — Evidence and calculations — Refactor</title><meta name="description" content="Read the sources, check the numerical comparisons and examine the evidence for selection in mathematics."><meta name="refactor-page-path" content="/essays/the-thirty-six/evidence.html"><meta name="refactor-collection" content="refactor"><meta name="robots" content="index,follow"><meta name="theme-color" content="#08141b"><link rel="canonical" href="https://refactor.press/essays/the-thirty-six/evidence"><meta property="og:title" content="The Thirty-Six — Evidence and calculations — Refactor"><meta property="og:description" content="Read the sources, check the numerical comparisons and examine the evidence for selection in mathematics."><meta property="og:type" content="article"><meta property="og:url" content="https://refactor.press/essays/the-thirty-six/evidence"><meta property="og:image" content="https://refactor.press/assets/brand/the-thirty-six.99b406efbb7b41af.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Thirty-Six by Henry Shin — The Goldilocks problem in mathematics"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://refactor.press/assets/brand/the-thirty-six.99b406efbb7b41af.png"><link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png?v=8be7135d0d95"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=8be7135d0d95"><link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png?v=8be7135d0d95"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/personal.css"><link rel="stylesheet" href="/assets/interests.css"><link rel="stylesheet" href="/assets/expositions.css"><link rel="stylesheet" href="/assets/navy-metal.css"><link rel="stylesheet" href="/assets/calculi.css"><link rel="stylesheet" href="/assets/refactor.css"><script defer src="/assets/analytics.js" data-tensorgami-analytics="v1"></script></head><body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="masthead"><a class="brand" href="/" aria-label="Refactor home"><img class="brand-emblem" src="/assets/brand/refactor-mark.svg?v=8be7135d0d95" width="48" height="48" alt="Refactor monogram" fetchpriority="high">Refactor</a><nav class="nav" aria-label="Main navigation"><a href="/papers">Research</a><a href="/expositions">Mathematics</a><a href="/essays" aria-current="true">Essays</a><a href="/about">About</a></nav></header><main id="main"><header class="page-heading essay-heading"><p class="eyebrow"><a href="/essays/the-thirty-six">The Thirty-Six</a> / Sources</p><h1>Evidence and calculations</h1><p class="byline">Henry Shin · Seventh edition · December 28, 2026</p><div class="text-links essay-download-actions"><a href="/essays/the-thirty-six">Read the essay</a><a href="/assets/essays/the-thirty-six.1cd229cfb9f19c01.pdf">Essay PDF</a><a href="/assets/essays/the-thirty-six/evidence.6fbd532b67155d23.md">Evidence (Markdown)</a><a href="/assets/essays/the-thirty-six/checks.8604e79152456c25.zip">Checks (ZIP)</a></div></header>
+<div class="essay-layout"><aside class="essay-sidebar"><nav aria-label="Evidence contents"><h2>In these notes</h2><ol><li><a href="#1-5-and-35-the-edinburgh-record">1–5 and 35 · The Edinburgh record</a></li><li><a href="#two-third-pages">Two third pages</a></li><li><a href="#two-piles-of-applications">Two piles of applications</a></li><li><a href="#the-records-of-the-judges">The records of the judges</a></li><li><a href="#five-reports-in-favor">Five reports in favor</a></li><li><a href="#how-often-did-anybody-dissent">How often did anybody dissent?</a></li><li><a href="#the-two-subjects">The two subjects</a></li><li><a href="#draw-the-professors-again">Draw the professors again</a></li><li><a href="#the-spanish-draw">The Spanish draw</a></li><li><a href="#other-competitions">Other competitions</a></li><li><a href="#13-15-how-mathematical-work-is-read">13–15 · How mathematical work is read</a></li><li><a href="#three-copies">Three copies</a></li><li><a href="#a-name-on-the-invitation">A name on the invitation</a></li><li><a href="#16-20-when-the-judge-is-a-competitor">16–20 · When the judge is a competitor</a></li><li><a href="#two-competitions">Two competitions</a></li><li><a href="#the-deciding-reader">The deciding reader</a></li><li><a href="#one-vacancy">One vacancy</a></li><li><a href="#21-novelty-at-three-different-decisions">21 · Novelty at three different decisions</a></li><li><a href="#22-34-the-careers-one-gets-to-count">22–34 · The careers one gets to count</a></li><li><a href="#the-compliment">The compliment</a></li><li><a href="#the-private-rating">The private rating</a></li><li><a href="#the-chair-in-zurich">The chair in Zurich</a></li><li><a href="#the-second-telephone-call">The second telephone call</a></li><li><a href="#what-to-send">What to send</a></li><li><a href="#two-envelopes">Two envelopes</a></li><li><a href="#three-departments">Three departments</a></li><li><a href="#before-a-committee-votes">Before a committee votes</a></li><li><a href="#what-the-wider-literature-can-tell-us">What the wider literature can tell us</a></li><li><a href="#about-this-edition">About this edition</a></li><li><a href="#reproducing-the-arithmetic">Reproducing the arithmetic</a></li></ol></nav></aside><div class="essay-main"><details class="mobile-contents"><summary>In these notes</summary><ol><li><a href="#1-5-and-35-the-edinburgh-record">1–5 and 35 · The Edinburgh record</a></li><li><a href="#two-third-pages">Two third pages</a></li><li><a href="#two-piles-of-applications">Two piles of applications</a></li><li><a href="#the-records-of-the-judges">The records of the judges</a></li><li><a href="#five-reports-in-favor">Five reports in favor</a></li><li><a href="#how-often-did-anybody-dissent">How often did anybody dissent?</a></li><li><a href="#the-two-subjects">The two subjects</a></li><li><a href="#draw-the-professors-again">Draw the professors again</a></li><li><a href="#the-spanish-draw">The Spanish draw</a></li><li><a href="#other-competitions">Other competitions</a></li><li><a href="#13-15-how-mathematical-work-is-read">13–15 · How mathematical work is read</a></li><li><a href="#three-copies">Three copies</a></li><li><a href="#a-name-on-the-invitation">A name on the invitation</a></li><li><a href="#16-20-when-the-judge-is-a-competitor">16–20 · When the judge is a competitor</a></li><li><a href="#two-competitions">Two competitions</a></li><li><a href="#the-deciding-reader">The deciding reader</a></li><li><a href="#one-vacancy">One vacancy</a></li><li><a href="#21-novelty-at-three-different-decisions">21 · Novelty at three different decisions</a></li><li><a href="#22-34-the-careers-one-gets-to-count">22–34 · The careers one gets to count</a></li><li><a href="#the-compliment">The compliment</a></li><li><a href="#the-private-rating">The private rating</a></li><li><a href="#the-chair-in-zurich">The chair in Zurich</a></li><li><a href="#the-second-telephone-call">The second telephone call</a></li><li><a href="#what-to-send">What to send</a></li><li><a href="#two-envelopes">Two envelopes</a></li><li><a href="#three-departments">Three departments</a></li><li><a href="#before-a-committee-votes">Before a committee votes</a></li><li><a href="#what-the-wider-literature-can-tell-us">What the wider literature can tell us</a></li><li><a href="#about-this-edition">About this edition</a></li><li><a href="#reproducing-the-arithmetic">Reproducing the arithmetic</a></li></ol></details><article class="essay-body prose thirty-notes"><!-- source-sha256:6fbd532b67155d23a06e35dad1e6a6e21bf84755f667570af23870391a5a3642 -->
+<p class="opening">The conjecture concerns a reversal in the chances of the most capable people, particularly in specialties where a handful of senior mathematicians judge many of the candidates. A first question is whether <strong>the same mathematician, with the same result, can hurt her chances by adding a proof that the hypothesis can be dropped</strong>. That is stronger than saying that talent sometimes goes unrecognized. It is also a much more tractable question than asking a committee to tell us who the greatest living mathematician is.</p>
+<p>The page references below are to the essay. The links lead to the evidence. The five starting points play different roles. Barany supplies a recorded decision. Schopenhauer identifies the interested audience. Maner and Mead vary the threat to the judge. Veugelers, Wang and Stephan locate a disadvantage in actual funding decisions. Thurner and Hanel show how to put a ceiling into a model. None observes the proposed experiment on mathematicians. Page 31 lays out how to run it.</p>
+<span id="1-3-and-16-the-edinburgh-record" aria-hidden="true"></span><span id="1-4-and-21-the-edinburgh-record" aria-hidden="true"></span><span id="1-5-and-25-the-edinburgh-record" aria-hidden="true"></span><span id="1-5-and-29-the-edinburgh-record" aria-hidden="true"></span><span id="1-5-and-33-the-edinburgh-record" aria-hidden="true"></span><h2 id="1-5-and-35-the-edinburgh-record">1–5 and 35 · The Edinburgh record</h2>
+<p><strong>What the committee said.</strong> The <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=7">International Mathematical Union scan</a> of the 1958 proceedings has two paginations. The Roman page numbers coincide with the PDF page numbers. For the numbered papers add 64. See <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=53">Hopf on the candidates, pp. liii–liv</a>, <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=63">Hopf on Thom, p. lxiii</a>, <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=172">Grothendieck, p. 108</a>, and <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=196">Hirzebruch, pp. 132–134</a>. The double appearance of Hirzebruch’s theorem is my comparison of these texts. The sentence about Washnitzer is Grothendieck’s attribution. <a href="https://www.numdam.org/article/BSMF_1958__86__97_0.pdf#page=6">Grothendieck’s proof as outlined by Hirzebruch and recorded by Borel and Serre</a> factors a projective morphism into a closed immersion followed by a projection. In the setting used in the essay, the identity is</p>
+<p><span class="thirty-formula">ch(<i>f</i><sub>!</sub><i>E</i>) td(<i>T</i><sub>Y</sub>) = <i>f</i><sub>∗</sub>(ch(<i>E</i>) td(<i>T</i><sub>X</sub>)).</span></p>
+<p>Here the alternating sum of higher direct images lives in the Grothendieck group. The pushforward on the right acts on rational cohomology. At a point, the left side is the holomorphic Euler characteristic.</p>
+<p><strong>The missing name.</strong> The <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=182">reference on p. 118</a> gives A. Washnitzer for <a href="https://doi.org/10.2307/2372854">G. Washnitzer’s <em>Geometric Syzygies</em></a>. <a href="https://hirzebruch.mpim-bonn.mpg.de/id/eprint/114/1/M2_Topological%20methods.pdf#page=169">Hirzebruch’s later account, p. 158</a>, credits the arithmetic genus case and points out that the published argument omits the proof that the Todd genus satisfies the axioms. The essay makes no claim that Washnitzer proved Grothendieck’s full relative formula. In the <a href="https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-72c3146265d3">third edition</a> the name appeared in the notes and disappeared from the narrative.</p>
+<p><strong>What the chairman did.</strong> The private deliberations come from <a href="https://media.nature.com/original/magazine-assets/d41586-018-00513-8/d41586-018-00513-8.pdf#page=3">Michael Barany’s archival research</a> and <a href="https://chalkdustmagazine.com/features/how-i-became-a-fields-medal-killjoy/">his account of Nash’s candidacy</a>. I have used his reporting of the letters. A nomination count is different from a final vote. Earlier recognition could make a candidate less eligible for encouragement. That finding is quite specific. There is no evidence here that Hopf feared Hirzebruch, or that the medal cost the latter a career. Thom himself <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Thom/">became a professor in Strasbourg in 1957</a>. The chair’s judgment about recognition was discretionary. <a href="https://chalkdustmagazine.com/features/how-i-became-a-fields-medal-killjoy/">Barany</a> dates a change in practice to 1966. The <a href="https://www.mathunion.org/imu-awards/fields-medal">IMU</a> describes the present age rule, achievement, promise and the diversity of fields.</p>
+<p><strong>The assessment for Bonn.</strong> Winfried Scharlau, <a href="https://link.springer.com/chapter/10.1007/978-3-658-14757-0_9"><em>Das Glück, Mathematiker zu sein</em>, chapter 9</a>, <a href="https://hirzebruch.mpim-bonn.mpg.de/id/eprint/252/1/Scharlau-HirzebruchUndSeineZeit.pdf#page=75">pp. 66–69</a>, quotes the report. The faculty’s list of February 25, 1955 already put Claus Müller first, Hirzebruch second and Karl Ludwig Stellmacher third. Bonn then requested the fuller assessment. I do not know what effect it had. The parenthesis about forty comes from Hopf’s assessment. On <a href="https://hirzebruch.mpim-bonn.mpg.de/id/eprint/252/1/Scharlau-HirzebruchUndSeineZeit.pdf#page=102">p. 94</a>, before Barany’s article appeared, Scharlau read the very passage of the laudation discussed here as possibly betraying disappointment that Hirzebruch had missed the medal. He thought Hopf probably supported him. The speech alone could leave a careful reader quite in the dark about the elimination.</p>
+<p><strong>Twelve hours.</strong> <a href="https://webdoc.sub.gwdg.de/ebook/serien/e/mpi_mathematik/2007/75a.pdf#page=1">Hirzebruch’s notes from 2007</a> give the dates, topics and hours for the <a href="https://www.mpim-bonn.mpg.de/node/4582/index.html">first Bonn meeting</a>. They describe time taken, without saying who allocated it.</p>
+<p><strong>Courant’s report.</strong> See <a href="https://link.springer.com/chapter/10.1007/978-3-658-14757-0_15">Scharlau, chapter 15</a>, <a href="https://hirzebruch.mpim-bonn.mpg.de/id/eprint/252/1/Scharlau-HirzebruchUndSeineZeit.pdf#page=129">pp. 121–122</a> on the students and <a href="https://smf.emath.fr/system/files/filepdf/gaz-63.pdf#page=29">the recommendation itself</a>, also quoted by Serge Lang, note 8. German passages are paraphrased. The Bonn copy was unavailable during verification. I used indexed passages for Scharlau and the scans linked here for comparison. Courant objected both to the institutional design and to the memorandum’s failure to acknowledge the destruction wrought by the Nazis and those who went along with them. His concern for the balance between pure and applied work was one of several objections. His statement about students records his judgment. It supplies no enrollment series. <a href="https://publications.mfo.de/bitstream/handle/mfo/479/Festschrift_2004.pdf?sequence=1#page=31">Hirzebruch, pp. 60–61</a> recounts the correspondence. <a href="https://irma.math.unistra.fr/~schappa/NSch/Publications_files/1985b_HistMPIM.pdf#page=6">Schappacher, pp. 45–46</a> describes the competing opinions and the Senate’s decision on November 11, 1960. <a href="https://celebratio.org/media/essaypdf/None_dmv-FH.pdf#page=20">Zagier, p. 112</a> reports the intention to keep teaching. The <a href="https://www.mpim-bonn.mpg.de/node/91/">Bonn institute</a> dates its founding to 1980. The earlier decision concerned an entire proposal. It gives a documented reason to resist giving a highly successful school more influence. It establishes neither personal jealousy nor whom a committee would have hired instead.</p>
+<p><strong>What reached the committee.</strong> <a href="https://doi.org/10.1016/j.hm.2017.04.002">Barany, Paumier and Lützen, §8, notes 55–62</a> distinguish the September 1949 lists, the October circulation of Hodge and Fréchet and the November summary. Bohr conveyed objections and omitted Kosambi’s forceful judgment on what it would mean to deny Weil a medal. The surviving correspondence permits a comparison of messages. We cannot rerun the vote.</p>
+<p><strong>The two students.</strong> Both women, their applications and letters, the chairman who reads out the extracts on page 5 and the reporter are invented. The comparison fixes the two independent solutions, other talents and opportunities. The later question about the first student’s drafts deliberately relaxes that stipulation.</p>
+<p><strong>Who appears in the index.</strong> I matched the <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=14">one-hour program</a> and both pages of the half-hour program (<a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=15">xv</a>, <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=16">xvi</a>) to the <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=637">index on p. 573</a>. Of 19 + 37 invitations, six carry asterisks for missing manuscripts. Eilenberg, Steenrod, Deuring, Moore, Rutishauser and van Wijngaarden account for all six. The 50 remaining contributions match 50 distinct starting pages. Two coauthor cross-references add no papers. The <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=45">secretary’s report</a> counts 604 short communications alongside the invited addresses. The <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=7">preface</a> explains the separate abstracts. Nash’s two program entries (<a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=26">xxvi</a>, <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=32">xxxii</a>) establish what was listed. The count concerns the scope of this index, not whether any given speaker attended or delivered a talk. The ending illustrates the consequences of choosing a source.</p>
+<p><strong>The forty-first chair.</strong> <a href="https://garfield.library.upenn.edu/merton/matthew1.pdf#page=1">Merton, <em>The Matthew Effect in Science</em></a> discusses the possibility that a scientist passed over could equal or surpass a laureate. Compare the <a href="https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/Statutes%20Fields%20Medal.pdf#page=1">statutes</a>, the <a href="https://www.mathunion.org/fileadmin/IMU/AO/2012/IMU_AO_CL_6_2012.pdf#page=1">call for 2014 nominations</a> and <a href="https://www.business-standard.com/amp/article/beyond-business/a-professor-who-sees-common-thread-in-sanskrit-music-and-mathematics-114081400051_1.html">Bibhu Ranjan Mishra’s report on Bhargava</a>. One article establishes that the extra ranking was asserted. It gives no prevalence estimate. A distinction does not settle <a href="https://refactor.press/essays/when-a-description-becomes-a-verdict#the-extra-conclusion">the further question</a> of comparative genius in either direction.</p>
+<p><strong>Three different questions.</strong> Suppose 1,000 very good candidates have a 1% chance each of fame and ten extraordinary ones a 50% chance each. We expect ten names from the first group and five from the second even though each extraordinary candidate is fifty times as likely to succeed. The composition of a list, the relative chances of getting on it, and whether an achievement causes its author to be left off it require different evidence.</p>
+<p><strong>Room for Weil.</strong> <a href="https://media.nature.com/original/magazine-assets/d41586-018-00513-8/d41586-018-00513-8.pdf#page=3">Michael Barany, pp. 272–273</a>, reports both Ahlfors’s worry about the impression the award might make and his proposal to increase the number of awards. See also <a href="https://doi.org/10.1016/j.hm.2017.04.002">Barany, Paumier and Lützen, section 8 and notes 56–62</a>, for the four names in Ahlfors’s proposal of November 1, 1949 and Bohr’s reply later that month. The <a href="https://chalkdustmagazine.com/features/how-i-became-a-fields-medal-killjoy/">later account</a> gives the historian’s judgment about the committee’s view of the relative standing of André Weil and Laurent Schwartz. It is no recorded unanimous ranking. Read <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1950.1/ICM1950.1.ocr.pdf#page=141">Harald Bohr on Schwartz, printed p. 133</a>, alongside the private discussion. One can consistently want an established record of accomplishment and prefer the person whose reputation one thinks an award will most improve. The reason for making a choice matters when we use the choice to rank the two men.</p>
+<p><strong>Control of a journal.</strong> On October 15, 1928 Hilbert wrote to Einstein about Brouwer’s place on the board of <em>Mathematische Annalen</em>. Retaining Göttingen’s position was one of several considerations he gave. Carathéodory wrote five days later about Hilbert’s fear for the future of the journal. See <a href="https://www.staff.science.uu.nl/~wepst101/elliptic/vandalen1990.pdf#page=4">Dirk van Dalen’s reproductions of the letters</a> and <a href="https://www.staff.science.uu.nl/~wepst101/elliptic/vandalen1990.pdf#page=11">his account of the change of board</a>. Brouwer lost the position. The dispute over control is documented. A claim that he would have kept his place by being less able would require different evidence.</p>
+<h2 id="two-third-pages">Two third pages</h2>
+<p><strong>Pages 6 and 7.</strong> <a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/hirzhopf.pdf#page=2">Hirzebruch and Hopf, pp. 156–172</a>. On <a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/hirzhopf.pdf#page=4">p. 158</a>, the coefficients of two quadratic polynomials had been determined in special cases, among them the complex projective plane. “Der allgemeine Fall wurde dann von Hirzebruch erledigt.” The sentence belongs to the two authors together. On <a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/hirzhopf.pdf#page=18">p. 172</a> the receipt date is June 10, 1958. The interval ends with the public speech on August 14. Nothing here dates the private decision or connects it with this particular piece of work. On the institute proposal, <a href="https://publications.mfo.de/bitstream/handle/mfo/479/Festschrift_2004.pdf?sequence=1#page=31">Hirzebruch’s retrospective, pp. 60–61</a>, calls Courant’s report decisive. See also <a href="https://celebratio.org/media/essaypdf/None_dmv-FH.pdf#page=20">Zagier, p. 112</a>. The proposal concerning Oberwolfach and Freiburg and the later institute in Bonn were distinct.</p>
+<p><strong>The four pages.</strong> <a href="https://archive.org/download/comptesrendusheb164acad/comptesrendusheb164acad.pdf#page=92">M. Souslin, January 8, 1917, pp. 88–91</a>, acknowledges Luzin’s guidance. Theorem I on p. 89 supplies the inclusion. The construction announced on p. 90 would disprove the converse. Theorem V on p. 91 concerns projection. The same page begins Luzin’s note. These are announcements. A full proof of the construction would take more room.</p>
+<p>It is easy to spot a difficulty in <a href="https://www.numdam.org/item/JMPA_1905_6_1__139_0.pdf#page=54">Lebesgue’s argument, pp. 191–192</a>. Project the decreasing strips [0,1] × (0,1/n) onto the first axis. Every projection is [0,1]. The intersection of the strips is empty. Intersecting and projecting can give different answers according to which you do first. Every projection in this example is Borel. Disproving the assertion about Borel sets is a much greater achievement. See <a href="https://doi.org/10.1070/RM1985v040n03ABEH003587">Lebesgue’s preface and Uspenskii’s note 3</a>.</p>
+<p><strong>Two recommendations.</strong> <a href="https://doi.org/10.1070/RM1996v051n03ABEH002905">V. I. Igoshin, pp. 376–379</a>, prints Luzin’s letters of March 22 and September 20, 1917, Suslin’s resignation and the students’ petition of July 14, 1919. The second letter asks for two years at 1,200 roubles a year. The Ivanovo papers describe illness, inadequate food and a dispute over leave. See also <a href="https://math.ivanovo.ac.ru/math-ivsu-100/assets/files/SolonBYa-text.pdf#page=2">the university history</a>. I have no evidence that Luzin fired Suslin.</p>
+<p><strong>Saratov.</strong> See <a href="https://theor.jinr.ru/~kuzemsky/delo-luzina.pdf#page=268">Luzin’s July 7, 1936 statement, printed pp. 267–268</a>, also <a href="https://theor.jinr.ru/~kuzemsky/delo-luzina.pdf#page=74">read at the hearing</a>. These are two appearances of one statement. The words translated in the essay are in the retrospective letter. I have no copy of the 1919 telegram. On <a href="https://theor.jinr.ru/~kuzemsky/delo-luzina.pdf#page=163">July 11, pp. 162–165</a>, Luzin acknowledged exceptional talent and spoke of training, independence, examinations and the telegram. Khinchin’s comparison of the Paris notes was contested. See also <a href="https://theor.jinr.ru/~kuzemsky/delo-luzina.pdf#page=238">the editors’ note 80</a>. <a href="https://www.mat.univie.ac.at/~neretin/misc/luzin/luz-bolvanka.pdf#page=119">Neretin, pp. 119–122</a>, reproduces the key admission and questions the account of travel to provincial universities. <a href="https://old.math.nsc.ru/LBRT/g2/english/ssk/lsp_2.html">Pontryagin</a> gives a secondhand account of one letter. He does not supply an eyewitness account of Saratov. The intervention is acknowledged. Its effect on the appointment and the part played by jealousy are unknown.</p>
+<h2 id="two-piles-of-applications">Two piles of applications</h2>
+<p><strong>Pages 8–11.</strong> These are new calculations from public records. <a href="https://www.roars.it/unanalisi-della-prima-tornata-asn/">Daniele Gallo describes his work with Antonio Irpino</a> and supplies the <a href="https://www.roars.it/wp-content/uploads/2014/05/Analisi-ASN_12-Apr-2014_anonimo.xlsx">anonymized workbook</a>. <a href="https://doi.org/10.1257/aer.20151211">Manuel Bagues, Mauro Sylos-Labini and Natalia Zinovyeva</a> studied committee composition. Their <a href="https://doi.org/10.3886/E113091V1">replication data</a> let us repeat the comparison on the same Italian round, examine the judgments and compare Spain. Agreement across files checks the extraction. It supplies only one Italian cohort. Neither source claims the result in this essay.</p>
+<p><strong>Who enters.</strong> Take sectors 01/A1 through 01/A6 in the <a href="https://abilitazione.mur.gov.it/public/documenti/Sorteggio_sedi_20luglio2012.pdf#page=5">2012 field list</a>, from logic to operations research. Exclude informatics, 01/B1. Each of six committees considered both grades. There are twelve subject-by-grade examinations. The <a href="https://umi.dm.unibo.it/argomenti-di-attualita/abilitazione-nazionale/">Italian Mathematical Union</a> describes withdrawal after publication of the criteria, the principal papers and the scope for judgment. The analysis begins with the files maintained after that opportunity. The original <a href="https://www.manuelbagues.com/BSZ_gender.pdf#page=9">qualification rules</a> imposed no quota. Later legal changes to the <a href="https://aipass.org/wp-content/uploads/migration/16058/delibera-maggioranze-asn.pdf">four-vote requirement</a> give an additional reason to distinguish these recorded outcomes from eventual careers.</p>
+<p><strong>How to make the piles.</strong> For each examination turn each indicator into a percentile, counting half the tied observations below the file. Average the three percentiles, then rank that average by the same rule. This is equivalent to averaging the three ordinary ranks. Use the intervals from .80 up to .90 and from .90 to 1 for whole files. The three official indicators use article counts with adjustments for short careers, citations per year of academic age and a contemporary h-index. See the <a href="https://umi.dm.unibo.it/wp-content/uploads/2013/08/ANVUR_normalizzazione_indicatori.pdf">normalization rules</a>, <a href="https://abilitazione.mur.gov.it/public/documenti/Tabella_3_mediane_candidati_abilitazione_PA.pdf#page=2">associate</a> and <a href="https://abilitazione.mur.gov.it/public/documenti/Tabella_2_mediane_candidati_abilitazione_PO.pdf#page=2">full</a> medians. All 320 strictly exceed the three relevant thresholds. The equal-weight score is ours. It was never the committee’s instruction.</p>
+<p><strong>Two ways of counting.</strong> Whole files allow questions about particular judgments and disjoint pairs. For rates, apportion each tied group’s weight in proportion to the overlap of its occupied interval with each band, so each band receives exactly a tenth of each examination. Pool the resulting weighted counts. This gives larger examinations more weight. The ten rates in increasing order are <strong>4.8, 20.1, 33.7, 58.3, 58.0, 64.1, 56.1, 62.5, 63.4 and 49.4 percent</strong>. Nothing here locates an exact optimum. To try eight populations and four ways of ranking them, open <strong>research/Qualification-curve.html</strong> in the extracted checks ZIP. The chart works offline.</p>
+<figure style="margin:1.6em 0" id="qualification-curve"><svg role="img" aria-label="Qualification rate by tenth in Italian mathematics. The ninth qualifies at 63.4 percent and the highest at 49.4 percent." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 254" width="100%" font-family="system-ui, sans-serif" font-size="15" fill="currentColor"><text x="2" y="16" font-size="17" font-weight="600">Share qualifying in each tenth (%)</text><text x="33" y="215.0" text-anchor="end">0</text><line x1="42" x2="508" y1="210.0" y2="210.0" stroke="currentColor" stroke-opacity=".22"/><text x="33" y="172.5" text-anchor="end">25</text><line x1="42" x2="508" y1="167.5" y2="167.5" stroke="currentColor" stroke-opacity=".22"/><text x="33" y="130.0" text-anchor="end">50</text><line x1="42" x2="508" y1="125.0" y2="125.0" stroke="currentColor" stroke-opacity=".22"/><text x="33" y="87.5" text-anchor="end">75</text><line x1="42" x2="508" y1="82.5" y2="82.5" stroke="currentColor" stroke-opacity=".22"/><text x="33" y="45.0" text-anchor="end">100</text><line x1="42" x2="508" y1="40.0" y2="40.0" stroke="currentColor" stroke-opacity=".22"/><rect x="50.0" y="201.82" width="32" height="8.18" fill="#49818c"/><text x="66.0" y="194.82" text-anchor="middle" font-weight="600">4.8</text><text x="66.0" y="231" text-anchor="middle">1</text><rect x="96.3" y="175.80" width="32" height="34.20" fill="#49818c"/><text x="112.3" y="168.80" text-anchor="middle" font-weight="600">20.1</text><text x="112.3" y="231" text-anchor="middle">2</text><rect x="142.6" y="152.66" width="32" height="57.34" fill="#49818c"/><text x="158.6" y="145.66" text-anchor="middle" font-weight="600">33.7</text><text x="158.6" y="231" text-anchor="middle">3</text><rect x="188.9" y="110.82" width="32" height="99.18" fill="#49818c"/><text x="204.9" y="103.82" text-anchor="middle" font-weight="600">58.3</text><text x="204.9" y="231" text-anchor="middle">4</text><rect x="235.2" y="111.35" width="32" height="98.65" fill="#49818c"/><text x="251.2" y="104.35" text-anchor="middle" font-weight="600">58.0</text><text x="251.2" y="231" text-anchor="middle">5</text><rect x="281.5" y="101.11" width="32" height="108.89" fill="#49818c"/><text x="297.5" y="94.11" text-anchor="middle" font-weight="600">64.1</text><text x="297.5" y="231" text-anchor="middle">6</text><rect x="327.8" y="114.65" width="32" height="95.35" fill="#49818c"/><text x="343.8" y="107.65" text-anchor="middle" font-weight="600">56.1</text><text x="343.8" y="231" text-anchor="middle">7</text><rect x="374.1" y="103.67" width="32" height="106.33" fill="#49818c"/><text x="390.1" y="96.67" text-anchor="middle" font-weight="600">62.5</text><text x="390.1" y="231" text-anchor="middle">8</text><rect x="420.4" y="102.28" width="32" height="107.72" fill="#145670"/><text x="436.4" y="95.28" text-anchor="middle" font-weight="600">63.4</text><text x="436.4" y="231" text-anchor="middle">9</text><rect x="466.7" y="125.96" width="32" height="84.04" fill="#b05530"/><text x="482.7" y="118.96" text-anchor="middle" font-weight="600">49.4</text><text x="482.7" y="231" text-anchor="middle">10</text></svg><figcaption>Italian mathematics, 1,594 evaluated files. The highest publication ranks are on the right. Each tenth carries equal weight within each examination.</figcaption></figure><div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Qualification by ranking variable"><table>
+<thead>
+<tr>
+<th scope="col">Ranking variable</th>
+<th scope="col">Next tenth</th>
+<th scope="col">Top tenth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Average of three percentiles</td>
+<td>63.36%</td>
+<td>49.44%</td>
+</tr>
+<tr>
+<td>Article indicator</td>
+<td>62.81%</td>
+<td>46.02%</td>
+</tr>
+<tr>
+<td>Citation indicator</td>
+<td>60.16%</td>
+<td>40.72%</td>
+</tr>
+<tr>
+<td>Contemporary h-index</td>
+<td>60.14%</td>
+<td>48.91%</td>
+</tr>
+<tr>
+<td>Total Article Influence Score</td>
+<td>60.29%</td>
+<td>49.62%</td>
+</tr>
+<tr>
+<td>Total publication count</td>
+<td>49.87%</td>
+<td>32.86%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last two measures come from the replication files. Each row forms new bands. The unrounded difference in the first is −13.93 percentage points. The choice of tenths and the composite preceded inspection of the workbook’s results in this analysis. There was no public preregistration. Regard the analysis as exploratory, particularly the additional orderings, controls and comparisons.</p>
+<p><strong>Breadth.</strong> The composite falls from 68.1 to 54.2 percent for associate and 55.5 to 41.7 for full professor. Omitting one committee at a time leaves declines of 10.7 to 18.2 points. Restricting to the first three sectors leaves 1,003 applications and a 14.6-point decline. The corresponding fall in algebra and geometry is 5.2 points. Comparing the highest two twentieths gives 23.5 points and the highest two fifths 2.9. Using the citation indicator alone and whole files, eleven examinations show a decline and one a tie. In a particularly striking example chosen after looking, 26 of 29 and 13 of 29 qualified at associate level in analysis, probability and mathematical statistics. The six committees preclude treating the twelve results as independent.</p>
+<p><strong>The pairing problem.</strong> Join two files when the examination agrees and the higher file strictly exceeds the other on every specified measure. Use each file once at most. Among matchings of maximum size find both extremes of the difference in successes. A constant larger than twice the smaller pile size added to each edge’s signed difference gives priority to one more pair over any change in the difference. Maximize, reverse the sign and maximize again. A separate calculation finds the size first and uses fixed-size minimum-cost flow. Both implementations agree across twenty comparisons. These pairings are ours. Committees could qualify both members.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Bounds across maximum matchings"><table>
+<thead>
+<tr>
+<th scope="col">Restrictions within examination</th>
+<th scope="col">Pairs</th>
+<th scope="col">Deficit at top</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Higher on three</td>
+<td>149</td>
+<td>14–29</td>
+</tr>
+<tr>
+<td>Higher on all five</td>
+<td>135</td>
+<td>13–33</td>
+</tr>
+<tr>
+<td>Higher on three, same employment category</td>
+<td>116</td>
+<td>8–27</td>
+</tr>
+<tr>
+<td>Also same coauthorship band</td>
+<td>74</td>
+<td>1–11</td>
+</tr>
+<tr>
+<td>Higher on three, no code reused</td>
+<td>124</td>
+<td>1–30</td>
+</tr>
+<tr>
+<td>Also same exact-match status</td>
+<td>111</td>
+<td>1–18</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the first row a full-level failure in 01/A3 in the lower band and an associate-level success in 01/A1 in the upper band each have degree zero. These suffice for the bound in the essay. <strong>isolated.py</strong> certifies the omissions and constructs a pairing attaining 92 and 78. For the last two rows make a single vertex for each code in either pile. Allow at most one incident pair, excluding self-pairs. Independent binary optimization confirms the graph result. The two piles contain 271 distinct codes. With fewer pairs the sign need not hold. In one tighter comparison outside regular same-field posts, thirteen pairs favor the higher group by one.</p>
+<p>Employment in the first four rows uses the researchers’ categories of regular same-field, regular other-field and remainder. The coauthorship measure is rounded down and capped at five. The last row uses the workbook’s exact sector match. Unobserved quality and fit remain free to vary. A missing match can reflect another sector, a foreign position or a failure of linkage.</p>
+<p><strong>What the five reports say.</strong> The authors <a href="https://www.manuelbagues.com/BSZ_gender.pdf#page=47">coded decisions from written assessments</a> and <a href="https://www.manuelbagues.com/BSZ_gender.pdf#page=21">discuss the effect of deliberation</a>. Of 1,587 mathematics files with recorded assessments, 1,533 show agreement. The two piles contain 100 and 78 sets of five favorable judgments, 52 and 78 sets of five adverse judgments, six and three divided sets, and two and one without the individual decisions. Of the missing sets one in the lower pile was a failure. Both other files qualified. Final agreement is common. It gives no warrant for imagining an isolated hostile voter.</p>
+<p><strong>Who is compared.</strong> In the register table on page 9, weight the change in each group’s share by the mean of its two success rates. That accounts arithmetically for 7.0 of the 14.4 percentage points. Differences in success rates within rows account for 7.4. Keeping the original bands answers a different question from asking who ranks highest among insiders. The next table starts each ranking afresh and uses fractional tenths.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Qualification after reranking each population"><table>
+<thead>
+<tr>
+<th scope="col">Pool</th>
+<th scope="col">Files</th>
+<th scope="col">Next tenth</th>
+<th scope="col">Top tenth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exact sector match</td>
+<td>857</td>
+<td>90.0%</td>
+<td>88.3%</td>
+</tr>
+<tr>
+<td>Regular in field under the researchers’ coding</td>
+<td>853</td>
+<td>91.1%</td>
+<td>88.3%</td>
+</tr>
+<tr>
+<td>Registered anywhere in the six sectors</td>
+<td>952</td>
+<td>83.3%</td>
+<td>86.2%</td>
+</tr>
+<tr>
+<td>One mathematics filing</td>
+<td>1,097</td>
+<td>65.9%</td>
+<td>62.2%</td>
+</tr>
+<tr>
+<td>One filing anywhere in the workbook</td>
+<td>807</td>
+<td>80.4%</td>
+<td>78.7%</td>
+</tr>
+<tr>
+<td>One filing and an exact sector match</td>
+<td>596</td>
+<td>86.9%</td>
+<td>89.9%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Following codes.</strong> The 1,594 files carry 1,324 anonymous codes. Keep each code’s highest within-examination percentile and use the same whole-file boundaries. Of the 134 and 137 codes, 24 and 34 respectively succeed outside mathematics alone. The workbook covers results available by April 12, 2014, with incomplete coverage of other examinations. Separate the grades and require mathematical qualification at the grade in question. We get 71/98 against 56/91 for associate and 34/57 against 26/57 for full. Removing codes flagged for repeat filings in a single examination anywhere or inconsistent sector information leaves 88/127 against 77/132 in mathematics. Codes may conflate people. A choice to apply widely may itself reflect prospects.</p>
+<p>In 4,000 resamples of codes with replacement, keeping each code’s records together and recomputing ranks, the middle 95 percent of composite differences span −24.0 to −1.8 points overall, −11.7 to +8.5 among exact matches and −14.7 to +9.7 among single filings anywhere. This varies the applicant mix while holding the six committees fixed. It cannot estimate the effect of a new panel or of adding a theorem.</p>
+<h2 id="the-records-of-the-judges">The records of the judges</h2>
+<p><strong>Page 10.</strong> These comparisons use the <a href="https://manuelbagues.com/20151211_Data.zip">replication archive</a> and the <a href="https://www.roars.it/wp-content/uploads/2014/05/Analisi-ASN_12-Apr-2014_anonimo.xlsx">April 2014 workbook</a>. The calculations are mine. I knew the result about the two piles going in. I tried several comparisons. They are exploratory.</p>
+<p><strong>What counts as a point.</strong> Use the two unstandardized CV totals for the applicant and for the four members of the final panel at Italian universities. Count a member only if the applicant strictly exceeds that member in both publications and total Article Influence Score. The latter sums journal scores. Volume and venue both count. Do not use the separate ten-year series for evaluators. See <a href="https://www.manuelbagues.com/BSZ_gender.pdf#page=11">p. 11, including footnote 11</a>, and the archive dictionary, pp. 4–5 and 7–9. An applicant ahead of two domestic members might be ahead of the fifth member too. The fifth comparison is unavailable.</p>
+<p><strong>The twenty-five.</strong> These filings bear twenty codes. Zero of seventeen qualified at full level, one of eight at associate. Twenty-one had five adverse assessments. Using the original draw gives one of nineteen among the applications maintained, one ultimate qualification in twenty-nine initial filings including ten withdrawals. No withdrawn file is a committee refusal. The six publication categories add up to more than the recorded total in 196 files, including seven of the twenty-five. Substituting their sum changes no membership at the three- or four-member cutoff. Requiring more journal articles too gives 0/14. Substituting articles for total publications gives 4/26. Requiring more than a ten percent margin on both original measures gives 0/16.</p>
+<p><strong>Where the losses are.</strong> Twenty-two were in the top tenth and one in the next. Remove them without remaking the piles and 102/160 against 79/160 becomes 101/159 against 79/138. The average reported number of coauthors per paper was 5.95 for the twenty-five and 2.72 across all 1,594. The <a href="https://umi.dm.unibo.it/argomenti-di-attualita/abilitazione-nazionale/">evaluation criteria</a> include individual contribution and relevance to the subject or to interdisciplinary work bearing on it. Divide both CV totals by one plus average coauthors, add their ranks and take fractional tenths within examinations. The result is 59.0 against 57.0 percent. This crude allowance for team size cannot allocate credit.</p>
+<p><strong>Two kinds of match.</strong> <a href="https://www.roars.it/unanalisi-della-prima-tornata-asn/">Gallo</a> linked names to a university register. He warned about namesakes, regarded matches outside the broad area as unreliable and omitted them from his own statistics. Among the twenty-five there is one exact sector match, five other matches in the broad area, six cross-area matches and thirteen blanks. A blank does not establish unemployment. The researchers’ separate coding of regular employment in the sector also identifies one of the twenty-five. In the original upper tenths the two classifications differ for eleven of 320 files.</p>
+<p><strong>Other professors as yardsticks.</strong> Hold all the decisions fixed. Change the professors against whom we measure the applicants. How often does the set exceeding at least three of the four have as low a qualification rate as the actual set?</p>
+<p>Use four different domestic comparators in each field from pools of 8, 45, 74, 28, 16 and 15. Use the same quartet for both grades. Weight all quartets equally and combine the six fields independently. The product of the six binomial coefficients is 610,424,375,586,763,988,250,000. I enumerated quartets within each field and combined their count distributions by integer arithmetic.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Reference panels and qualification rates"><table>
+<thead>
+<tr>
+<th scope="col">Reference groups allowed</th>
+<th scope="col">Fraction with qualification rate at or below 1/25</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All nonempty groups</td>
+<td><strong>1.41%</strong></td>
+</tr>
+<tr>
+<td>Only groups of 25 applications</td>
+<td><strong>16.11%</strong></td>
+</tr>
+<tr>
+<td>Exactly 25, with one regular same-sector post</td>
+<td><strong>71.14%</strong></td>
+</tr>
+<tr>
+<td>Same number selected in each of the six sectors</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The unrestricted groups average 47.55 applications. The last row fixes the field counts at 9, 2, 0, 9, 2 and 3. Just two different sets of files can occur. They exchange one failure. Among those exceeding all four, zero successes occurs in 35.21 percent of nonempty groups and 93.51 percent of groups of nine. These are frequencies of labels on fixed verdicts. The actual lottery had a <a href="https://www.manuelbagues.com/BSZ_gender.pdf#page=11">restriction on common universities</a> that the data here cannot implement. There were replacements and withdrawals. Conditioning too tightly can discard a real difference. None of these calculations tells us what a different panel would have decided.</p>
+<p><strong>A stricter pairing.</strong> Keep the two original tenths. Require the same examination and a strictly higher score on every specified dimension. Forbid reuse of a code anywhere. Make as many pairs as possible under each rule, then find the attainable extremes of lower minus upper qualifications. Two algorithms agree. The five measures are the three official indicators plus both raw CV totals.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Bounds under matched filing and employment conditions"><table>
+<thead>
+<tr>
+<th scope="col">Eligibility for a pair</th>
+<th scope="col">Maximum pairs</th>
+<th scope="col">Deficit at the top</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three official measures</td>
+<td>124</td>
+<td>1 to 30</td>
+</tr>
+<tr>
+<td>Also higher on both CV totals</td>
+<td>112</td>
+<td>3 to 28</td>
+</tr>
+<tr>
+<td>Five, with register entries matching the application sector</td>
+<td>39</td>
+<td>−1 to 4</td>
+</tr>
+<tr>
+<td>Five, with both exceeding fewer than three evaluators</td>
+<td>97</td>
+<td>0 to 21</td>
+</tr>
+<tr>
+<td>Five, with the same number of evaluators exceeded</td>
+<td>83</td>
+<td>−3 to 13</td>
+</tr>
+<tr>
+<td>Five, <strong>only the higher file exceeds at least three evaluators</strong></td>
+<td><strong>17</strong></td>
+<td><strong>2 to 14</strong></td>
+</tr>
+<tr>
+<td>Also agree on whether the registered post matches the application</td>
+<td>16</td>
+<td>2 to 12</td>
+</tr>
+<tr>
+<td>Also agree on whether they applied outside mathematics</td>
+<td>15</td>
+<td>1 to 9</td>
+</tr>
+<tr>
+<td>Also have the same home-sector entry, including blanks</td>
+<td>11</td>
+<td>1 to 4</td>
+</tr>
+<tr>
+<td>Return to the 17-pair rule and require both to have applied only in mathematics</td>
+<td>3</td>
+<td>0 to 2</td>
+</tr>
+</tbody>
+</table></div>
+<p>The advantage of the lower file in the seventeen-pair comparison survives quite severe restrictions. Coverage contracts rapidly. Nine of the eleven pairs with identical home entries have to match two blanks. Only two pairs are possible with nonblank entries. Require the same broad register category, the same outside-filing status and average coauthor counts within one in the seventeen-pair comparison and five pairs remain with a deficit of zero to two.</p>
+<p>Do not exchange a bound on records for a bound on talent. In the original 149 file pairs, the minimum deficit of fourteen means at least fourteen more pairs running the wrong way than the right way under that ordering. In a pairing attaining fourteen, <strong>seven</strong> mistaken orderings among the adverse discordant pairs would erase the net deficit if corrected by swapping the order. Removing discordant pairs instead takes fourteen. At the minimum deficit of one for distinct codes, one wrong ordering can change the sign. These are sensitivity calculations. No evidence here says which judgments of quality ought to be reversed.</p>
+<p>There is a revealing difference between holding the old ranks fixed and starting over. With the full weight of a tenth in each exam and fresh ranks, the overall comparison is 63.4% to 49.4%. Keep just the 1,134 applications with no observed filings outside mathematics and it becomes 83.1% to 74.4%. Also require a registered home in mathematics and the 841 remaining files give <strong>87.2% to 86.9%</strong>. The 611 single-filing cases with such an entry give <strong>86.9% to 90.2%</strong>. A strong test among incumbents may exclude the people most affected at entry. A broad test open to outsiders may confuse scholarship elsewhere with superior mathematics.</p>
+<h2 id="five-reports-in-favor">Five reports in favor</h2>
+<p><strong>Page 11.</strong> Two reconstructions matched complete distributions of triples of midranks within sector and grade. Using the decision too leaves 29 ambiguous mathematical rows. Without using it there are 30. All twenty-five and both upper tenths are unique either way. A code may still conflate people or split one person. The workbook covers results available by April 12, 2014. It tells me nothing about subsequent employment.</p>
+<p><strong>Outside mathematics.</strong> Twelve of the seventeen codes also applied outside Area 01 at the same grade and nine qualified at that grade. In the tighter comparison with areas 02–09 require identical raw values of all three indicators as well. Match the full distributions of rank triples, check the outcome distributions and use uniquely linked rows only. Seven of the nine comparable codes have a qualification elsewhere. There are 33 pairs, ten with five adverse assessments in mathematics and five favorable elsewhere, involving six codes. Require the two CV totals to agree as well and 31 pairs remain across eight codes with nine such reversals across five codes. In the wider group of twenty-five files there is also a code with a reversal the other way.</p>
+<p><strong>Inside mathematics.</strong> Use uniquely linked rows. Exclude codes with a duplicate filing in a sector and grade or inconsistent register labels. In the 104 pairs, the 39 opposite decisions involve 36 codes. The 37 pairs with opposite unanimous reports involve 34. Restrict to one possible pair per code after matching the three indicators, then check the CV totals. There are 65 pairs, 31 opposite decisions and 29 unanimous opposites. Allow the excluded codes back into the unrestricted comparison and the corresponding counts are 112, 40 and 38. Repeated appearances preclude treating pairs as independent. Selected papers, fit and standards may differ.</p>
+<p><strong>Standing in the pool.</strong> Among 117 pairs in different mathematical fields with the same code, grade and three indicators, the file at the lower percentile alone passed 29 times and the higher alone passed 17 times. Require just one possible pair per code before checking the three values and the figures are 18 and 15. A change in percentile can be entirely due to the people who applied alongside you.</p>
+<p><strong>Other subjects and countries.</strong> In 176 other Italian science, technical and medical examinations outside Area 01 with four comparable domestic members both initially and finally, 373/568 qualified when exceeding exactly three and 347/542 when exceeding all four. The sample covers 28,811 applications. In 35 Spanish examinations in the archive’s broad mathematical group, 45/634 qualified among those exceeding none and 7/33 among those exceeding all seven. Procedures and publication data differ. See <a href="https://www.manuelbagues.com/BSZ_gender.pdf#page=8">the institutional account</a>.</p>
+<p><strong>Other mathematicians’ judgments.</strong> In a <a href="https://umi.dm.unibo.it/notiziario-dicembre-2023/">letter dated December 9, 2023</a>, thirty-three full professors of probability and mathematical statistics disputed adverse decisions concerning candidates for associate-level qualification in 2021–23 in 01/A3. They judged some of the rejected applicants excellent and cited recognition including offers of positions abroad. The mathematical union printed the letter. The judgment is the signatories’. This is another round. The old combined sector of analysis, probability and mathematical statistics contributes none of the twenty-five files above.</p>
+<p><strong>Counting every subject.</strong> Give each applicant’s code one place, according to its best standing in a mathematics examination. Count a success anywhere in mathematics, even at the lower grade. In the next band 94 of 134 succeeded. In the highest, 81 of 137. Count a qualification in <em>any</em> subject in the workbook and the figures become 118 and 115.</p>
+<p>Pool <a href="https://www.manuelbagues.com/BSZ_gender.pdf">thirty-five Spanish examinations</a> in the researchers’ broad mathematical group. Sort by publication count and the top tenth qualified more often than the one before it. I got the same answer sorting by the influence of the journals.</p>
+<h2 id="how-often-did-anybody-dissent">How often did anybody dissent?</h2>
+<p><strong>Page 11.</strong> Of the 1,594 files in the six mathematical sectors, 1,587 have five recorded assessments. Of 744 successes with five assessments, 731 have five favorable ones. Of 843 failures with five assessments, 802 have five adverse ones. The researchers inferred votes from the written reports. The committee discussed the applications before voting. They do not give us the five initial opinions. The remaining seven files are excluded from the unanimity benchmark.</p>
+<p>Keep the 39 opposing decisions fixed. They involve 75 distinct applications and 36 applicant codes. Give every application with five assessments a label, unanimous or divided. Deal the labels without replacement among applications in the same subject, grade and outcome. A repeated file keeps the same label wherever it occurs. The expected number of pairs with two sets of five unanimous assessments in opposite directions is <strong>37.1425</strong>. The standard deviation is <strong>1.2964</strong>. Under this assignment rule the probability of 37 or more is <strong>71.72%</strong>. The observed count is 37. If I preserve just the outcomes the expectation is 39 × (731/744) × (802/843), or 36.45.</p>
+<p>In a cell with h unanimous files out of n, the chance that k specified distinct files all have that label is C(h,k) / C(n,k). Multiply across cells and sum over pairs for the first moment. For the second moment take the union of the endpoints of each two pairs, including a pair with itself. For the upper tail enumerate the distinct sets of divided endpoints touching at most two pairs, including the empty set. If the pairs touch m distinct files in a cell, and b of those files are specified to be divided, the probability of that particular pattern is C(n−m,n−h−b) / C(n,n−h). Impossible patterns have weight zero. Multiply the probabilities across cells, then sum over patterns. Two programs check the expectation and each uses 200,000 draws to check the frequency.</p>
+<p>This answers a question about the additional information in the unanimity count. We deliberately held the disagreements fixed. In a separate exercise redistribute the decisions on complete files within subject, grade, same-sector employment status and composite tenth. Of the 104 matched pairs an average of 47 split, with a central 95 percent of simulations from 37 to 56. We observed 39. The shuffle loses information common to the two applications. Neither exercise measures what a well-informed independent reader ought to have concluded.</p>
+<p>The <a href="https://www.ias.edu/sites/default/files/math/75/george_dyson.pdf#page=115">minutes of the School of Mathematics at the Institute for Advanced Study, February 1950</a>, give us the distinction in a single document. Six people agreed about the quality of Kurt Gödel’s mathematics. Three no longer thought earlier objections sufficient to withhold a professorship. Two thought permanent membership might be preferable. The sixth was unhappy with either solution. They deferred the decision. <a href="https://www.ias.edu/scholars/godel">Gödel joined the faculty in 1953</a>.</p>
+<h2 id="the-two-subjects">The two subjects</h2>
+<p>The percentile is the midrank of the sum of the three within-exam midranks, less one half, divided by the size of the exam. Keep the same grade and the three raw figures. In the tighter comparison also require the two unstandardized CV totals to agree. The lower and higher columns below count pairs in which just that filing passed. <a href="https://abilitazione.mur.gov.it/public/documenti/Sorteggio_sedi_20luglio2012.pdf#page=5">The sector list</a> identifies 01/A3 as mathematical analysis, probability and mathematical statistics and 01/A4 as mathematical physics.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Matched applications by relative rank"><table>
+<thead>
+<tr>
+<th scope="col">Comparison</th>
+<th scope="col">Pairs</th>
+<th scope="col">Lower alone</th>
+<th scope="col">Higher alone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three figures</td>
+<td>117</td>
+<td>29</td>
+<td>17</td>
+</tr>
+<tr>
+<td>Three, excluding A3 against A4</td>
+<td>71</td>
+<td>10</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Five figures</td>
+<td>104</td>
+<td>26</td>
+<td>13</td>
+</tr>
+<tr>
+<td>Five, A3 against A4</td>
+<td>41</td>
+<td>18</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Five, excluding A3 against A4</td>
+<td>63</td>
+<td>8</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Five, both in the top tenth</td>
+<td>10</td>
+<td>1</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the 41 pairs from 38 codes, ten passed in both sectors and twelve in neither. The nineteen splits involve nineteen codes. All nineteen have opposite unanimous assessments. The number of judges exceeded never changes within any of the 41 pairs. Among these 41 the three-indicator composite places the A3 filing higher every time. Across all applications A3 qualified 246 of 476 and A4 qualified 153 of 375. A3 also qualified a larger share at each grade. Among the twelve pairs with a register entry in A3, five passed only in A4 and one only in A3. Ten of the eighteen A4-only successes had a blank entry.</p>
+<p>Require just one possible pair after matching the three indicators, then check the two CV totals. Of the 65 remaining pairs, A3 against A4 gives fourteen to one and the other pairs five to eleven. Among all 104 pairs, only 26 reach the top tenth even once. Seven of those split, four to three. Of the 39 splits overall, in 34 of the 37 oppositely unanimous pairs the applicant exceeded no comparable judge in either subject. The composite does not measure field fit. Papers submitted in two fields may differ. Subject and the direction of change in percentile coincide throughout the 41 pairs. The striking asymmetry deserves a reading of the work. It cannot explain the separate <a href="https://refactor.press/essays/the-thirty-six/evidence#two-piles-of-applications">comparison of two tenths within each examination</a>.</p>
+<p><strong>Keep the subject, change the grade.</strong> Among 105 pairs with all five figures identical, from 99 codes, 36 qualified at both grades, 35 at neither, 34 at associate level alone and none at full level alone. These are comparisons of linked files. The two qualifications ask different questions.</p>
+<h2 id="draw-the-professors-again">Draw the professors again</h2>
+<p><strong>Page 12.</strong> If an applicant exceeds m of the n domestic professors in both CV totals, the fraction of quartets in which the applicant exceeds at least three is [C(m,3) × (n−m) + C(m,4)] / C(n,4). A binomial coefficient is zero when there are too few people. The eligible pools have 8, 45, 74, 28, 16 and 15 members. Use all possible groups within each pool. The foreign member is unavailable. Some groups are ruled out by the restriction on universities. This is a reference comparison and does not reproduce that restriction.</p>
+<p>Among the 25 files picked out by the final panels, 23 have a fraction above one half. Summing the 25 fractions gives an expected overlap of 21.48 with the files selected by fresh quartets. This is an overlap, not the size of the fresh group, which averages 47.55. Seven of the 1,594 files always cross, 1,363 never cross and 224 can move. All seven that always cross failed. Across all applications take those with a fraction above half. Two of 28 qualified. The frequency of the label itself has much to do with which files one starts with. The earlier 71.14 percent calculation in <a href="https://refactor.press/essays/the-thirty-six/evidence#the-records-of-the-judges">The records of the judges</a> conditions on the <em>size and composition</em> of the selected set. The 71.72 percent calculation on this page asks about unanimity.</p>
+<h2 id="the-spanish-draw">The Spanish draw</h2>
+<p><strong>Page 12.</strong> Use the <a href="https://doi.org/10.3886/E113091V1">replication archive</a>, the authors’ broad mathematics category and the <a href="https://www.manuelbagues.com/BSZ_gender.pdf#page=10">initial lottery</a>. For full professorships all seven were full professors. For associate positions three were full and four associate. Preserve the observed number drawn in every combination of position, research-institute status and emeritus status. The calculation assumes interchangeability within those groups and independent draws across exams. Hold the applicants and decisions fixed. A committee drawn for an exam applies to every candidate in it. Two of the 35 panels changed after the initial draw. This exercise is exploratory. I knew the earlier results on rankings before specifying the main comparison.</p>
+<p>Count the initially drawn members strictly exceeded on both recorded publication totals. Subtract the expected number. For each group of eligible judges this expectation adds the number of seats times the fraction of eligible members exceeded. Call the difference x. The test statistic sums x times the difference between the qualification indicator and its examination mean. To express the observed association in percentage points, multiply the statistic by 100 and divide by the sum of squared differences of x from its examination means. Recompute the means in each selected sample. The probabilities compare the absolute test statistic with those in 50,000 redraws, adding one to the numerator and denominator. They test a fixed-outcome benchmark. They do not measure the probability that a panel acted from self-interest.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Spanish draw by examination and band"><table>
+<thead>
+<tr>
+<th scope="col">Population</th>
+<th scope="col">Applications</th>
+<th scope="col">Qualified</th>
+<th scope="col">Points per additional judge</th>
+<th scope="col">Two-sided probability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All mathematics</td>
+<td>1,823</td>
+<td>154</td>
+<td>−0.56</td>
+<td>.58</td>
+</tr>
+<tr>
+<td>Full</td>
+<td>735</td>
+<td>62</td>
+<td>−1.41</td>
+<td>.58</td>
+</tr>
+<tr>
+<td>Associate</td>
+<td>1,088</td>
+<td>92</td>
+<td>−0.23</td>
+<td>.82</td>
+</tr>
+<tr>
+<td>Upper fifth</td>
+<td>365</td>
+<td>59</td>
+<td>−0.76</td>
+<td>.79</td>
+</tr>
+<tr>
+<td>Upper tenth</td>
+<td>183</td>
+<td>33</td>
+<td>−6.08</td>
+<td>.26</td>
+</tr>
+</tbody>
+</table></div>
+<p>The lower-tail frequencies are .293 overall and .131 in the upper tenth. Rank the sum of the two midranks within an exam and use the same percentile convention as above. The upper tenth is an additional cut. In only 21 of the 35 examinations did that tenth contain both successes and failures. Omit one of the five field codes at a time and the upper-tenth slopes range from −9.58 to −1.77 points. Omit one field code at a time and the overall slopes range from −0.95 to −0.13 points. Publications alone give +0.90 and journal influence alone +0.04. Requiring positive values on both gives +0.52. A second implementation with another 20,000 draws checks the main score and slope. An additional exercise takes the indicator of exceeding at least four judges less its expectation, computed by convolving hypergeometric distributions. The slope is +0.04 points. The <a href="https://www.manuelbagues.com/BSZ_gender.pdf#page=47">data appendix</a> explains the difficulty of matching names. A larger CV does not tell me what a candidate has made unnecessary. See <a href="https://refactor.press/essays/the-thirty-six/evidence#other-competitions">the rankings in Spain</a> for a different comparison.</p>
+<h2 id="other-competitions">Other competitions</h2>
+<p><strong>The same round.</strong> Apply the same composite to 33,364 evaluated bibliometric applications outside mathematics and informatics in the replication data. The qualification rate rises from 65.1 to 67.4 percent. Informatics falls from 62.6 to 42.5. The mathematical pattern is neither automatic nor unique.</p>
+<p><strong>Spain.</strong> In 1,823 applications across 35 examinations in the authors’ broad mathematics category, qualification rises from 12.03 to 18.65 percent by total publications and from 16.68 to 19.42 by total Article Influence Score. The latter averages opposite movements. Among 735 full-level filings it rises from 15.10 to 28.44 percent. Among 1,088 associate-level filings it falls from 17.74 to 13.33. The competition rules and indicators differ from Italy’s. Spanish citations <a href="https://www.manuelbagues.com/BSZ_gender.pdf#page=49">accumulated before July 2009</a>, a cutoff after some decisions.</p>
+<p><strong>Is the closest specialist the obstacle?</strong> In the upper two whole-file bands by journal influence, 305 of 364 Spanish applications have an overlap measure. When the initial committee’s overlap with the candidate’s research is at or below expectation, success goes from 5/75 to 16/86. Above expectation it goes from 19/75 to 18/69. Both go up. An exploratory linear model with examination effects and expected overlap gives a difference in slopes of −12.4 points. Omit field 299 alone and it becomes −0.5. The Italian specialty proxy gives the opposite sign, counting withdrawals as failures among initial applicants. Only three Italian committees contribute nonzero deviations. Intellectual proximity can mean rivalry, sympathy or unusual competence. A useful test would identify in advance whose project depends on the superseded method and whose benefits from the replacement.</p>
+<p><strong>Later qualifications.</strong> In <a href="https://doi.org/10.5281/zenodo.6364742">Martini, Pelle, Poggi and Sciandra’s 2016–18 data</a> the supplementary articles, citations and h-index composite falls from 47.55 to 27.30 percent among 326 associate applications in three statistics sectors. The three official publication indicators give 52.76 and 39.88. Full-level computing goes from 62.72 to 67.87 on the supplementary composite. These are neighboring disciplines in <a href="https://doi.org/10.1007/s11192-022-04485-5">a different regime</a>. Some measurements extend to session end. Treat the comparisons as exploratory.</p>
+<p><strong>An older temptation.</strong> <a href="https://www.maths.ed.ac.uk/~aar/papers/june.pdf#page=37">June Barrow-Green, pp. 305–306</a> gives later Smith’s or Rayleigh Prizes for 18 of 35 top-ranked and 18 of 27 second-ranked Cambridge Tripos candidates in the relevant 1883–1909 cohorts. The appendix and prose are difficult to reconcile. The <a href="https://mathshistory.st-andrews.ac.uk/LMS/hardy_lms_obit.pdf#page=3">Hardy obituary</a> places James Jeans joint second. A provisional reconstruction restricted to years with a single name in each place yields 9 of 14 in both groups. Participation in the later contest is unknown. I would draw no conclusion about the curve from these figures.</p>
+<span id="4-7-how-mathematical-work-is-read" aria-hidden="true"></span><span id="5-8-how-mathematical-work-is-read" aria-hidden="true"></span><span id="6-9-how-mathematical-work-is-read" aria-hidden="true"></span><span id="9-12-how-mathematical-work-is-read" aria-hidden="true"></span><span id="12-14-how-mathematical-work-is-read" aria-hidden="true"></span><h2 id="13-15-how-mathematical-work-is-read">13–15 · How mathematical work is read</h2>
+<ul>
+<li><strong>Zhang.</strong> <a href="https://doi.org/10.1090/noti1257">John Friedlander’s firsthand account</a>, <a href="https://www.ias.edu/sites/default/files/pdfs/publications/annualreport1314.pdf#page=16">the IAS account of an unknown mathematician</a> and the <a href="https://annals.math.princeton.edu/2014/179-3/p07">Annals record</a> distinguish initial reactions, the search for referees and the decision. April 17 to May 21, 2013 gives 34 elapsed days. The IAS narrative uses a shorter interval. I use the journal’s precise dates for receipt and acceptance. The episode concerns a particular submission. It cannot identify why Zhang’s earlier career took the course it did.</li>
+<li><strong>Quick opinions.</strong> <a href="https://ira.lib.polyu.edu.hk/bitstream/10397/109688/1/Greiffenhagen_Judging_Importance_Before.pdf#page=4">Christian Greiffenhagen</a> interviewed 87 mathematical editors and eight people in publishing. See pp. 938, <a href="https://ira.lib.polyu.edu.hk/bitstream/10397/109688/1/Greiffenhagen_Judging_Importance_Before.pdf#page=9">943</a> and <a href="https://ira.lib.polyu.edu.hk/bitstream/10397/109688/1/Greiffenhagen_Judging_Importance_Before.pdf#page=15">949</a>, especially respondents 11, 43 and 28. These are observations about practice. One editor’s time estimate is no profession-wide median. Compare the <a href="https://www.lms.ac.uk/publications/jtop/peerreview">Journal of Topology’s published procedure</a>.</li>
+<li><strong>Grassmann.</strong> <a href="https://link.springer.com/book/10.1007/978-3-7643-8860-7">Hans-Joachim Petsche, <em>Hermann Graßmann</em>, translated by Mark Minnes</a>, pp. 44–45 and accompanying notes, gives the assessment, recommendation and school’s objection. Compare <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Grassmann/">the St Andrews biography</a>. A title and a university position were separate decisions. The exterior-product illustration is mine.</li>
+<li><strong>Royen.</strong> The report about the three manuscripts and the role of Richards comes from <a href="https://www.quantamagazine.org/statistician-proves-gaussian-correlation-inequality-20170328/">Natalie Wolchover’s interviews</a>. Compare <a href="https://arxiv.org/abs/1408.1028">Royen’s result</a> with <a href="https://arxiv.org/pdf/1512.08776">Latała and Matlak’s exposition</a>. For covariance matrix C(t) and diagonal Laplace variables Λ, put D = det(I + ΛC(t)). The derivative of D to the power −½ is −½ times D to the power −3/2 times the derivative of D. At fixed t the factor D to the power −3/2 is the transform of the sum of three independent vectors of half-squares. The sign argument still requires the remaining steps on <a href="https://arxiv.org/pdf/1512.08776#page=3">pp. 3–4</a>. This was a failure of attention, with no documented journal rejection of the proof.</li>
+<li><strong>Mathematicians.</strong> <a href="https://sites.math.rutgers.edu/~jpmejia/files/C%26I_authority_dist.pdf#page=24">Matthew Inglis and Juan Pablo Mejia-Ramos</a>, experiment 3 and <a href="https://sites.math.rutgers.edu/~jpmejia/files/C%26I_authority_dist.pdf#page=51">Table 4</a>. Each item used anonymous and attributed versions. The respective sample sizes were 95 and 119 for the heuristic, 106 and 104 for the visual argument, 91 and 115 for induction. The reported p-values for the first two comparisons were .007 and .019. The third was nonsignificant. In <a href="https://sites.math.rutgers.edu/~jpmejia/files/C%26I_authority_dist.pdf#page=50">experiment 2</a> the researchers rating the Pólya argument numbered 28 and 32. Identical rounded means do not prove equivalence. Attribution could convey an affiliation, publication or setting as well as a name. These were judgments of persuasiveness.</li>
+<li><strong>Referees.</strong> <a href="https://doi.org/10.1073/pnas.2205779119">Huber and colleagues</a> varied prominence at invitation and manuscript stages. Conditioning on anonymous invitations keeps the initial recruitment signal fixed. <a href="https://utstat.toronto.edu/reid/sta2101f/Peer-Review-paper.pdf#page=20">Extended Data Table 2</a> gives 102, 110 and 101 reports in AH, AA and AL. The integer counts compatible with the printed rates are 23, 53 and 66. Rounded directly to one decimal place they give 22.5%, 48.2% and 65.3%. The working paper’s prose gives 22.6% and 65.4% at the extremes, consistent with rounding twice. The experiment used one finance manuscript.</li>
+</ul>
+<h2 id="three-copies">Three copies</h2>
+<p><strong>Thomas Royen and the Gaussian correlation inequality.</strong> The theorem says that for a centered Gaussian measure, two convex sets symmetric about the origin have at least as much mass in their intersection as independence would predict. Royen proved <a href="https://arxiv.org/abs/1408.1028">a more general result</a>. When Rafał Latała and Dariusz Matlak <a href="https://arxiv.org/pdf/1512.08776">rewrote the proof</a>, they explained that the generality had been one of their difficulties with the original. They filled in details, rearranged the argument and confined the statement to the Gaussian case.</p>
+<p>There is a nice place on <a href="https://arxiv.org/pdf/1512.08776#page=3">page three</a> to see how much of the generality they succeeded in getting rid of.</p>
+<p>Take a centered Gaussian vector, square each coordinate and divide each square by two. The Laplace transform of the resulting vector is a determinant D raised to the power −½. Now vary the correlations between two blocks of coordinates. Differentiating introduces D raised to the power −3/2.</p>
+<p>Where are you going to get a probability distribution with that transform?</p>
+<p>Take three independent copies and add the vectors of half-squares. Transforms multiply. You have just moved from one degree of freedom to three. There is quite a bit left to do to get the sign of the answer, but you can already see what a man who worked with multivariate gamma distributions was doing in this problem.</p>
+<p>You can dispense with having the reader learn the general theory. It would have been expensive to dispense with having <em>somebody</em> know it.</p>
+<h2 id="a-name-on-the-invitation">A name on the invitation</h2>
+<p><a href="https://sites.math.rutgers.edu/~jpmejia/files/C%26I_authority_dist.pdf#page=24">Matthew Inglis and Juan Pablo Mejia-Ramos</a> asked whether a heuristic for a million consecutive sevens in the decimal expansion of π becomes more persuasive with Gowers’s name attached. By the third round they were making a considerable effort to specify that the reader was to use only the information in the argument. The 214 participants in that round were research-active mathematicians. The authors varied the attribution at random. Here are the <a href="https://sites.math.rutgers.edu/~jpmejia/files/C%26I_authority_dist.pdf#page=51">mean ratings out of 100</a>.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Persuasiveness of mathematical arguments"><table>
+<thead>
+<tr>
+<th scope="col">Argument</th>
+<th scope="col">Anonymous</th>
+<th scope="col">Source given</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A million sevens, Gowers</td>
+<td>24.2</td>
+<td>35.8</td>
+</tr>
+<tr>
+<td>A diagram about fixed points, Littlewood</td>
+<td>36.2</td>
+<td>47.6</td>
+</tr>
+<tr>
+<td>A proof by induction, a number theory textbook</td>
+<td>90.4</td>
+<td>83.9</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first two differences were statistically significant. The third was not. In <a href="https://sites.math.rutgers.edu/~jpmejia/files/C%26I_authority_dist.pdf#page=50">a separate experiment</a> a more substantial proof scored 78.7 without George Pólya’s name and 78.7 with it, to one decimal place.</p>
+<p>We can get a little closer to the editor. <a href="https://doi.org/10.1073/pnas.2205779119">Jürgen Huber and colleagues</a> obtained referee reports on a finance paper by Sabiou Inoua and Vernon Smith. Among <a href="https://utstat.toronto.edu/reid/sta2101f/Peer-Review-paper.pdf#page=20">313 reports</a> from readers whose invitations named neither author, the recommendation to reject came from 23 of 102 readers shown only the Nobel laureate’s name, 53 of 110 shown neither name, and 66 of 101 shown only his junior coauthor’s.</p>
+<p>There was a penalty for having the wrong name on the paper. What if you had put it on the invitation too?</p>
+<p><a href="https://utstat.toronto.edu/reid/sta2101f/Peer-Review-paper.pdf#page=7">Inoua got milder referees</a>. In the comparison of the complete procedures his disadvantage was no longer statistically significant. Smith’s advantage survived.</p>
+<p>A name on a manuscript can change a man’s mind. <a href="https://refactor.press/essays/the-performance-of-depth#how-recognition-reproduces-itself">A name on an invitation</a> can change the man.</p>
+<p><strong>The invitation.</strong> <a href="https://utstat.toronto.edu/reid/sta2101f/Peer-Review-paper.pdf#page=7">Huber et al., manuscript pp. 5–6</a> also compare anonymous recruitment and anonymous assessment with the procedure naming the corresponding author from the start. Milder reports from those agreeing to review the junior name partly offset the disadvantage seen when recruitment was anonymous. Loss of statistical significance does not establish equality. <a href="https://refactor.press/essays/the-performance-of-depth#how-recognition-reproduces-itself">The Performance of Depth</a> discusses this distinction.</p>
+<span id="8-9-when-the-judge-is-a-competitor" aria-hidden="true"></span><span id="9-11-when-the-judge-is-a-competitor" aria-hidden="true"></span><span id="10-13-when-the-judge-is-a-competitor" aria-hidden="true"></span><span id="13-16-when-the-judge-is-a-competitor" aria-hidden="true"></span><span id="15-17-when-the-judge-is-a-competitor" aria-hidden="true"></span><span id="16-19-when-the-judge-is-a-competitor" aria-hidden="true"></span><h2 id="16-20-when-the-judge-is-a-competitor">16–20 · When the judge is a competitor</h2>
+<p><a href="https://www.gutenberg.org/cache/epub/10714/pg10714-images.html#:~:text=This%20malicious%20silence">Schopenhauer’s essay</a> supplies a conjecture about mediated reputation. <a href="https://www.jonmaner.com/s/the-essential-tension-between-leadership-and-power-9t3h.pdf#page=8">Maner and Mead’s experiment 2</a> enrolled 59 undergraduates. The analysis included 52 after three incomplete responses and four expressions of suspicion. The outcome was a stated preference on a seven-point scale. The <a href="https://www.jonmaner.com/s/the-essential-tension-between-leadership-and-power-9t3h.pdf#page=9">47%, 18% and 10%</a> refer to mentions of power in written explanations, across conditions. They are not exclusion rates. The <a href="https://pubmed.ncbi.nlm.nih.gov/20649369/">outside-competition experiment</a> measured delegation of responsibility, a different decision from exclusion.</p>
+<p><strong>Who makes the pile?</strong> <a href="https://www.gregoryvlane.com/pdfs/Employability_Training_Project.pdf#page=9">Chiplunkar, Kelley and Lane, design</a> and <a href="https://www.gregoryvlane.com/pdfs/Employability_Training_Project.pdf#page=30">Tables 2–4</a>. Entry points were selected at random. The guarantee applied if the recipient applied. Other students still had to compete. The assignment of competition varied at the batch and week level. The news comparison on page 16 concerns a change in the likelihood of hearing from an informed friend relative to the baseline. See <a href="https://refactor.press/essays/the-thirty-six/evidence#before-a-committee-votes">the four coefficients and a contrary result elsewhere</a>. Grades themselves were observed.</p>
+<p>In their analysis of hires the authors omit the students guaranteed a place. <a href="https://www.gregoryvlane.com/pdfs/Employability_Training_Project.pdf#page=21">They rank applicants by grades</a>. In the non-rival batches the average standardized grade was higher by 0.083 among those who heard, 0.130 among applicants and 0.381 among hires. Those are three different selected groups. In the comparison of 304 observations on hires, the fraction present was 9.6 percentage points higher, completion 15.3 points higher and on-time completion 20.4 points higher. The difference in the evaluation score was 1.619 on a scale of one to ten. The changes in composition and eligibility matter. We cannot attribute the entire difference to one withheld message. See also <a href="https://www.nber.org/papers/w32171">the working paper record</a>.</p>
+<p><strong>Winning and working.</strong> <a href="https://arxiv.org/pdf/1810.13233#page=14">Abramo, D’Angelo and Rosati, Table 7</a>, compare subsequent performance in Italian university competitions. In 50 of 196 selected contests with at least two observable non-winners, two or more unsuccessful applicants exceeded both winners on both measures in the following triennium. More unsuccessful applicants give more chances for that comparison. This figure pools subjects. In the mathematics and computing group 46.3 percent of winners and 17.0 percent of incumbents were in the top fifth on one productivity measure <a href="https://arxiv.org/pdf/1810.13233#page=12">in Table 4</a>. Incumbents and unsuccessful applicants are different comparisons. Neither establishes that the selectors anticipated those outcomes.</p>
+<h2 id="two-competitions">Two competitions</h2>
+<p>Schopenhauer noticed that in the higher reaches of learning the people on whom a stranger must depend to make his reputation are to a considerable extent his competitors. In <a href="https://www.gutenberg.org/cache/epub/10714/pg10714-images.html#:~:text=This%20malicious%20silence">“On Reputation”</a> he describes the public having to rely on “rival workers and professed students, who then form the channel of his fame”. One of the perils of “moderate talent, which soon meets with recognition” is that you may live to see your reputation expire.</p>
+<p>The experimenters held the reported scores fixed and changed the security of the leader’s position. Among people high in the desire to dominate, making the position insecure increased the wish to exclude the best solver. In the <a href="https://www.jonmaner.com/s/the-essential-tension-between-leadership-and-power-9t3h.pdf#page=9">open-ended answers</a>, 47 percent in the insecure condition mentioned keeping power, against 18 percent in secure leadership and 10 percent in the control group. The analysis covered 52 of 59 participants and measured a preference. In <a href="https://pubmed.ncbi.nlm.nih.gov/20649369/">a later experiment</a> competition with another group made leaders with a strong desire to dominate more willing to put an experienced teammate in charge of the task.</p>
+<p><a href="https://arxiv.org/abs/2404.14141">Thirty-eight million ratings</a> of designs in competitions at Threadless give us an unusually good look at people playing both parts. The more skilled contestants were especially apt to give a zero to a formidable competitor when competing for the same prize. They were indulgent toward people who posed little danger. Even <a href="https://arxiv.org/pdf/2404.14141#page=37">within pairs of people</a>, ratings differed according to whether they were competing against one another. The highly skilled targets were <em>more</em> likely to come back.</p>
+<p><strong>The price of a zero.</strong> In <a href="https://arxiv.org/pdf/2404.14141#page=11">Riedl, Grad and Lettl, Table 5, first column</a>, use the six months on each side of the change, 825,504 ratings. For someone rating another entrant, the fitted difference in the chance of a zero, competing less not competing, is −.037 before the rise and −.037 + .022 = −.015 after it. These are adjusted differences with effects for the person rating and the particular submission. The change is 2.2 percentage points. The two adjusted differences by themselves tell us neither group’s absolute rate. They do not say that every competitor became less generous.</p>
+<p>The <a href="https://arxiv.org/pdf/2404.14141#page=10">announcement</a> came the day the change took effect. This helps with anticipation. Who entered and what they entered could change afterwards. The estimate at a fictitious date four weeks earlier is negative. A zero can be an honest judgment. The comparison of <a href="https://arxiv.org/pdf/2404.14141#page=9">especially skilled rivals</a> uses a different specification. The check within recurring pairs follows people through different designs. In that check the authors give p = .053 for the interaction concerning the skill of the person rated. None of these comparisons observes a single rater judging an identical design twice at different stakes.</p>
+<p><a href="https://arxiv.org/abs/2404.14141">Riedl, Grad and Lettl</a> observed design ratings over ten years. Zero stars serve as a proxy for sabotage. Their <a href="https://arxiv.org/pdf/2404.14141#page=37">within-pair check</a> addresses persistent rivalries. The target-skill interaction there has p = .053, weaker than the main analysis. The participation result is a reason to distinguish hostile treatment from actual exit.</p>
+<p><strong>Who makes the recommendation?</strong> <a href="https://websites.umich.edu/~smgarcia/pubs/Social%20Comparison%20Bias.pdf#page=3">Garcia, Song and Tesser, study 2</a> used false feedback at the 82nd and 68th percentiles. In the forty-student experiment the researchers gave one candidate a strength in mathematics and the other a verbal advantage. The first received 74 percent of the votes among students told that they excelled verbally and 38 percent among those told they excelled in mathematics. The proposed team was to throw a tennis ball. The candidates each had one strength. Their exercise cannot show that participants would choose the worse candidate on both dimensions. <a href="https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.12142">Jia et al.</a> found less social comparison bias among supervisors than subordinates. A senior man secure in his position can be a valuable advocate.</p>
+<p><a href="https://www.yorku.ca/laps/econ/wp-content/uploads/sites/205/2020/10/zb_networks_24_1_2012.pdf#page=16">Zinovyeva and Bagues</a> studied Spanish professorial qualifications. See <a href="https://www.yorku.ca/laps/econ/wp-content/uploads/sites/205/2020/10/zb_networks_24_1_2012.pdf#page=17">Table 5</a>. Randomly drawing a close connection onto an evaluation panel increased success by about six percentage points in 31,243 applications, against an overall rate of about 11%. The estimate with individual fixed effects for repeat applicants was 4.1 points. A connection may supply information as well as influence. <a href="https://pubmed.ncbi.nlm.nih.gov/24219126/">Jensen, Patel and Raver</a> studied 576 employees and found different forms of mistreatment at the two ends of performance. <a href="https://pubmed.ncbi.nlm.nih.gov/28191991/">Campbell and colleagues</a> found both more support and more undermining for high performers. Neither measures mathematical careers.</p>
+<p><strong>An election read backwards.</strong> <a href="https://faculty.marshall.usc.edu/Yongxiang-Wang/JPE_2018_preprint%20version.pdf#page=13">Fisman, Shi, Wang and Xu</a> cover 2001–13. In <a href="https://faculty.marshall.usc.edu/Yongxiang-Wang/JPE_2018_preprint%20version.pdf#page=15">Tables 1–2</a> the observations are nominations. Some people recur. A tie means a shared birth city with a standing committee member in the nominee’s own department. The authors’ “Has Homerun” indicator concerns at least one paper published by the nomination year reaching their 100-citation threshold. The paper explicitly uses later citations through 2014 for the h-index. Do not assume the electors saw the bibliometric measures used in the study.</p>
+<p><a href="https://faculty.marshall.usc.edu/Yongxiang-Wang/JPE_2018_preprint%20version.pdf#page=16">Table 2</a> gives the chance of election and the share with a hit. <a href="https://faculty.marshall.usc.edu/Yongxiang-Wang/JPE_2018_preprint%20version.pdf#page=29">Figure 3</a> gives the share of winners with a hit. Within each group, multiply the election rate by the last share and divide by the share of nominees with a hit. For connected nominees this gives about .196 × .219 / .257. Replace the two hit shares by their complements for the other column.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Academy nomination and election outcomes"><table>
+<thead>
+<tr>
+<th scope="col">Nomination</th>
+<th scope="col">No hit</th>
+<th scope="col">Hit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No committee tie</td>
+<td>365 / 3,222</td>
+<td>241 / 1,209</td>
+</tr>
+<tr>
+<td>Committee tie</td>
+<td>75 / 364</td>
+<td>21 / 126</td>
+</tr>
+<tr>
+<td>Combined</td>
+<td>440 / 3,586</td>
+<td>262 / 1,335</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are <strong>reconstructed cells</strong>. The checks recover them using the printed margins, the plotted share and two independent ways of resolving rounding. No individual-level data were available for this reconstruction. The connected difference is −3.94 percentage points with an illustrative standard error of 3.94 points treating nominations as independent. Shared elections and repeated candidates complicate inference. In that row 25/126 exceeds 71/364. The stronger observation is how much the association changes across groups. Field composition, nomination practices and unmeasured merit remain relevant. <a href="https://faculty.marshall.usc.edu/Yongxiang-Wang/JPE_2018_preprint%20version.pdf#page=27">Displacement is the authors’ conjecture</a>. No motive was recorded.</p>
+<p>An <a href="https://www.researchgate.net/publication/322648814_Social_Ties_and_Favoritism_in_Chinese_Science">earlier manuscript dated June 2016</a>, Table 6, column 3, reports a −15.8 percentage point interaction between a hit and a committee tie, with a candidate-clustered standard error of 4.1 points on 4,825 observations. Without a hometown tie to an ordinary noncommittee fellow, the estimated hit difference changes from +5.4 to −10.4 points. With one, it changes from +12.2 to −3.6. The standard error for the interaction cannot be used for the sums. The published Table 6 uses a different outcome. The two versions concern the same elections.</p>
+<p><a href="https://faculty.marshall.usc.edu/Yongxiang-Wang/JPE_2018_preprint%20version.pdf#page=15">Raymond Fisman, Jing Shi, Yongxiang Wang and Rong Xu</a> studied 4,921 nominations to the Chinese academies of sciences and engineering. Had the candidate published a paper that made it to a hundred citations by the study’s measure? Was he born in the same city as a member of his department’s standing committee?</p>
+<p>I get approximately the following chances of election from <a href="https://faculty.marshall.usc.edu/Yongxiang-Wang/JPE_2018_preprint%20version.pdf#page=16">their table</a> and <a href="https://faculty.marshall.usc.edu/Yongxiang-Wang/JPE_2018_preprint%20version.pdf#page=29">their graph</a>.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Academy elections by hometown and citation record"><table>
+<thead>
+<tr>
+<th scope="col">Shared hometown</th>
+<th scope="col">No such paper</th>
+<th scope="col">At least one</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No</td>
+<td>11%</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>Yes</td>
+<td>21%</td>
+<td>17%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ordinary advantage of having the paper disappears just where you might have expected to get the most help making it known.</p>
+<p>I would spend very little on the last four points. Of the ninety-six successful nominations in that row, a proportional share for the people with such a paper would have been just under twenty-five. I make it twenty-one. Make it twenty-five out of the same ninety-six and the order reverses. These figures pool elections and fields.</p>
+<p>Read down the columns. Among candidates without the paper, the hometown connection goes with an advantage of more than nine percentage points. Among those with it, a disadvantage of about three. The committee can do a great deal to alter the relative chances of two men by doing a kindness to one of them.</p>
+<p><a href="https://arxiv.org/pdf/1008.4324#page=2">Thurner and Hanel</a> specify the self-interested reader’s upper cutoff. The essay’s numerical example and the following proof are separate from their simulation. With ordinary per-reader chances p and q, where q exceeds p, the stronger work falls behind if the veto fraction among its otherwise favorable reports exceeds 1 − p/q. Here the threshold is 15.79%. At 20% the two yes probabilities are .80 and .76. A split followed by a third independent report gives 3p² − 2p³ for a paper with individual probability p. The voting argument requires independent draws within a paper. The common draws in the proof couple two distributions. They are not an assumption about the preferences of the same actual people. Real editors can weigh reports, select different readers and overrule objections. See <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0186111">D’Andrea and O’Dwyer, <em>Can editors save peer review from peer reviewers?</em></a> for alternative editorial rules.</p>
+<h2 id="the-deciding-reader">The deciding reader</h2>
+<p><strong>A different deciding reader.</strong> With individual probability p for each of the first two reports, let r be the chance of a favorable third opinion conditional on a split. The total probability is p² + 2p(1 − p)r. With p = .76, using r = .76 gives .854848 and using r = .95 gives .92416. The benchmark is .896 at p = r = .80. The deciding reader must exceed 199/228, about 87.28%, for the exposed paper to lead. The model stipulates that the new reader would be as competent and free of the specified conflict. A change of address alone guarantees neither.</p>
+<p><strong>More readers.</strong> Send both papers to a different editor. On a split decision this one commissions an independent third report and follows the majority. The chances go up to 89.6 and 85.5 percent respectively. The weaker paper is still ahead. The stronger paper still has a 76 percent chance with each reader against the weaker paper’s 80.</p>
+<p>Suppose we keep asking for more opinions. In this example the editor can ask as many as he likes. With an odd number and a simple majority, the weaker paper keeps its advantage at every finite panel size. Both probabilities approach one.</p>
+<p>To compare the two probabilities I can use the same draw twice. Give each reader an independent number uniformly distributed between zero and one. Let him vote yes below .76 on the stronger paper and below .80 on the weaker. Every winning coalition for the stronger paper wins for the weaker, and occasionally the numbers all lie between .76 and .80. That is the whole proof.</p>
+<p><strong>Two groups.</strong> The two sorts of paper pass with probability .9025 and .5776 respectively in the stronger group. The share exposed at equality is (.9025 − p²) / .3249. It is 80.79% at p = .80 and 5.82% at p = .94. If the comparison group also faces the one-in-five veto on a share h of its papers, replace p² by p²(1 − .36h). At h = .10 and p = .94 the break-even fraction for the stronger group is about 15.6%. Each reader’s vote is independent given the kind of paper. Both readers see the same kind. This is why the formula averages squares. Neither the sizes of the vetoes nor the difference between the groups’ exposure is an estimate. Giving the editor discretion could alter them both.</p>
+<h2 id="one-vacancy">One vacancy</h2>
+<p>For a single pair let a = .94² and b = .9025 − .3249 × .06 be the two chances of clearing the screen. Thus a = .8836 and b = .883006. If only one passes, that candidate gets the job. Neither gets it if both fail. Let c be the probability both pass, and t the chance the stronger candidate wins when both pass. The difference in appointment probabilities in her favor is</p>
+<p><strong>(b − c + tc) − (a − c + (1 − t)c) = b − a + (2t − 1)c.</strong></p>
+<p>The possible c runs from a + b − 1 to min(a,b), or .766606 to .883006. A fair coin preserves the initial .0594 percentage point disadvantage. At t = .51 the stronger candidate leads by 1.47 to 1.71 percentage points. This calculation permits any dependence between files.</p>
+<p><strong>Three applicants.</strong> This time assume independent screens across files. Draw one applicant per group. With ordinary per-reader probability q and exposure fraction g, the chance of two yeses is q²(1 − .36g). Both readers see the same kind of file. Conditional on exposure, each otherwise favorable report is independently vetoed with probability .20. Give each surviving applicant the corresponding weight, 4, 6 or 9. For each of the eight possible shortlists multiply its probability by the fraction of its tickets belonging to each applicant. Add across lists. The vacancy stays open on the empty list, with probabilities .41% and 1.43% in the two columns.</p>
+<p>The middle applicant overtakes the strongest when the strongest group’s exposure exceeds <strong>53.90%</strong> to two decimal places. The difference in chances is linear in that exposure because the other two files have fixed pass rates. Expose one in ten in each of the other two groups and the crossing moves to 60.75%. At 75% exposure for the strongest group, the appointment chances in that variant are 19.43%, 41.42% and 37.21%. The ordering survives. Each increment of ability helps in the ordinary assessments and in the ticket weights. Only differential exposure works against the strongest. Neither the exposure nor its cost is estimated from the historical cases.</p>
+<p><strong>Can a common set of referees undo the result?</strong> At 75% exposure the answer is yes for some patterns of dependence. At 80% the answer is no, provided we keep the individual chances of reaching the shortlist and the same distribution of tickets on each list. Here is a short proof.</p>
+<p>Let A, B, C be the indicators of passing the screen, in increasing order of ability. Write X, Y, Z for the fractions of tickets on the resulting shortlist, all zero for an empty list. Check the eight possible lists. On each,</p>
+<ul>
+<li>Y − X ≥ B − .4A − .6</li>
+<li>Y − Z ≥ (4A + 76B − 72C − 23)/95</li>
+<li>Y − Z ≤ 1 − C − 3(B + C − 1)/19.</li>
+</ul>
+<p>For example, when only B and C survive, Y − Z = −1/5, which is exactly the second bound. Take expectations. The means of A, B and C are .64, .8836 and .9025 − .3249g. The first inequality puts B ahead of A by at least 2.76 percentage points. Without vetoes the third puts C ahead of B by at least 2.66 points. At g = .80 the second puts B ahead of C by at least .47 points. C still clears the screen a little more often than A.</p>
+<p>The second bound is sharp here. Write a, b and c for the three means. Assign probabilities 1 − c, b − a, a + c − 1 and 1 − b to the lists AB, BC, ABC and C alone. These probabilities are nonnegative in the range under consideration, give the stipulated means and attain equality in the second inequality. Thus B beats C for every dependence pattern once g is above the crossing at approximately 78.09%. The result is conditional on the probabilities of approval, the voting rule within a file and the weights. The program <strong>vacancy.py</strong> checks all cases using fractions.</p>
+<span id="10-11-novelty-at-three-different-decisions" aria-hidden="true"></span><span id="12-13-novelty-at-three-different-decisions" aria-hidden="true"></span><span id="14-15-novelty-at-three-different-decisions" aria-hidden="true"></span><span id="17-18-novelty-at-three-different-decisions" aria-hidden="true"></span><span id="18-novelty-at-three-different-decisions" aria-hidden="true"></span><span id="20-novelty-at-three-different-decisions" aria-hidden="true"></span><h2 id="21-novelty-at-three-different-decisions">21 · Novelty at three different decisions</h2>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Novelty at three decisions"><table>
+<thead>
+<tr>
+<th scope="col">Decision</th>
+<th scope="col">What was measured</th>
+<th scope="col">What can be learned</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://purehost.bath.ac.uk/ws/portalfiles/portal/158690690/Evaluatingnoveltypdf.pdf#page=33">Corporate funding</a></td>
+<td>Textual novelty and share of requested funds for 556 R&amp;D proposals</td>
+<td>Criscuolo and colleagues estimate an interior peak. The 39% beyond it is a share of proposals, not a rejection rate.</td>
+</tr>
+<tr>
+<td><a href="https://gwern.net/doc/statistics/bias/2016-boudreau.pdf#page=12">Biomedical evaluation</a></td>
+<td>150 proposals, 142 evaluators, 2,130 assignments</td>
+<td>Boudreau and colleagues randomized assignments. Their analysis of 689 assessments with extra controls distinguishes the most novel fifth. Expertise, novelty and quality are different variables.</td>
+</tr>
+<tr>
+<td><a href="https://lirias.kuleuven.be/retrieve/0c8bc173-45c7-4807-8bdd-916f4eda1a85#page=15">ERC funding</a></td>
+<td>Publication histories of applicants to calls in 2007–13</td>
+<td>The sample of 10,036 supplied 8,688 observations for the main regressions. Table 1, column 5 uses sampling weights. Its probit coefficients for citation hit alone, both, neither and novelty alone are .457, .257, 0 and −.180. They order fitted chances at common controls. They are not percentage points.</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/36395142/">Journal acceptance</a></td>
+<td>27,323 submissions to 49 journals</td>
+<td>The 6.5 percentage point advantage concerns the extremes of a different measure in other fields. A universal rejection penalty would have trouble explaining it.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How the ERC decision can disappear from view.</strong> <a href="https://lirias.kuleuven.be/retrieve/0c8bc173-45c7-4807-8bdd-916f4eda1a85#page=17">Columns 6–7 and the accompanying comparisons</a> give first-stage coefficients of .501 and .271 for high citation histories without and with high novelty. At stage two the figures are .177 and .145. The second comparison conditions on 6,369 survivors. Among applicants without citation hits, the coefficients on novelty are −.098 and −.231 respectively. Use the authors’ tests within stages. A significant estimate at one stage and an insignificant estimate at another do not by themselves establish a significant difference across stages. The <a href="https://lirias.kuleuven.be/retrieve/0c8bc173-45c7-4807-8bdd-916f4eda1a85#page=21">host breakdown</a> uses shares of ERC grants to define top institutions. Sorting into prestigious institutions could contribute to the pattern.</p>
+<p><a href="https://lirias.kuleuven.be/retrieve/0c8bc173-45c7-4807-8bdd-916f4eda1a85#page=15">Reinhilde Veugelers, Jian Wang and Paula Stephan</a> looked at the five years of papers preceding applications to the European Research Council. Did the applicant have a paper in the top one percent for citations? A paper in the top one percent for novelty, judged by the unusualness of the journals its references brought together? In the principal analysis of 8,688 applications, the adjusted order of success went as follows.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="ERC applications by prior record"><table>
+<thead>
+<tr>
+<th scope="col">Prior record</th>
+<th scope="col">Order</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A citation hit alone</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Both distinctions</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Neither</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Exceptional novelty alone</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<p>Compare the records with a citation hit. The more original record comes second. Compare the records without one. It comes last.</p>
+<p><a href="https://lirias.kuleuven.be/retrieve/0c8bc173-45c7-4807-8bdd-916f4eda1a85#page=17">At which stage?</a> For the highly cited the disadvantage showed up at the first cut. Among those who reached full evaluation it was no longer detectable. For the others it showed up at full evaluation. Imagine auditing the treatment of the most accomplished applicants by examining how the panel dealt with their full proposals.</p>
+<p>For early-career applicants the disadvantage was concentrated <a href="https://lirias.kuleuven.be/retrieve/0c8bc173-45c7-4807-8bdd-916f4eda1a85#page=21">outside the leading host institutions</a>. At the hosts with the largest shares of ERC grants, among young applicants with a citation hit, the authors even found an advantage. An institution may be able to lend you the standing to be adventurous. It is quite a favor to have to ask at the beginning of an independent career.</p>
+<p><a href="https://gwern.net/doc/statistics/bias/2016-boudreau.pdf#page=12">Kevin Boudreau and colleagues</a> distributed 150 biomedical proposals among 142 evaluators, producing 2,130 assignments. The assignments were randomized. Reviewers <em>closer</em> to the subject gave lower marks. In the 689 assessments for which the researchers could use additional controls, scores rose at low levels of novelty and took their beating in the most novel fifth. Nobody randomized how original a proposal was. The authors thought limits on what experts could absorb explained their findings better than self-dealing. In <a href="https://gwern.net/doc/statistics/bias/2016-boudreau.pdf#page=13">Table 6, model 1</a> the distance by novelty interaction is −.38 with standard error 1.06 in the 689 internal-submitter assessments, with proposal and evaluator fixed effects. This is an imprecise test of a threat inferred from proximity. Nobody assigned the evaluators a loss of future authority.</p>
+<p><strong>When the count is taken.</strong> <a href="https://lirias.kuleuven.be/retrieve/bee1a420-3fb1-4f12-904f-845eb62be042#page=34">Wang, Veugelers and Stephan, Tables 4–5</a>, compare the top novelty category to no new pairings in the eligible set. The dependent variable is membership in the top 1% by citations. The log odds coefficients for years 2, 3, 4 and 15 are −.29, −.03, .14 and .45. Transform b by 100(exp(b) − 1). Table 4 gives .451 at 15 years. The comparison changes sign even though we keep the classification fixed. Requiring reuse within three years means this is a retrospective classification. It would be impossible to apply the same rule prospectively at year two. The corpus contains 661,643 papers. Table 5 uses 661,387 in the two-year column and 661,414 at three, four and fifteen years. The comparison with the duration of a fellowship is mine.</p>
+<p>Publication can reward an unusual bibliography. Across <a href="https://pubmed.ncbi.nlm.nih.gov/36395142/">27,323 submissions to forty-nine journals</a> in the life and physical sciences, papers in the top fifth on a different measure of unusual journal combinations enjoyed a 6.5 percentage point acceptance advantage over the bottom fifth.</p>
+<p><a href="https://lirias.kuleuven.be/retrieve/bee1a420-3fb1-4f12-904f-845eb62be042#page=34">Follow the papers long enough</a> and you can even make a disadvantage change sign. In a study of 661,643 papers the authors compared the most novel one percent with papers making no qualifying new pairing. For the former, the adjusted odds of reaching the top one percent for citations were 25 percent lower after two years. At three years the estimate was 3 percent lower, indistinguishable from even. At four it was 15 percent higher. At fifteen, 57 percent higher. The definition of novelty itself used three years of subsequent history. <a href="https://refactor.press/essays/the-thirty-six/evidence">The intervening years and the catches are worth looking at</a>.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Relative odds of a citation hit by time allowed"><table>
+<thead>
+<tr>
+<th scope="col">Time allowed</th>
+<th scope="col">Relative odds for the most novel papers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Two years</td>
+<td>25% lower</td>
+</tr>
+<tr>
+<td>Three years</td>
+<td>3% lower, indistinguishable from even</td>
+</tr>
+<tr>
+<td>Four years</td>
+<td>15% higher</td>
+</tr>
+<tr>
+<td>Fifteen years</td>
+<td>57% higher</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Whose familiarity matters.</strong> <a href="https://www.nber.org/system/files/working_papers/w33495/w33495.pdf#page=89">Azoulay and Greenblatt, NBER working paper 33495, October 2026 revision, Appendix Table E3</a>, columns 2–3, use 82,291 grant cycles for 35,068 investigators. Mean renewal was .427. My fitted contrast moves ten percentage points of the pairs between two categories both new to the investigator. It gives 100 × .10 × (−.161 − .070) = −2.31 percentage points. The pool covers other investigators’ projects funded in the same NIH institute in the last year of the grant cycle and reviewed by the section that reviewed the original application. It approximates familiarity. Submission decisions are among the possible causes of nonrenewal.</p>
+<p>On the NIH study’s main novelty measure the association with renewal went the other way. The data do not show whether every investigator sought renewal. <a href="https://refactor.press/essays/algebraic-k-theory-record/access#access-through-personal-connections">Karoubi and Panin’s accounts</a> of individual interventions illustrate how senior sponsorship can change access. They cannot tell us how often it does.</p>
+<p>Suppose the professor is delighted to be put out of business. How much of the work her proof will save will he have seen in time to put it in her letter?</p>
+<p><a href="https://refactor.press/essays/algebraic-k-theory-record/access#access-through-personal-connections">Max Karoubi recalls</a> that when the CNRS turned down his first application, Henri Cartan telephoned and the decision changed within days. Ivan Panin recalls getting an invitation to Northwestern because people wanted to meet a student of Andrei Suslin.</p>
+<p>There is room for a great deal of originality in the world so long as somebody on the committee has been there before.</p>
+<span id="12-15-the-careers-one-gets-to-count" aria-hidden="true"></span><span id="14-20-the-careers-one-gets-to-count" aria-hidden="true"></span><span id="16-24-the-careers-one-gets-to-count" aria-hidden="true"></span><span id="19-28-the-careers-one-gets-to-count" aria-hidden="true"></span><span id="21-32-the-careers-one-gets-to-count" aria-hidden="true"></span><h2 id="22-34-the-careers-one-gets-to-count">22–34 · The careers one gets to count</h2>
+<p><strong>Time and cumulative advantage.</strong> <a href="https://www.math.harvard.edu/jobs/benjamin-peirce-position-in-mathematics/">Harvard’s fellowship</a> is one example. <a href="https://ems.press/content/book-files/47870#page=95">Hulek and Teschke</a> distinguish posting, publication and citation dates. Their normalized profiles describe fields. They offer no personal deadline for being understood. <a href="https://sc.edu/about/offices_and_divisions/provost/docs/tenure/unit_criteria_tenure/mathematics_2017.pdf#page=5">South Carolina’s criteria</a> explicitly address delays. <a href="https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Van-de-Rijt/boletal-2018.pdf#page=3">Bol, de Vaan and van de Rijt</a> estimate jumps near a Dutch funding cutoff. The differences are 19 points for applying again, 16 for winning and 9 for becoming a full professor. The design concerns marginal applicants. The authors found that departure from academia or emigration did not explain the reapplication gap. An initial award can also buy resources for the next application. Committee deference is unnecessary for cumulative advantage. Absence of a detectable discontinuity in bibliometric output does not establish identical work.</p>
+<p><strong>The morning papers.</strong> I used the IMU announcements for <a href="https://www.mathunion.org/imu-net/archive/2018/imu-net-90b">2018</a> and <a href="https://www.mathunion.org/imu-news/archive/2022/imu-news-113c-special-issue-imu-awards-2022">2022</a>, the two ceremonies allowing twelve full months on both sides in the <a href="https://pageviews.wmcloud.org/faq">modern series</a> at the time of writing. The <a href="https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/concepts/page-views.html">Wikimedia Analytics API</a> records page views, with all access modes and the user traffic category here. These are requests under the exact English Wikipedia titles in the CSV, with redirects unconsolidated. They count neither distinct people nor votes for genius.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="English Wikipedia views around the Fields Medal announcements"><table>
+<thead>
+<tr>
+<th scope="col">English biography</th>
+<th scope="col">Prior 365 days</th>
+<th scope="col">Announcement day</th>
+<th scope="col">After / before</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Caucher Birkar</td>
+<td>3,915</td>
+<td>29,860</td>
+<td>12.72×</td>
+</tr>
+<tr>
+<td>Alessio Figalli</td>
+<td>10,944</td>
+<td>24,818</td>
+<td>3.38×</td>
+</tr>
+<tr>
+<td>Peter Scholze</td>
+<td>59,821</td>
+<td>31,534</td>
+<td>1.57×</td>
+</tr>
+<tr>
+<td>Akshay Venkatesh</td>
+<td>21,989</td>
+<td>27,354</td>
+<td>5.03×</td>
+</tr>
+<tr>
+<td>Hugo Duminil-Copin</td>
+<td>7,861</td>
+<td>18,366</td>
+<td>4.73×</td>
+</tr>
+<tr>
+<td>June Huh</td>
+<td>14,067</td>
+<td>33,109</td>
+<td>6.63×</td>
+</tr>
+<tr>
+<td>James Maynard (mathematician)</td>
+<td>31,329</td>
+<td>22,203</td>
+<td>2.44×</td>
+</tr>
+<tr>
+<td>Maryna Viazovska</td>
+<td>22,466</td>
+<td>30,145</td>
+<td>3.63×</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two day columns compare the previous 365 UTC days with the ceremony date. See <a href="https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/June_Huh/daily/20210705/20220704">June Huh before</a> and <a href="https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/June_Huh/daily/20220701/20220731">in the ceremony month</a>. Omit <a href="https://www.mathunion.org/fileadmin/IMU/ICM2018/static_site/portal/im-more-famous-now-than-i-would-be-jokes-birkar.html">Birkar</a> and five of seven articles still exceed their own prior year on the day. The last column divides the twelve full calendar months after the ceremony month by the twelve before, excluding that month. Its median is 4.18. For Daskalakis, Donoho, Kashiwara, Braverman, Lieb and Mazur, recipients of the corresponding information science, Gauss and Chern awards, the median is 1.54. The Leelavati outreach laureates lacked comparable prior English biographies under the titles checked. These are descriptive comparisons across awards with different audiences and career stages. News coverage and a winner’s biography can matter enormously.</p>
+<p>The downloadable calculations include the 350 monthly figures, 365-day and event-month series for the medalists, exact dates and source queries. Monthly totals were cross-checked against sums of reported daily counts. One date was absent in the daily comparison series for Mark Braverman. The monthly data include that month and match the reported sum.</p>
+<p>Leave out the entire month of the announcement for all eight. Compare the twelve full months after it with the twelve before. The median ratio is 4.18 to one. For the six recipients of the Gauss and Chern distinctions and the Nevanlinna Prize or its successor at the same ceremonies it is 1.54 to one. Those are requests for pages. I have no idea what the readers thought of the mathematicians. One reporter, at any rate, had explained to his readers what it meant to give out four medals.</p>
+<p><strong>Seven slips of paper.</strong> The comparison fixes the first two ceremonies above and the other research distinctions at each, the Gauss Prize, Chern Medal and Nevanlinna Prize or Abacus Medal. The twelve months before exclude the announcement month, as do months 1–12, 13–24, 25–36 and 37–48 after. A Fields title wins a comparison if it received strictly more requests than the other title. All nine pairs previously in the opposite order switched. The same fourteen articles appear repeatedly. Twenty-four comparisons do not give twenty-four independent trials.</p>
+<p>I also required the smallest Fields total to exceed the largest of the other three totals in each individual month. Before the events this worked in none of the 24 months. It worked in 47 of 48 subsequent months for 2018 and 45 of 48 for 2022. The four exceptions were March 2020, February and June 2023 and July 2024. Each fourth year contains the next ceremony. Omit that month and the smallest Fields total still exceeds the largest comparison total, 23,682 against 10,519 for the 2018 group and 31,729 against 18,967 for 2022. All 24 first-year pairs also favor the Fields page using only months seven through twelve, using median daily requests or discarding each article’s thirty busiest days. These are exploratory checks. Visits need not represent familiarity or approval. Age, selection, concurrent news and later work can affect all comparisons. There is no untreated comparison group of equally deserving finalists.</p>
+<p><strong>Every pair at its own ceremony.</strong> Compare each of the four Fields articles with each of the other three at its own ceremony. How often was the Fields article looked up more?</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Fields biographies with more pageviews"><table>
+<thead>
+<tr>
+<th scope="col">Twelve months</th>
+<th scope="col">2018 awards</th>
+<th scope="col">2022 awards</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Before</td>
+<td>7 of 12</td>
+<td>8 of 12</td>
+</tr>
+<tr>
+<td>First year after</td>
+<td>12 of 12</td>
+<td>12 of 12</td>
+</tr>
+<tr>
+<td>Second</td>
+<td>12 of 12</td>
+<td>12 of 12</td>
+</tr>
+<tr>
+<td>Third</td>
+<td>12 of 12</td>
+<td>12 of 12</td>
+</tr>
+<tr>
+<td>Fourth</td>
+<td>12 of 12</td>
+<td>12 of 12</td>
+</tr>
+</tbody>
+</table></div>
+<p>Throw out each article’s thirty busiest days in the first year. I can still do it.</p>
+<p><strong>A shorter follow-up.</strong> For the <a href="https://www.mathunion.org/imu-news/archive/2026/imu-news-138-july-2026">July 23, 2026 awards</a> I used August through November. Exact-title series for Yu Deng and Shayan Oveis Gharan begin in July. No full comparison before the announcement is possible. The four Fields pages totaled 235,412 views over the four months. The outreach recipient Hannah Fry had 1,112,625, having already drawn 1,061,996 in the preceding twelve full months. Outreach is a separate comparison throughout. Ali Nesin’s queried title lacks the 2018 window. The 2022 title for <a href="https://en.wikipedia.org/w/index.php?title=Nikolai_Andreev&amp;action=history">Nikolai Andreev</a> previously <a href="https://en.wikipedia.org/w/index.php?oldid=371808399">redirected elsewhere</a>. I excluded the earlier and transition months from the outreach comparison. Including his page after July 2022 preserves the annual ordering of the top four. The original 350 monthly totals matched the extended series. The CSV includes the query for each title.</p>
+<p><strong>The freedom to change subjects.</strong> <a href="https://gborjas.scholars.harvard.edu/sites/g/files/omnuum4696/files/gborjas/files/jhr2015.pdf#page=26">George Borjas and Kirk Doran, Table 5, panel A</a>, report a post-award interaction of .163 (standard error .036) in 10,911 paper observations. The baseline uses the two most frequent fields and related fields during eligibility. Using the first five career years instead gives .158. The comparison group won other prizes and had above-median citation rates among the contenders. The study uses actual medal years for winners and final eligibility years for comparisons. It has no list of the actual runners-up. A field change need entail neither a breakthrough nor any sense of personal liberation. The closing line of “The letter arrives on time” on p. 19 is an interpretation.</p>
+<h2 id="the-compliment">The compliment</h2>
+<p>There is an ingenious way to get some information about people in his position. <a href="https://www.aeaweb.org/articles?id=10.1257/aer.20161574">Pierre Azoulay, Christian Fons-Rosen and Joshua Graff Zivin</a> studied 3,076 research specialties associated with 452 eminent life scientists who died while still active. They had 31,142 comparison specialties. Relative to the comparison fields, publication by the stars’ collaborators declined. Publication by noncollaborators gradually increased.</p>
+<p>Go a little further than the estimated increase of 8.55 percent. <a href="https://gps.ucsd.edu/_files/faculty/graff-zivin/graff-zivin_publication_funerals_aer.pdf#page=19">Table 4</a> sorts the papers by how often they would eventually be cited relative to others of the same vintage. Here are the estimated changes in annual numbers of papers by noncollaborators.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Papers by noncollaborators"><table>
+<thead>
+<tr>
+<th scope="col">Eventual citation standing</th>
+<th scope="col">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bottom quarter</td>
+<td>−2.8%</td>
+</tr>
+<tr>
+<td>Second quarter</td>
+<td>+0.8%</td>
+</tr>
+<tr>
+<td>Third quarter</td>
+<td>+3.1%</td>
+</tr>
+<tr>
+<td>75th to 95th percentile</td>
+<td>+13.3%</td>
+</tr>
+<tr>
+<td>95th to 99th percentile</td>
+<td>+26.1%</td>
+</tr>
+<tr>
+<td>Above the 99th percentile</td>
+<td>+37.7%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first three estimates are too imprecise to distinguish from zero. The last estimate uses 21,852 fields against 34,218 overall. These are changes in counts. Nobody’s paper acquired a 37.7 percent chance of becoming a classic.</p>
+<p>Across fields there was <a href="https://gps.ucsd.edu/_files/faculty/graff-zivin/graff-zivin_publication_funerals_aer.pdf#page=27">no detectable rise in the noncollaborators’ output</a>. They had been writing other papers. The authors found little sign that the stars themselves were keeping people out through control of journals or grants. They caution against generalizing to pure mathematics.</p>
+<p><strong>Entry after a star’s death.</strong> <a href="https://arxiv.org/pdf/math/9404236#page=13">Thurston’s experience</a> is testimony. <a href="https://www.aeaweb.org/articles?id=10.1257/aer.20161574">Azoulay, Fons-Rosen and Graff Zivin</a> estimate changes relative to comparison fields in the life sciences. The unit counts matter. There were 452 deceased scientists, 3,076 associated subfields and 31,142 comparison subfields. Only 40.9% of the deaths were classified as sudden. The rise was gradual. <a href="https://gps.ucsd.edu/_files/faculty/graff-zivin/graff-zivin_publication_funerals_aer.pdf#page=19">Table 4</a> gives log count coefficients −.028, .008, .031, .125, .232 and .320. As above, exponentiate and subtract one. For the highest citation group .320 with standard error .081 gives +37.7%, with approximate 95% limits of +17.5% and +61.4%. That column uses 21,852 fields out of 34,218 in the overall regression. The differences across columns are descriptive. A formal test comparing two coefficients would require their covariance. Noncollaborators can include people already in the field. <a href="https://gps.ucsd.edu/_files/faculty/graff-zivin/graff-zivin_publication_funerals_aer.pdf#page=27">Section III.E</a> reports that gains largely offset collaborator losses. The researchers found no increase in noncollaborators’ total papers or NIH grants across fields. Displacement of work is different from loss of a career.</p>
+<p><strong>Moscow.</strong> <a href="https://old.mccme.ru/shen/senderov/intelligencer1994.pdf#page=5">Alexander Shen, <em>The Mathematical Intelligencer</em> 16(4), p. 8</a> prints the 1979 figures of Kanevskii and Senderov. <a href="https://web.mit.edu/slava/homepage/articles/Gerovitch-Parallel-Worlds.pdf#page=5">Slava Gerovitch</a> cites Shen. The accounts are dependent. <a href="https://old.mccme.ru/shen/senderov/index.html">Shen’s archive</a> credits V. M. Polterovich with the original compilation. The <a href="https://old.mccme.ru/shen/senderov/mhg-112%2Bpril.pdf#page=2">Moscow Helsinki Group record</a> and the accompanying <a href="https://old.mccme.ru/shen/senderov/mhg-112%2Bpril.pdf#page=3">Kanevskii–Senderov appendix</a> disagree about the 47-person group. In the <a href="https://old.mccme.ru/shen/senderov/mhg-112+pril-scan-color.djvu">original typescript</a> the main report says 14 mathematics prizewinners, the appendix 15. The prizes concern the Moscow and All-Union Olympiads, 1977–79. The final totals include admissions on appeal. Do not replace this table with figures from the <a href="https://mccme.ru/shen/senderov/ig-text.pdf">1980 investigation</a>.</p>
+<p>If a group contains n entrants, w winners and a admissions, the possible number admitted who were winners runs from max(0, a + w − n) to min(a, w). In essay order this gives 0 through 6 and 7 through 14. Across all 56 possible integer tables, 7–20 of 40 winners enter and 26–39 of 47 other students enter. The most favorable table for winners gives 6/26 versus 0/14 and 14/14 versus 26/33 within groups. Both advantages coexist with a pooled disadvantage. On the appendix figures the second interval becomes 8 through 15. There are again 56 possible aggregate tables, and admitted winners range from 8 to 21 out of 41. Everyone else accounts for 25–38 admissions out of 46. These are sharp bounds given only the margins in each version. They say nothing about the odds of admission outside those schools. The underlying evidence documents antisemitism.</p>
+<p><strong>Early achievement.</strong> <a href="https://www.aeaweb.org/articles?id=10.1257/aeri.20190457">Agarwal and Gaule</a> link <a href="https://purehost.bath.ac.uk/ws/files/204885084/11841.pdf#page=12">contest performance to later mathematical outcomes</a>. The <a href="https://purehost.bath.ac.uk/ws/files/204885084/11841.pdf#page=9">accepted manuscript</a> covers 4,710 contestants from 1981 through 2000, retaining each contestant’s last appearance. The <a href="https://www.aeaweb.org/articles?id=10.1257/aeri.20190457">published abstract</a> describes shortfalls of 34% in publications and 56% in citations. The <a href="https://purehost.bath.ac.uk/ws/files/204885084/11841.pdf#page=29">authors’ Table 2</a> estimates −.337 and −.560 for the log of one plus each count. Back-transforming gives about 28.6% and 42.9% lower fitted geometric means of one plus the count. Neither conversion gives exact percentage changes in mean raw counts. I use the doctorate estimate of −.152 (standard error .017) from column 1. Country comparisons cannot by themselves identify the institution responsible. The positive score gradient constrains a theory of pervasive negative selection on problem-solving ability.</p>
+<p><strong>Ability at the upper end.</strong> <a href="https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/826/2013/02/Ferriman_20101.pdf#page=2">Robertson, Smeets, Lubinski and Benbow, Figure 1</a> separate 2,385 participants from three cohorts by age-thirteen SAT mathematics score. After at least 25 years, the highest quarter’s odds relative to the lowest were 7.7 for STEM tenure at a US university ranked in the top fifty by the 2007 list the authors used and 5.9 for at least one STEM publication. These are odds ratios across broad quartiles among already able children. The results are evidence against a general upper penalty. They leave open a local reversal among specialists selected on more than one ability.</p>
+<p><a href="https://www.aeaweb.org/articles?id=10.1257/aeri.20190457">Ruchir Agarwal and Patrick Gaule</a> took attendance early. Even among the 4,710 International Mathematical Olympiad contestants they studied, <a href="https://purehost.bath.ac.uk/ws/files/204885084/11841.pdf#page=12">the better scorers</a> tended to publish more mathematics and were more likely to speak at an International Congress or win a Fields Medal. At comparable scores in the same contest year, entrants from low-income countries were <a href="https://purehost.bath.ac.uk/ws/files/204885084/11841.pdf#page=29">about fifteen percentage points less likely</a> to earn a mathematics doctorate than entrants from rich countries. In their account the points earned on the harder problems were particularly informative.</p>
+<p>Try starting even earlier. <a href="https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/826/2013/02/Ferriman_20101.pdf#page=2">Robertson and colleagues</a> report on 2,385 people already in the top one percent in mathematical reasoning at thirteen. Divide them into quarters by their mathematics scores. The odds of getting tenure in science, technology, engineering or mathematics at a top-fifty American university were 7.7 times as high in the top quarter as in the bottom one.</p>
+<p><strong>The French competitions.</strong> <a href="https://smf.emath.fr/sites/default/files/2026-11/Conseils_CR2027.pdf#page=2">Advice for the 2027 CNRS round</a>, pp. 2–3, specifically values autonomy, the ability to identify new questions and the creation of new methods. <a href="https://smf.emath.fr/sites/default/files/2026-11/Conseils_CR2027.pdf#page=4">Page 4, note 5</a> counts distinct applicants to at least one section 01 junior competition in 2026. The fourteen were ranked on the main list. The document does not say how many took up posts.</p>
+<h2 id="the-private-rating">The private rating</h2>
+<p><a href="https://arxiv.org/pdf/2206.15098#page=17">Ingrid Haegele studied a firm</a> in which a supervisor gave the same worker two ratings at the same time. Other units could see the estimate of his potential for promotion. They could not see the assessment of his performance. A manager can have an excellent reason to keep a good worker to himself. <a href="https://arxiv.org/pdf/2206.15098#page=24">Applications for jobs inside the firm rose</a> when managers rotated, especially among workers with qualifications the firm prized.</p>
+<p>In 2026 the CNRS mathematics competitions in France had <a href="https://smf.emath.fr/sites/default/files/2026-11/Conseils_CR2027.pdf#page=4">416 applicants for junior research positions, 51 people interviewed and 14 on the main list</a>. Just above the footnote giving those numbers, the jury warns other juries against using its interview list to estimate a young colleague’s mathematical worth.</p>
+<p><a href="https://smf.emath.fr/sites/default/files/2026-11/Conseils_CR2027.pdf#page=2">Its advice for the next competition</a> asks letter writers to avoid arguments from authority. It asks candidates to show independence from their supervisors. It wants people who can identify new questions. I should like to read the supervisor’s account of that independence.</p>
+<p><strong>A private assessment and a public one.</strong> <a href="https://arxiv.org/pdf/2206.15098#page=17">Ingrid Haegele, §4.2</a>, studies a firm with distinct performance and potential ratings. Present performance need not predict ability in a more senior job. Haegele estimates systematic differences by manager. In <a href="https://arxiv.org/pdf/2206.15098#page=24">Figure 4 and accompanying text</a>, quarterly internal application rates increased by 2.3 percentage points on average around manager rotations. A standard deviation higher on an index of predicted internal hiring prospects went with a further 1.2 points. Keeping someone valuable on a team provides a different incentive from resisting competition over a research program.</p>
+<p><strong>Whose questions?</strong> <a href="https://www.tandfonline.com/doi/full/10.1080/03075079.2024.2314584">Patsali, Pezzoni and Visentin, Table 4, column 2 and note 14</a> use one minus the largest cosine similarity between thesis and supervisor publication abstracts. Among 42,630 STEM graduates in France the adjusted differences from the least independent quarter were +3.3, +3.6 and +3.9 percentage points. The top two quarters were indistinguishable (p = .622). These estimates are pooled. The authors also report a positive association for mathematics. The outcome was at least one publication with an academic affiliation in years two through six after graduation. It establishes neither employment nor who could replace a method. The sentence about “without” is a thought experiment about what textual distance might miss.</p>
+<p><strong>Even among gold medalists.</strong> Take the <a href="https://www.imo-official.org/results/individual/year/1995/">annual Olympiad results</a> for 1981 through 2000. The 512 gold results give 421 distinct contestant IDs. In the <a href="https://www.mathunion.org/imu-awards/fields-medal">IMU list</a> the perfect scorers selected are Gowers, Perelman, Smirnov, Ngô and Mirzakhani. Tao and Avila are the other two selections. Counting acceptance gives 4/133 and 2/288. Grouping by score on the first gold in the window gives 4/118 and 3/303 selections. In <a href="https://www.imo-official.org/results/individual/year/1987/">1987</a> all gold medalists scored 42. In <a href="https://www.imo-official.org/results/individual/year/1999/">1999</a> none did. The two-sided exact probability for selection under exchangeability is .0348 pooled and .2285 conditioning on the year of first gold in the window. The second calculation convolves hypergeometric distributions and sums probabilities no larger than the observed mass. Seven selections, many choices of comparison and different opportunities to try again preclude a general law.</p>
+<p>A second check matched full normalized names in the <a href="https://www.mathunion.org/icm-plenary-and-invited-speakers">IMU speaker register</a> for 1990–2022, finding 16 of 133 and 8 of 288. Initials, spelling and namesakes can produce errors in either direction. The comparison concerns name matches alone. It cannot classify unmatched individuals as having received no invitation.</p>
+<h2 id="the-chair-in-zurich">The chair in Zurich</h2>
+<p><strong>Page 30.</strong> <a href="https://www.math.uni-bielefeld.de/birep/meetings/wpf2013/wpf2013_siegmund_schultze.pdf#page=10">Siegmund-Schultze’s account of Schur, slides 9–10</a>, gives the passage in English. <a href="https://mathshistory.st-andrews.ac.uk/Publications/Eminger.pdf#page=26">Stefanie Eminger</a> cites Frobenius writing to Robert Gnehm on June 27, 1913 about another mathematician, Carl Friedrich Geiser. For the passage on Schur I have used the historian’s excerpt. I have not seen the entire letter in the <a href="https://doi.org/10.1007/978-3-0348-8608-6_2">documentary collection</a>. The professor says he will not recommend Schur to Zurich and gives a reason which any candidate might be delighted to have read aloud. He wanted him for Berlin. Nothing here establishes an application by Schur, a preference of Schur’s for Zurich, the superiority of Schur to Weyl, the effect of the letter on the Swiss, or envy on the part of Frobenius.</p>
+<p><a href="https://www.deutsche-biographie.de/gnd118795627.html">Deutsche Biographie</a> gives the return to Berlin in 1916, personal professorship in 1919 and succession to Schottky in 1921. <a href="https://www.math.uni-bielefeld.de/birep/meetings/wpf2013/wpf2013_siegmund_schultze.pdf#page=16">The later recommendation</a>, <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Hopf/">the St Andrews biography</a> and <a href="https://math.ethz.ch/the-department/history/early-20th-century.html">the ETH chronology</a> supply the passage back to Hopf. I give the year of the appointment and leave the precise date of Schur’s letter open.</p>
+<p>For an instructive complication see <a href="https://ems.press/content/serial-issue-files/13706?nt=1#page=34">the Berlin discussion of Landau and Landau’s case for Schur, pp. 32–33</a>. Berlin used the claims of Schur against proposing Landau for a chair. Landau later wrote at length in support of electing Schur to the Göttingen Society of Sciences. It does not follow that Landau had known what Berlin had written.</p>
+<h2 id="the-second-telephone-call">The second telephone call</h2>
+<p><strong>Page 28.</strong> This calculation makes up all the chances of a favorable report just as the one-vacancy calculation does. It introduces a rule for second choices. There are two vacancies at different departments. An applicant prefers either job to none. Fix the applicants’ preferences before drawing. Conditional on the nature of the best candidate’s paper, all reports and department draws are independent. A candidate needs two yeses at a department to be on its list at all. After each choice remove all that person’s tickets from that department’s urn. There may be nobody to call.</p>
+<p>For fixed exposure let pᵢ be one department’s chance of putting i first and rᵢⱼ its chance of putting i first and j second. Then the chance of hiring j is <strong>2pⱼ − pⱼ² + Σᵢ≠ⱼ pᵢ rᵢⱼ</strong>. The sum counts duplicate first offers to someone else and a subsequent offer to j. Average the answer over exposure <em>after</em> computing it. The two departments are exchangeable, so any fixed strict applicant preferences give the same rates. With three departments and offers continuing until no further match is possible, exact enumeration gives a middle advantage of 5.68 to 6.38 points across fixed strict preferences with fresh reports.</p>
+<p>To answer the question about stopping on page two, keep the other two files unchanged and let the author of the last file have six tickets and probability .94 per reader if she stops. The two stronger files now look the same. She gets a job with probability .7641. Restoring the ninth, eighth and seventh tickets raises that to .8388 with probability .95 per reader and lowers it to .6134 with probability .76. The change in how she presents her work changes her apparent standing. This is a stipulated comparison. It estimates nothing about the actual costs of candor.</p>
+<h2 id="what-to-send">What to send</h2><figure id="two-pages-or-three" style="margin:1.6em 0;padding:1em;border:1px solid currentColor;border-radius:6px;font-variant-numeric:tabular-nums"><figcaption><strong>Should she send page three?</strong><br>Choose the chance that page three is dangerous. For the split, a fair coin decides which department receives the third page. Each line gives the chance of getting a job in the two-department example. The risks are hypothetical.</figcaption><details name="risks" style="margin:0.65em 0 0;border-top:1px solid currentColor;padding-top:0.55em"><summary style="cursor:pointer"><strong>0%</strong> · No risk</summary><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Her chance with two pages</span><strong>76.41%</strong></div><div aria-hidden="true" style="width:76.4148%;height:6px;background:currentColor;border-radius:2px"></div></div><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Her chance with three</span><strong>83.88%</strong></div><div aria-hidden="true" style="width:83.8773%;height:6px;background:#138574;border-radius:2px"></div></div><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Her chance with one of each</span><strong>80.50%</strong></div><div aria-hidden="true" style="width:80.4965%;height:6px;background:#8764aa;border-radius:2px"></div></div><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Rival if she sends three</span><strong>73.29%</strong></div><div aria-hidden="true" style="width:73.2900%;height:6px;background:#be772f;border-radius:2px"></div></div><div style="font-size:.88em">With three pages, her chance of at least one first offer is 74.84%. Her rival’s is 56.45%.</div></details><details name="risks" open style="margin:0.65em 0 0;border-top:1px solid currentColor;padding-top:0.55em"><summary style="cursor:pointer"><strong>35%</strong> · A page for one department</summary><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Her chance with two pages</span><strong>76.41%</strong></div><div aria-hidden="true" style="width:76.4148%;height:6px;background:currentColor;border-radius:2px"></div></div><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Her chance with three</span><strong>75.99%</strong></div><div aria-hidden="true" style="width:75.9893%;height:6px;background:#138574;border-radius:2px"></div></div><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Her chance with one of each</span><strong>76.67%</strong></div><div aria-hidden="true" style="width:76.6657%;height:6px;background:#8764aa;border-radius:2px"></div></div><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Rival if she sends three</span><strong>75.38%</strong></div><div aria-hidden="true" style="width:75.3841%;height:6px;background:#be772f;border-radius:2px"></div></div><div style="font-size:.88em">With three pages, her chance of at least one first offer is 67.41%. Her rival’s is 61.27%.</div></details><details name="risks" style="margin:0.65em 0 0;border-top:1px solid currentColor;padding-top:0.55em"><summary style="cursor:pointer"><strong>50%</strong> · Her rival gets ahead</summary><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Her chance with two pages</span><strong>76.41%</strong></div><div aria-hidden="true" style="width:76.4148%;height:6px;background:currentColor;border-radius:2px"></div></div><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Her chance with three</span><strong>72.61%</strong></div><div aria-hidden="true" style="width:72.6087%;height:6px;background:#138574;border-radius:2px"></div></div><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Her chance with one of each</span><strong>75.02%</strong></div><div aria-hidden="true" style="width:75.0239%;height:6px;background:#8764aa;border-radius:2px"></div></div><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Rival if she sends three</span><strong>76.28%</strong></div><div aria-hidden="true" style="width:76.2816%;height:6px;background:#be772f;border-radius:2px"></div></div><div style="font-size:.88em">With three pages, her chance of at least one first offer is 64.23%. Her rival’s is 63.34%.</div></details><details name="risks" style="margin:0.65em 0 0;border-top:1px solid currentColor;padding-top:0.55em"><summary style="cursor:pointer"><strong>100%</strong> · The penalty is certain</summary><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Her chance with two pages</span><strong>76.41%</strong></div><div aria-hidden="true" style="width:76.4148%;height:6px;background:currentColor;border-radius:2px"></div></div><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Her chance with three</span><strong>61.34%</strong></div><div aria-hidden="true" style="width:61.3401%;height:6px;background:#138574;border-radius:2px"></div></div><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Her chance with one of each</span><strong>69.55%</strong></div><div aria-hidden="true" style="width:69.5514%;height:6px;background:#8764aa;border-radius:2px"></div></div><div style="margin:.55em 0"><div style="display:flex;gap:.5em;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-size:.9em"><span>Rival if she sends three</span><strong>79.27%</strong></div><div aria-hidden="true" style="width:79.2731%;height:6px;background:#be772f;border-radius:2px"></div></div><div style="font-size:.88em">With three pages, her chance of at least one first offer is 53.62%. Her rival’s is 70.22%.</div></details></figure>
+<p><strong>Page 32.</strong> The three comparisons assume the applicant submits the same version to both departments. They use the same two vacancies and the same rule for a second offer as <a href="https://refactor.press/essays/the-thirty-six/evidence#the-second-telephone-call">the calculation on page 28</a>. Keep the other two candidates in the draw when the third submits two pages. Use the state probabilities in the original calculation. Write g for the probability that the third page is dangerous. Here are the percentages before rounding to the two places printed in the essay, from <strong>fifth/second_call.py</strong>.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Outcomes in two departments by exposure"><table>
+<thead>
+<tr>
+<th scope="col">Outcome</th>
+<th scope="col">Harmless</th>
+<th scope="col">Dangerous</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Job for her, submitting three pages</td>
+<td>83.8772763</td>
+<td>61.3401168</td>
+</tr>
+<tr>
+<td>Job for her rival, if she submits three</td>
+<td>73.2900267</td>
+<td>79.2731249</td>
+</tr>
+<tr>
+<td>First offer somewhere for her</td>
+<td>74.8363308</td>
+<td>53.6176653</td>
+</tr>
+<tr>
+<td>First offer somewhere for her rival</td>
+<td>56.4528875</td>
+<td>70.2239791</td>
+</tr>
+</tbody>
+</table></div>
+<p>Multiply the first column by 1−g and the second by g, then add. Withholding the result gives her 76.4147527 percent. She improves on submission by withholding as soon as g exceeds (83.8772763−76.4147527)/(83.8772763−61.3401168), or 0.33112. Equating the first two rows gives 0.37122. Equating the last two gives 0.52539. At g = 0.35 her chance on three pages is 75.98927 percent and her rival’s is 75.38411. Each probability concerns getting a job. They need not sum to one. This is a decision about the chance of employment alone. Publication, credit and the pleasure of telling somebody how a problem can be solved may be excellent reasons to submit the page anyway. The assumed penalty on a dangerous improvement is an input to this calculation. No estimate of g comes from the appointments or qualifications studied here.</p>
+<h2 id="two-envelopes">Two envelopes</h2>
+<p><strong>Page 33.</strong> Drop the common-file rule. The student can send two pages to both departments, three to both, or one copy of each in either order. These are versions of the same application. Each department sees only the version addressed to it. All reports are fresh and independent conditional on the state of the third page. Use the following per-reader chances and tickets for the student. Two pages give .94 and six tickets. Three give .95 or .76, according to the state, and nine tickets. Leave the other two files alone. The state, the reports and the draw are unknown when she posts the letters. Any coin she uses is independent of them and of the two rivals’ preferences. All three applicants prefer either job to none.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Probability of a job by choice of envelopes"><table>
+<thead>
+<tr>
+<th scope="col">What she posts</th>
+<th scope="col">Harmless</th>
+<th scope="col">Dangerous</th>
+<th scope="col">At 35% danger</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Two pages everywhere</td>
+<td>76.41475%</td>
+<td>76.41475%</td>
+<td>76.41475%</td>
+</tr>
+<tr>
+<td>Three everywhere</td>
+<td>83.87728%</td>
+<td>61.34012%</td>
+<td>75.98927%</td>
+</tr>
+<tr>
+<td>One of each, addresses by fair coin</td>
+<td>80.49651%</td>
+<td>69.55138%</td>
+<td>76.66572%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why a split can help.</strong> Take just the Monday offers. Let p and q be the chances of a first offer at one department on two pages and on three, in a fixed state. Sending one copy of each gives a chance 1 − (1 − p)(1 − q) of at least one offer. Tossing a fair coin to choose between two identical short copies and two identical long ones gives 1 − ((1 − p)² + (1 − q)²)/2. The first chance is larger by (p − q)²/2. Two different envelopes let her change the chance of failing twice. This comparison with an average still leaves us to check whether she beats the <em>better</em> of the two uniform choices. We must also count the second calls.</p>
+<p><strong>Why the addresses matter on Tuesday.</strong> Fix the state again. Call the student j. Write p(A,i) for the probability of i being first in department A and r(A,i,j) for the probability of i first and j second. Apply the same notation to B. For either fixed assignment of the two versions, begin with the chance that j gets an offer on Monday.</p>
+<p><strong>1 − (1 − p(A,j))(1 − p(B,j)).</strong></p>
+<p>For each rival i who prefers A, add p(A,i)r(B,i,j). For each who prefers B, add p(B,i)r(A,i,j). These are disjoint ways for the two departments to call the same rival and for the department turned down to call j next. Interchanging the versions interchanges the two products for <em>each</em> rival. Their average is the same whichever place that rival prefers. Average over the states afterwards.</p>
+<p><strong>What she can guarantee.</strong> At g = .35 a fixed assignment of one long and one short gives between 75.77395% and 77.55748% as the preferences vary. The coin gives 76.66572% for each of the four possible pairs of preferences. Its gain over two short copies is about a quarter of a percentage point. Its line crosses that for two long copies at g = .2916457 and that for two short at g = .3729292. It beats both between the crossings.</p>
+<p>Could she guarantee more by any lottery over the four ways of addressing the envelopes? Take just two possible worlds. In one both rivals prefer A. In the other both prefer B. Average her chances over these worlds, giving each half the weight. Either fixed split then earns just what the address coin earns. Each uniform choice earns its own rate. No lottery over the four can average more than the largest of the three rows. In at least one world she does no better than that average. But the best row gives her its value in <strong>every</strong> world. Thus she has the best possible guarantee at every g. We have used the two worlds to bound a guarantee. We have made no guess about the actual distribution of preferences.</p>
+<p><strong>What if the departments talk?</strong> Return to the two uniform choices. As in <a href="https://refactor.press/essays/the-thirty-six/evidence#three-departments">Three departments</a>, let the departments share zero, one or both reports on each file. Condition on the state and the shared reports before combining the two departments’ chances. The danger at which sending two short copies starts to pay falls from 33.11 percent to 27.64 to 21.86. These numbers compare identical copies. To value different copies with shared readers one would have to say what those readers had seen and what they told the departments.</p>
+<p><strong>Cantor’s withdrawal.</strong> <a href="https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6089-11511_2006_Article_BF02394569.pdf#page=37">Documents VII and VIII, pp. 101–103</a>, give the German letters of March 9 and 15, 1885. Compare <a href="https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6089-11511_2006_Article_BF02394569.pdf#page=41">the retrospective on p. 105</a>. Cantor’s later opinion of the journal’s vulnerability to Berlin is evidence of his own view. It would be a mistake to read it into Mittag-Leffler’s motives. Publication was offered and Cantor asked for the manuscript back. The example of an application that might win the mathematicians over, on p. 101, was a decision of the continuum hypothesis. This was an illustration of what might impress them. He did not insist on it. On <a href="https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6089-11511_2006_Article_BF02394569.pdf#page=38">p. 102</a> he suggests printing or lithographing the work privately for the students. His proposal to omit passages marked in pencil applies if Cantor elects to publish immediately in <em>Acta</em>. He asks for instructions. These lines do not tell us which passages he marked.</p>
+<h2 id="three-departments">Three departments</h2>
+<p><strong>Monday in three departments.</strong> The three applicants and the ticket weights come from One vacancy. Only the best can be exposed. The probability of exposure is one half and the state persists across departments. Conditional on that state, ordinary per-reader chances are .80, .94 and either .95 or .76. Each file needs two favorable reports. For each applicant draw zero, one or two common reports, then enough independent reports at each department to complete the file. Across applicants the draws are independent. Draw each department’s ticket independently. When all fail, the department makes no offer. The denominator includes those contests.</p>
+<p>Conditional on exposure status and the common reports, call the chance of the candidate receiving the first offer at one department <em>p</em>. The chance at one or more of three is <strong>1 − (1 − p)³</strong>. Average that quantity over the common reports and the two exposure states. Averaging <em>p</em> first would throw away the very dependence we want to measure. The break-even exposure fractions for the best versus the middle are 51.23, 46.71 and 42.52 percent with zero, one and two common reports. The calculation in <strong>three_departments.py</strong> uses exact fractions. <strong>independent_offer_check.py</strong> enumerates joint shortlists. These are hypothetical first offers. The model has no later rounds. <a href="https://doi.org/10.1257/mic.20170115">Haeringer and Iehlé</a> show the value of linking rankings across real French mathematics positions. Departmental rankings cannot also serve as an independent measure of mathematical merit.</p>
+<p>Here are the chances of getting at least one first offer. I can change them quite appreciably without any of the departments being able to tell from its own records that I have done anything.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Chances of an offer from three departments"><table>
+<thead>
+<tr>
+<th scope="col">Who reads each file</th>
+<th scope="col">Middle</th>
+<th scope="col">Best</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Just one department</td>
+<td>39.72%</td>
+<td>40.87%</td>
+</tr>
+<tr>
+<td>Three, two new reports apiece</td>
+<td>77.51%</td>
+<td>77.89%</td>
+</tr>
+<tr>
+<td>Three, one report shared</td>
+<td>73.52%</td>
+<td>72.42%</td>
+</tr>
+<tr>
+<td>Three, both reports shared</td>
+<td>68.93%</td>
+<td>66.24%</td>
+</tr>
+</tbody>
+</table></div>
+<p>For each applicant let the three departments write to the same professor. He very sensibly sends three copies of the same letter. Each department gets a second letter of its own. Each draws its own ticket.</p>
+<p>There goes her lead.</p>
+<p><strong>The best mathematician gets more offers from every department. The next best has a better chance of getting an offer somewhere.</strong></p>
+<p>An offer of a second job is of comparatively little use to a man who needs one. He is very well placed to get it. His letter has already got him an offer.</p>
+<p>In this table I have counted simultaneous first offers in an imaginary competition. A real department can try again when turned down. I should like to know how far down the list it gets and who supplied the letters. How many independent judgments of her mathematics did the student get for the price of three applications?</p>
+<h2 id="before-a-committee-votes">Before a committee votes</h2>
+<p><strong>The vacancy you never hear about.</strong> <a href="https://www.gregoryvlane.com/pdfs/Employability_Training_Project.pdf#page=30">Chiplunkar, Kelley and Lane, Table 2</a>, varied whether students informed of paid work had to compete for it. In 2,781 observations on pairs of students, informing a friend raised the chance of hearing from that friend by 19.1 percentage points for the comparison group and 11.6 when the recipient had higher grades under competition. With a guarantee the corresponding figures were 16.5 and 25.0. The advantage of higher grades went from +8.5 to −7.5 points. The difference between these two differences has p = .02. Competition was varied experimentally. Relative grades were observed. <a href="https://poverty-action.org/sites/default/files/publications/Job%20Networks.pdf">Beaman, Keleher and Magruder</a> found no clear deterioration in referral quality from making competition more salient in another setting.</p>
+<p><strong>An application that gets worse as the grades improve.</strong> <a href="https://www.asanet.org/wp-content/uploads/attach/journals/apr18asrfeature.pdf#page=9">Natasha Quadlin</a> sent 2,106 fictitious applications to 1,053 real vacancies. Grades were randomized. Major GPA was .05 higher than cumulative GPA. These counts of callbacks are reconstructed from the published illustrations and Table 1. One integer solution survived the tolerances in the accompanying program. The author chose the bands during analysis.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Applicants by grades and decision"><table>
+<thead>
+<tr>
+<th scope="col">Applicants</th>
+<th scope="col">GPA 3.21–3.59</th>
+<th scope="col">GPA 3.60–3.95</th>
+<th scope="col">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Women, all three majors</td>
+<td>44/259</td>
+<td>25/267</td>
+<td>−7.63 points</td>
+</tr>
+<tr>
+<td>Women, mathematics</td>
+<td>14/89</td>
+<td>7/86</td>
+<td>−7.59 points</td>
+</tr>
+<tr>
+<td>Men, mathematics</td>
+<td>13/84</td>
+<td>20/86</td>
+<td>+7.78 points</td>
+</tr>
+<tr>
+<td>All mathematics</td>
+<td><strong>27/173</strong></td>
+<td><strong>27/172</strong></td>
+<td>+0.09 points</td>
+</tr>
+</tbody>
+</table></div>
+<p>Among women across majors the two-sided Fisher comparison gives p ≈ .010. For mathematics women alone it gives p ≈ .163 and an approximate 95 percent interval for the change of −17.5 to +2.3 points. The significant comparison between men and women in the top mathematics band asks a different question. The text gives 24 percent for top mathematics men where the reconstructed figure gives 23.26. There is substantial uncertainty in the subgroup comparisons and no adjustment here for trying several. The twenty-seven callbacks in each of the pooled mathematics groups conceal movements in opposite directions. These were applications by graduates for work. They tell us little about how mathematicians judge a theorem.</p>
+<p><strong>Fear she will leave.</strong> <a href="https://education.umd.edu/sites/default/files/uploads/inline-files/The%20Safest%20Bet.pdf#page=23">O’Meara and colleagues, pp. 23–24</a>, observed five faculty searches. A member of an engineering committee worried that an attractive candidate would get another grant and leave. Other searches valued prestige. Give otherwise identical panels different credible information about acceptance and retention. A penalty that disappears under that intervention can be a genuine loss for the better candidate without supporting my favorite explanation.</p>
+<p><strong>Who speaks first?</strong> <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0287443">Stelmakh and colleagues, Tables 2–3</a>, randomized encouragement to open discussion on 1,544 contested ICML papers. The most positive reviewer opened discussion for 53 against 9 percent of assigned papers. Acceptance went 21 against 25 percent, a difference of −4 points with a 95 percent interval of −8 to +1. These reviewers had already formed initial opinions. The result supplies no evidence of a simple advantage from getting the favorable opinion heard first.</p>
+<p><strong>Page 31.</strong> The independent technical assessment precedes the lotteries. A reader’s private assessment after the lottery can itself have been affected. Compare groups assigned the same mathematics with different stakes in directing the next work. Separate money, credit, retention, reading time and authority. Preselect a small number of primary comparisons and replicate across mathematical problems and readers. The last sentence on page 30 imagines the decisions one person might make under three different circumstances. The comparison across randomly assigned readers can estimate an average effect. It cannot recover all three decisions for one reader on one problem.</p>
+<p><strong>Page 34.</strong> Keep the same paired dossiers when asking a fresh sample to judge their authors. Randomize disclosure of the choice the previous panel actually made. Record unaided recall before supplying names. Distinguish a reader’s ranking from what he thinks each author could have proved. To measure the frequency of comparative judgments in actual reporting, define the award years and newspapers first and code the complete coverage for claims about rank, promise and achievement. A count of page requests can do none of this.</p>
+<p><strong>How to test the two letters.</strong> First ask whether the stronger page reduces the chance of an invitation from readers whose methods it supersedes. Then compare that effect to equally close disinterested readers and to readers who gain a tool. A smaller benefit would be insufficient. The application arm probes the cost of reading more. Independently randomize name visibility and explicit references to predecessors. Compare disclosed and undisclosed bylines within papers. Established and unfamiliar authors may also differ in other ways. Compare paid reading uptake and randomly assigned readings separately, accounting for repeated observations by paper and reader. Reader interests cannot be randomized this way. A differential could reflect genuine technical disagreement. To measure lost careers, follow a cohort through appointments and exits.</p>
+<p>The strongest counterargument starts with Hirzebruch himself. The person best situated to object may be the best advocate. <a href="https://danielle.li/assets/docs/ExpertiseVsBias.pdf#page=2">Danielle Li’s NIH study</a> found evidence consistent with both better information and a favorable bias when influential reviewers had cited the applicant. Stronger applications gained more on her citation-based measure of quality. Prior use of a person’s work and having one’s own work superseded are distinct relationships.</p>
+<p>Count strong letters per request, including refusals in the denominator. Distinguish the effect of the extra page from the effect of choosing the generalization over an equally substantial application. Where feasible let the same reader see different problems in different roles. Define the fields, comparison groups, concentration of evaluators, measures of mathematical quality and career outcomes before looking at the outcomes. Use consenting participants and protect applications and letters. A difference in the chances of an appointment, a choice to suppress work and a change in public ranking are three separate outcomes. The evidence here does not establish their joint frequency.</p>
+<p><strong>An additional randomization.</strong> Cross each version with a lottery over whether the simulated reader’s project competes for the same funds. Keep the other project fixed. Reveal the lottery before the invitation, interview, letter and appointment decisions. Keep the rival file and descriptions of other work fixed. Ask privately about correctness, importance and what the old method can still do. A separate group supplies a pre-lottery assessment of merit. Keep that measurement apart from the decisions whose response to competition is being estimated. Examine both the effect of competition on identical manuscripts and whether that effect is more adverse for the generalization than for the application or the shorter version. Distinguish what the professor knew, what the letter said and what a panel retained. Randomize access to the complete letter or an extract to separate the writer’s discretion from the chairman’s. Anonymize the files and conceal assigned conditions where possible. The mathematics itself can reveal the version. Keep the nomination denominator even when nobody writes. In the observational cohort specify pre-existing projects exposed to loss in advance. Set the date for measuring appointments before following the students. Count the whole entering cohort, those who apply, those who reach a shortlist and those who receive an offer. Record decisions to forgo an application separately from rejection. Track outside offers and choices to withhold work. In the experiment on public memory, measure recall before giving readers a list of names.</p>
+<p><strong>An opportunity cost.</strong> Give her two points for the generalization over two pages alone. Suppose she could have gained twelve points with the first group too by writing the application instead. It paid to write a third page. It cost her ten points to write that one.</p>
+<p>Separately, recruit readers in advance and assign short and full readings at random. If an initial penalty disappears on a full reading, buy more readings. If only a famous name buys you the right to displace an incumbent, I should like to hear considerably less about the disinterestedness of the first five minutes.</p>
+<p>Compare blind evaluations both of assigned problems and of the capacity to replace whole methods. Follow applicants from before the gates, including people who never apply, suppressed drafts shared with consent and all eventual offers. A population reversal concerns the chance per person of an offer somewhere. The review of the letters, the experiment on appointments and the public ranking have different denominators.</p>
+<h2 id="what-the-wider-literature-can-tell-us">What the wider literature can tell us</h2>
+<p>The evidence concerns reading, funding, time to recognition and entry. A single scale of genius would lose those distinctions.</p>
+<p><strong>Is there an IQ ceiling?</strong> <a href="https://www.gutenberg.org/cache/epub/47403/pg47403-images.html#:~:text=This%20concept%20of%20an%20optimum">Hollingworth</a> speculated about leadership among children. <a href="https://simonton.faculty.ucdavis.edu/research/abstracts/abs1/">Simonton’s four models</a> ask how intelligence relative to the group affects influence within it. <a href="https://pubmed.ncbi.nlm.nih.gov/28358529/">Antonakis, House and Simonton</a> estimated a peak near 120 for perceived leadership among managers. To transfer the number to mathematical discovery one would need evidence on a different population and outcome. <a href="https://pubmed.ncbi.nlm.nih.gov/33682520/">Brown, Wai and Chabris</a> found little evidence for broad penalties at high ability across four cohorts totaling 48,558. The <a href="https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/495/2017/03/DoingPsychScience2006.pdf#page=7">Study of Mathematically Precocious Youth review</a> finds consequential differences within the upper tail. Neither study resolves the fate of every exceptionally able individual. I found no basis for assigning numerical odds to the hypothetical 99th and 99.999th percentile candidates.</p>
+<p><strong>Is there a recipe for disguising a breakthrough?</strong> <a href="https://gwern.net/doc/psychology/novelty/2013-uzzi.pdf#page=3">Uzzi, Mukherjee, Stringer and Jones</a> studied 17.9 million publications. In the 1990–2000 comparison the group combining high median conventionality with high tail novelty had a 9.11% citation hit rate against a 5% baseline. A hit reached the top 5% by citations over eight years. The separate peak at the 85th–95th percentile in Figure 4 refers to a paper’s rank on a statistic of journal pairings. It says nothing about the proportion of a manuscript that should sound familiar. <a href="https://www.isi.it/wp-content/uploads/2024/01/new-and-atypical-combinations-an-assessment-of-novelty-and-interdisciplinarity_1-s2.0-S0048733320301414-main.pdf#page=11">Fontana and colleagues, §6.2</a> offer a useful calibration. In their adaptation to physics classification codes, 44 of 61 Nobel-linked or milestone papers scored zero on one new-combination measure.</p>
+<p><strong>Does a growing canon weed out the best people?</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8522281/">Chu and Evans</a> find a relationship between the size of literatures and the persistence of canonical papers. <a href="https://pubmed.ncbi.nlm.nih.gov/36600070/">Park, Leahey and Funk</a> measure disruption through citation patterns. Read the <a href="https://www.nature.com/articles/s41586-026-10787-y">2026 methodological challenge</a> alongside the <a href="https://www.nature.com/articles/s41586-026-10788-x">authors’ reply</a>. Even an uncontested decline would leave the abilities of rejected candidates unidentified. <a href="https://pubmed.ncbi.nlm.nih.gov/27703703/">Smaldino and McElreath</a> model the propagation of research practices under publication incentives. Their model concerns methods adopted by labs.</p>
+<p><strong>Which problems are you free to choose?</strong> <a href="https://web.cs.ucdavis.edu/~rogaway/classes/188/materials/reader-fall09.pdf#page=405">Schmidt’s account</a> is especially good on who assigns the problem. <a href="https://commons.princeton.edu/hum583-f21/wp-content/uploads/sites/283/2021/08/Bourdieu-Homo-Academicus-excerpts.pdf#page=15">Bourdieu, pp. 88–89</a> describes how senior academics can hurry or delay another’s doctorate, publications and appointment. Equating one of his dimensions with actual conceptual disruption goes beyond the measures. <a href="https://www.sciencedirect.com/science/article/abs/pii/S0306987708005902">Charlton</a> offers a personality hypothesis. <a href="https://publications.parliament.uk/pa/cm201012/cmselect/cmsctech/856/856vw22.htm">Donald Braben’s testimony</a> and <a href="https://www.the-scientist.com/grants-without-peer-review-44540">the report on his program</a> give a more concrete lead. Braben reports that 25 of the 26 projects his 1980s Venture Research initiative supported had been rejected elsewhere. This selected portfolio lacks a comparison group. No mathematical guarantee follows.</p>
+<p><strong>Why leave Galois out?</strong> Read the <a href="https://uberty.org/wp-content/uploads/2015/11/Peter_M._Neumann_The_Mathematical_Writings.pdf#page=158">1831 referees’ report</a> beside <a href="https://www.numdam.org/item/JMPA_1846_1_11__381_0.pdf#page=3">Liouville’s 1846 introduction</a>. The original difficulty of checking the argument and its eventual importance can both be real. A recovered genius is evidence that recovery was possible. To estimate how often it failed, we need a list made before recovery.</p>
+<h2 id="about-this-edition">About this edition</h2>
+<p>Henry Shin posed the hypothesis and set the direction of the essay and its revision. OpenAI’s Codex assisted with research, drafting, revision, calculations, source checks and publication. Separate AI reviewers examined the argument, writing and evidence. These were editorial checks, not human peer review. This note follows the distinction between <a href="https://refactor.press/essays/mathematical-life-in-the-age-of-ai#credit-as-an-intellectual-record">contribution and responsibility</a>. The <a href="https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-b23d5b59108b">first edition</a>, the <a href="https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-995fc02a1246">second edition</a>, the <a href="https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-72c3146265d3">third edition</a>, the <a href="https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-2fc03658c565">fourth edition</a>, the <a href="https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-609ae5b6aa19">fifth edition</a> and the <a href="https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-0b406e76e198">sixth edition</a> remain available with their original evidence and calculations.</p>
+<h2 id="reproducing-the-arithmetic">Reproducing the arithmetic</h2>
+<p>Extract the checks ZIP. Run <strong>python attention.py</strong> with Python 3.10 or later for the Wikimedia table and CSV. It uses the included responses unless you add <strong>--refresh</strong>. Run <strong>python selection.py</strong> for the academy estimates and the two-reader example and <strong>python academy_check.py</strong> for the second reconstruction using rounded standard deviations. All three use the Python standard library.</p>
+<p>The third edition adds <strong>python recheck.py</strong> for the daily checks and the deciding reader, <strong>python extend.py</strong> for the four-year totals and the shorter follow-up, <strong>python months.py</strong> for the individual months and later ceremony exclusions, and <strong>python vacancy.py</strong> for the three-way appointment and dependence bounds. Run these in the extracted directory with Python 3.10 or later. All work offline with the included data. Use <strong>--refresh</strong> only with attention.py or extend.py in a separate copy to request new data. The raw series are fixed to the observation periods in the queries. Later revisions to the source data are possible.</p>
+<p>Run <strong>python Checks.py</strong> with Python 3.9 or later. The script is available with the downloads on the evidence page. It contains the Edinburgh crosswalk, rounded study inputs, voting calculation, elapsed days and exhaustive Moscow enumeration. It uses only the standard library. The optional argument is the path to a downloaded IMU scan. In that mode it checks the scan’s SHA-256 against the copy used here. The script checks the transcribed index against the program. It does not extract the original pages, re-estimate regressions or reproduce individual-level data. Intervals use the printed standard errors and a normal approximation on the log scale. Rounding near a boundary can matter.</p>
+<p>The fourth edition adds the <strong>research</strong> directory. Read <strong>research/README.md</strong> for the exact order of commands, software and input digests. The two large sources are the <a href="https://www.roars.it/wp-content/uploads/2014/05/Analisi-ASN_12-Apr-2014_anonimo.xlsx">Gallo workbook</a> and the <a href="https://manuelbagues.com/20151211_Data.zip">authors’ replication ZIP</a>. Supply these separately. The <a href="https://doi.org/10.5281/zenodo.6364742">Martini and colleagues data and codebook</a> are included unchanged under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The other calculations, including the award and first-offer comparisons, are described in the same guide.</p>
+<p><strong>Fifth edition.</strong> In the same ZIP, see <strong>fifth/README.md</strong> for the comparison with evaluators, the linked assessments, the reference calculations, the stricter matching problem, the appointment model with reserves and the reconstruction of the callback experiment. The names in the historical documents are public. The new calculations distribute no applicant-level records.</p>
+<p><strong>Sixth edition.</strong> The working instructions for the new comparisons are in <strong>sixth/README.md</strong>. The folder includes the two checks on the mathematical committees’ written assessments, the comparison of sectors, the Spanish panel analysis and a second implementation, the Italian quartets, and the thresholds in the two-department example. Inputs from the earlier editions remain separately available from their sources.</p>
+<p><strong>Seventh edition.</strong> Run <strong>python seventh/envelopes.py</strong> with Python 3.10 or later. The program enumerates the possible shortlists, first offers and second calls using exact fractions. It checks the address rule and the two-department comparison with common reports. The four rows refer to the rival preferences specified in <strong>seventh/README.md</strong>.</p>
+</article><footer class="essay-end"><div class="text-links essay-download-actions"><a href="/essays/the-thirty-six">Read the essay</a><a href="/assets/essays/the-thirty-six.1cd229cfb9f19c01.pdf">Essay PDF</a><a href="/assets/essays/the-thirty-six/evidence.6fbd532b67155d23.md">Evidence (Markdown)</a><a href="/assets/essays/the-thirty-six/checks.8604e79152456c25.zip">Checks (ZIP)</a></div></footer></div></div></main><footer class="footer"><p>© 2026 Henry Shin · Refactor</p><div><a href="/papers">Research</a><a href="/expositions">Mathematics</a><a href="/essays">Essays</a><a href="/refactor">The approach</a><a href="/archive">Tensorgami archive</a><a href="/editions">Editions and archives</a><a href="/about#dated-snapshot">Snapshot verification</a><a href="/site-map">Site map</a><a href="/interests">Interests</a><a href="mailto:hkshin@gmail.com">Email</a><a href="/privacy">Privacy</a><a href="/license">Reuse</a></div></footer></div><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a71397a6ec714ce5',t:'MTc5ODQ5MjY1Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a71397a6ec714ce5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>

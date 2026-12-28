@@ -2,6 +2,10 @@
 
 Mathematical writing by Henry Shin at [refactor.press](https://refactor.press).
 
+## The Inattentive Reader
+
+[The Inattentive Reader](https://github.com/Refacte/refactor-archive/releases/tag/essay-the-inattentive-reader-07e4d251c0c9) follows Luzin’s reply to Kats, the root that disappears from his example and Gantmacher’s reference to page 48. The [third edition of Which Part of It Was Service?](https://github.com/Refacte/refactor-archive/releases/tag/essay-which-part-of-it-was-service-5b93ed6d6185) returns to the two reported letters and the journal records. The [first edition](https://github.com/Refacte/refactor-archive/releases/tag/essay-which-part-of-it-was-service-c595ed068a11), [second edition](https://github.com/Refacte/refactor-archive/releases/tag/essay-which-part-of-it-was-service-b2dc26bc310e) and [previous collection](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v444-examiners-2026-12-28) remain available. [All 24 essays, PDFs and texts](snapshots/v445/README.md).
+
 ## What the Examiners Remembered
 
 [What the Examiners Remembered](https://github.com/Refacte/refactor-archive/releases/tag/essay-what-the-examiners-remembered-d43b3d3194b7) follows the judges of Poincaré’s prize memoir through three accounts of stability and a calculation about a circular orbit. [Which Part of It Was Service?](https://github.com/Refacte/refactor-archive/releases/tag/essay-which-part-of-it-was-service-b2dc26bc310e) adds the two letters reported by Sobolev and the exceptional vectors in Krylov’s method. The [first edition](https://github.com/Refacte/refactor-archive/releases/tag/essay-which-part-of-it-was-service-c595ed068a11) and [previous complete collection](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v443-service-2026-12-28) remain available. [All 23 essays, PDFs and texts](snapshots/v444/README.md).
@@ -32,6 +36,7 @@ For *Only a Proxy*, choose the [fifth edition](https://github.com/Refacte/refact
 
 | Capture date in California | Release | Archived files |
 | --- | --- | --- |
+| December 28, 2026 | [Version 445](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v445-reader-2026-12-28) | [Snapshot and viewer](snapshots/v445/) |
 | December 28, 2026 | [Version 444](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v444-examiners-2026-12-28) | [Snapshot and viewer](snapshots/v444/) |
 | December 28, 2026 | [Version 443](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v443-service-2026-12-28) | [Snapshot and viewer](snapshots/v443/) |
 | December 28, 2026 | [Version 442](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v442-2026-12-28) | [Snapshot and viewer](snapshots/v442/) |
