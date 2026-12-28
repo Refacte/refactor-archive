@@ -2,6 +2,10 @@
 
 Mathematical writing by Henry Shin at [refactor.press](https://refactor.press).
 
+## The Thirty-Six
+
+The complete collection including the sixth edition on mathematical appointments, [evidence and calculations](snapshots/v442/site/essays/the-thirty-six/evidence.html) and the earlier essays. [All 21 essays, PDFs and texts](snapshots/v442/README.md).
+
 ## The Day the Examiner Took the Other Chair
 
 [Read the new essay](https://refactor.press/essays/the-day-the-examiner-took-the-other-chair) · [All twenty works, PDFs and reading texts](snapshots/v436/README.md) · [Only a Proxy, sixth edition](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-3d173aa433d2)
@@ -20,6 +24,7 @@ For *Only a Proxy*, choose the [fifth edition](https://github.com/Refacte/refact
 
 | Capture date in California | Release | Archived files |
 | --- | --- | --- |
+| December 28, 2026 | [Version 442](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v442-2026-12-28) | [Snapshot and viewer](snapshots/v442/) |
 | December 27, 2026 | [Version 436](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v436-other-chair-2026-12-27) | [Snapshot and viewer](snapshots/v436/) |
 | December 27, 2026 | [Version 435](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-27T190423Z-v435) | [Snapshot and viewer](snapshots/v435/) |
 | December 27, 2026 | [Version 434](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-27T185057Z-v434) | [Snapshot and viewer](snapshots/v434/) |

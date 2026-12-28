@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Thirty-Six — Refactor</title><meta name="description" content="Can you lose the job by being the better mathematician? On page two she solves her professor’s hardest problem. On page three she makes his last six papers unnecessary. Would she get a better letter if she stopped a page earlier?"><meta name="refactor-page-path" content="/essays/the-thirty-six.html"><meta name="refactor-collection" content="refactor"><meta name="robots" content="index,follow"><meta name="theme-color" content="#08141b"><link rel="canonical" href="https://refactor.press/essays/the-thirty-six"><meta property="og:title" content="The Thirty-Six — Refactor"><meta property="og:description" content="Can you lose the job by being the better mathematician? On page two she solves her professor’s hardest problem. On page three she makes his last six papers unnecessary. Would she get a better letter if she stopped a page earlier?"><meta property="og:type" content="article"><meta property="og:url" content="https://refactor.press/essays/the-thirty-six"><meta property="og:image" content="https://refactor.press/assets/brand/the-thirty-six.99b406efbb7b41af.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Thirty-Six by Henry Shin — The Goldilocks problem in mathematics"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://refactor.press/assets/brand/the-thirty-six.99b406efbb7b41af.png"><link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png?v=8be7135d0d95"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=8be7135d0d95"><link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png?v=8be7135d0d95"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/personal.css"><link rel="stylesheet" href="/assets/interests.css"><link rel="stylesheet" href="/assets/expositions.css"><link rel="stylesheet" href="/assets/navy-metal.css"><link rel="stylesheet" href="/assets/calculi.css"><link rel="stylesheet" href="/assets/refactor.css"><script defer src="/assets/analytics.js" data-tensorgami-analytics="v1"></script></head><body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="masthead"><a class="brand" href="/" aria-label="Refactor home"><img class="brand-emblem" src="/assets/brand/refactor-mark.svg?v=8be7135d0d95" width="48" height="48" alt="Refactor monogram" fetchpriority="high">Refactor</a><nav class="nav" aria-label="Main navigation"><a href="/papers">Research</a><a href="/expositions">Mathematics</a><a href="/essays" aria-current="true">Essays</a><a href="/about">About</a></nav></header><main id="main">
+      <header class="page-heading essay-heading"><p class="eyebrow"><a href="/essays">Essays</a> / Mathematics and recognition</p><h1>The Thirty-Six</h1><p class="essay-deck">The Goldilocks problem in mathematics</p><p class="byline">Henry Shin · 55 min read · <time datetime="2026-12-27">December 27, 2026</time> · Revised <time datetime="2026-12-28">December 28, 2026</time> · Sixth edition</p><div class="text-links essay-download-actions" role="group" aria-label="Download editions of The Thirty-Six" data-essay-downloads="the-thirty-six"><span class="essay-download-label" aria-hidden="true">Download</span><a href="/assets/essays/the-thirty-six.8ab210c1cfcb2e64.pdf" aria-label="Download PDF of The Thirty-Six">PDF</a><a href="/assets/essays/the-thirty-six.984357f84343bfc1.md" aria-label="Download text of The Thirty-Six (.md)">Text (.md)</a><a class="essay-collection-link" href="/essays/the-thirty-six/evidence">Evidence and calculations</a></div><nav class="edition-paths" aria-label="Key passages and editions"><a href="#the-third-page">The third page</a><a href="#the-next-election">The election</a><a href="#the-morning-papers">The morning papers</a><a href="#one-vacancy">One vacancy</a><a href="#two-piles-of-applications">Two piles of applications</a><a href="#a-chair-at-saratov">A chair at Saratov</a><a href="#five-reports-in-favor">Five reports in favor</a><a href="#the-chair-in-zurich">The chair in Zurich</a><a href="#what-to-send">What to send</a><a href="https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-609ae5b6aa19">Fifth edition</a><a href="https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-2fc03658c565">Fourth edition</a><a href="https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-72c3146265d3">Third edition</a><a href="https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-995fc02a1246">Second edition</a><a href="https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-b23d5b59108b">First edition</a><a href="/editions#current-the-thirty-six">Archived files</a></nav></header>
+      <div class="essay-layout"><aside class="essay-sidebar"><nav aria-label="Essay contents"><h2>In this essay</h2><ol><li><a href="#take-the-base-to-be-a-point">Take the base to be a point</a></li><li><a href="#just-right">Just right</a></li><li><a href="#the-third-page">The third page</a></li><li><a href="#the-man-to-put-in-charge">The man to put in charge</a></li><li><a href="#the-general-case">The general case</a></li><li><a href="#a-chair-at-saratov">A chair at Saratov</a></li><li><a href="#two-piles-of-applications">Two piles of applications</a></li><li><a href="#the-man-in-both-piles">The man in both piles</a></li><li><a href="#five-reports-against">Five reports against</a></li><li><a href="#five-reports-in-favor">Five reports in favor</a></li><li><a href="#draw-the-professors-again">Draw the professors again</a></li><li><a href="#two-unknowns">Two unknowns</a></li><li><a href="#the-fifth-teacher">The fifth teacher</a></li><li><a href="#the-mistake-in-somebody-else-s-paper">The mistake in somebody else’s paper</a></li><li><a href="#a-million-sevens">A million sevens</a></li><li><a href="#an-interested-reader">An interested reader</a></li><li><a href="#who-gets-to-stay">Who gets to stay?</a></li><li><a href="#the-next-election">The next election</a></li><li><a href="#one-bad-report">One bad report</a></li><li><a href="#one-vacancy">One vacancy</a></li><li><a href="#what-counts-as-too-new">What counts as too new?</a></li><li><a href="#new-to-whom">New to whom?</a></li><li><a href="#the-letter-arrives-on-time">The letter arrives on time</a></li><li><a href="#the-morning-papers">The morning papers</a></li><li><a href="#seven-slips-of-paper">Seven slips of paper</a></li><li><a href="#the-compliment">The compliment</a></li><li><a href="#count-them-before-they-disappear">Count them before they disappear</a></li><li><a href="#better-at-both">Better at both</a></li><li><a href="#another-department">Another department</a></li><li><a href="#the-second-letter">The second letter</a></li><li><a href="#the-chair-in-zurich">The chair in Zurich</a></li><li><a href="#the-job">The job</a></li><li><a href="#what-to-send">What to send</a></li><li><a href="#the-missing-manuscript">The missing manuscript</a></li><li><a href="#the-index">The index</a></li></ol></nav><a class="back-link" href="/essays">All essays</a></aside>
+        <div class="essay-main"><details class="mobile-contents"><summary>In this essay</summary><nav aria-label="Essay contents on small screens"><ol><li><a href="#take-the-base-to-be-a-point">Take the base to be a point</a></li><li><a href="#just-right">Just right</a></li><li><a href="#the-third-page">The third page</a></li><li><a href="#the-man-to-put-in-charge">The man to put in charge</a></li><li><a href="#the-general-case">The general case</a></li><li><a href="#a-chair-at-saratov">A chair at Saratov</a></li><li><a href="#two-piles-of-applications">Two piles of applications</a></li><li><a href="#the-man-in-both-piles">The man in both piles</a></li><li><a href="#five-reports-against">Five reports against</a></li><li><a href="#five-reports-in-favor">Five reports in favor</a></li><li><a href="#draw-the-professors-again">Draw the professors again</a></li><li><a href="#two-unknowns">Two unknowns</a></li><li><a href="#the-fifth-teacher">The fifth teacher</a></li><li><a href="#the-mistake-in-somebody-else-s-paper">The mistake in somebody else’s paper</a></li><li><a href="#a-million-sevens">A million sevens</a></li><li><a href="#an-interested-reader">An interested reader</a></li><li><a href="#who-gets-to-stay">Who gets to stay?</a></li><li><a href="#the-next-election">The next election</a></li><li><a href="#one-bad-report">One bad report</a></li><li><a href="#one-vacancy">One vacancy</a></li><li><a href="#what-counts-as-too-new">What counts as too new?</a></li><li><a href="#new-to-whom">New to whom?</a></li><li><a href="#the-letter-arrives-on-time">The letter arrives on time</a></li><li><a href="#the-morning-papers">The morning papers</a></li><li><a href="#seven-slips-of-paper">Seven slips of paper</a></li><li><a href="#the-compliment">The compliment</a></li><li><a href="#count-them-before-they-disappear">Count them before they disappear</a></li><li><a href="#better-at-both">Better at both</a></li><li><a href="#another-department">Another department</a></li><li><a href="#the-second-letter">The second letter</a></li><li><a href="#the-chair-in-zurich">The chair in Zurich</a></li><li><a href="#the-job">The job</a></li><li><a href="#what-to-send">What to send</a></li><li><a href="#the-missing-manuscript">The missing manuscript</a></li><li><a href="#the-index">The index</a></li></ol></nav></details><article class="essay-body prose" aria-label="The Thirty-Six"><!-- source-sha256:0b406e76e1983c8d2026ce188ba3a9cd7b40203add95e06a82bf0162e3337099 -->
+<p class="opening" id="the-thirty-six"><strong>Can you lose the job by being the better mathematician?</strong></p>
+<p>I think you can. I think the man we end up calling the genius of his generation can owe his good fortune to the exact distance by which he fell short of you.</p>
+<p>On August 14, 1958, in Edinburgh, Heinz Hopf made a little speech to thirty-six people. A good many of them may have had no idea he was talking to them.</p>
+<p>Eight mathematicians had drawn up lists of candidates for the Fields Medals. Between them they had come up with thirty-eight names. There were two medals. Before announcing the winners, Hopf asked leave to address <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=53">“the thirty-six who will not be named here”</a>.</p>
+<p>He wished to express the committee’s admiration for their work.</p>
+<p>I went looking for one of them. I got as far as Hopf’s account of one of the winners.</p>
+<p>Ten pages later, on <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=63">page lxiii</a>, explaining why René Thom deserved a Fields Medal, Hopf singles out what he regards as the most important application so far of Thom’s theory of cobordism. It is one of the pillars on which Friedrich Hirzebruch’s theory of the Riemann–Roch theorem rests. Hopf counts <em>Hirzebruch’s</em> theory among the most important mathematical advances of recent years.</p>
+<p>Hirzebruch had been the favorite. Five of the eight committee members had put him forward.</p>
+<p>What happened to him?</p>
+<p><a href="https://media.nature.com/original/magazine-assets/d41586-018-00513-8/d41586-018-00513-8.pdf#page=3">Michael Barany found the correspondence</a> in the papers of Oscar Zariski at Harvard. Hopf had struck Hirzebruch and another candidate from consideration. They had recently obtained professorships at distinguished institutions, <a href="https://www.mpim-bonn.mpg.de/de/node/100/index.html">Bonn in Hirzebruch’s case</a>. In Hopf’s estimation they “did not need further encouragement”.</p>
+<p>There is something rather beautiful about the use to which the committee chairman put the achievement of the man who needed no further encouragement. It helped him explain the importance of encouraging somebody else.</p>
+<p><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Thom/">Thom had a professorship too</a>. Hopf called him Professor Thom when he asked him to come forward.</p>
+<p>I think Hopf made an excellent case for Thom. That is what interests me about it. You can make an excellent case for everybody who wins one of these things without ever getting around to the question of what counted against the people who lost.</p>
+<p>I went looking for the man who had written the <a href="https://hirzebruch.mpim-bonn.mpg.de/id/eprint/252/1/Scharlau-HirzebruchUndSeineZeit.pdf#page=75">detailed assessment of Hirzebruch for Bonn in 1955</a>.</p>
+<p>He put Hirzebruch in the front rank of the younger mathematicians of all countries. In parentheses he explained what he meant by younger. Roughly, under forty.</p>
+<p>He had no anxiety about Hirzebruch’s future. He would certainly find a good position somewhere. He hoped Europe could keep him.</p>
+<p>The man was Heinz Hopf.</p>
+<h2 id="take-the-base-to-be-a-point">Take the base to be a point</h2>
+<p>Hirzebruch and Alexander Grothendieck are next to each other on the <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=14">list of one-hour speakers</a>. After the eliminations, according to Barany, the committee considered Grothendieck the most talented of the remaining candidates. There was relatively little in print. They expected him to win in 1962. He <a href="https://www.mathunion.org/imu-awards/fields-medal">won in 1966</a>.</p>
+<p>On <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=172">page 108</a> Grothendieck says that Hirzebruch will explain the Riemann–Roch theorem at the Congress. He takes a moment to say how much stronger the new formulation is. Turn to <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=196">pages 132–134</a> to see Hirzebruch explain what Grothendieck has done to his theorem.</p>
+<p>Start with a holomorphic vector bundle on a smooth complex projective variety X. Hirzebruch integrates a characteristic class over X to get a number, the alternating sum of the dimensions of the cohomology groups of its sheaf of holomorphic sections. Only the part of exactly the right degree contributes.</p>
+<p>Grothendieck gives you somewhere else to go. Take an algebraic morphism from X to another smooth complex projective variety Y. You can form the class upstairs and push it down to Y. Or you can take the alternating sum of the higher direct images and form the class there. <a href="https://refactor.press/essays/the-thirty-six/evidence#1-5-and-29-the-edinburgh-record">The answers agree</a>. Degrees that used to disappear can now have somewhere to land.</p>
+<p>Hirzebruch tells you how to get his theorem back. Take Y to be a point.</p>
+<p>On <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=198">page 134</a> he says that probably the most important application of Grothendieck’s theorem is the ordinary Riemann–Roch theorem. The generalization had made an algebraic proof possible. Embed X in projective space. Using that embedding and the map together, embed X in the product of Y with the projective space. Then project onto Y. Prove the assertion for the pieces and put them back together. Try that if your theorem is only about maps to a point.</p>
+<p>Twice now I had come across Hirzebruch’s theorem in the proceedings where somebody was explaining the most important use of somebody else’s work. The second time the judge was Hirzebruch.</p>
+<p>A year before Edinburgh, at the first Bonn Arbeitstagung, Grothendieck had lectured on the generalization. Fifty years later <a href="https://webdoc.sub.gwdg.de/ebook/serien/e/mpi_mathematik/2007/75a.pdf#page=1">Hirzebruch put down the times</a>. Grothendieck, twelve hours. Hirzebruch, one.</p>
+<p>The man whose work you have just subsumed may be the best friend you have in the world.</p>
+<p>You had better hope he is.</p>
+<h2 id="just-right">Just right</h2>
+<p><a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=54">Hopf said quite publicly</a> how pleased the committee was to recognize two great occupations of mathematicians. Klaus Roth had solved an old problem. Thom had opened a new subject. Barany describes the pair as <a href="https://media.nature.com/original/magazine-assets/d41586-018-00513-8/d41586-018-00513-8.pdf#page=3">“promising but not too accomplished”</a>.</p>
+<p>I have no quarrel with spending encouragement where you think it will do some good. My quarrel is with the subsequent sale of the receipt as a certificate of relative genius.</p>
+<p>Lars Ahlfors worried that giving André Weil a medal in 1950 might suggest that the committee had tried to <a href="https://media.nature.com/original/magazine-assets/d41586-018-00513-8/d41586-018-00513-8.pdf#page=3">“designate the greatest mathematical genius”</a>. At <a href="https://doi.org/10.1016/j.hm.2017.04.002">Hodge’s urging</a> he proposed four medals, for Selberg, Schwartz, Weil and Oscar Zariski.</p>
+<p>Harald Bohr thought Weil had quite enough recognition already. In <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1950.1/ICM1950.1.ocr.pdf#page=141">presenting the case for Laurent Schwartz</a> he took some pains to tell us how much attention Schwartz’s work had attracted.</p>
+<p>How well known should you be, to be worth making famous?</p>
+<p>Selberg and Schwartz won. Eight years later <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=53">Schwartz and Zariski were two of the eight</a>. One had got a medal and the other hadn’t. It was in the papers of the one who hadn’t that Barany found out what had happened to Hirzebruch.</p>
+<p>In 2014, reporting the award to Manjul Bhargava, <a href="https://www.business-standard.com/amp/article/beyond-business/a-professor-who-sees-common-thread-in-sanskrit-music-and-mathematics-114081400051_1.html"><em>Business Standard</em></a> told its readers that he had been chosen “one of the four best mathematicians globally”.</p>
+<p>I have looked up <a href="https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/Statutes%20Fields%20Medal.pdf#page=1">the committee’s instructions</a>. I cannot find where it was asked to do that job.</p>
+<p>In <a href="https://chalkdustmagazine.com/features/how-i-became-a-fields-medal-killjoy/">Michael Barany’s account</a> the practice changed in 1966. An established man could win. There was a rule about birthdays.</p>
+<p><a href="https://garfield.library.upenn.edu/merton/matthew1.pdf#page=1">Robert Merton</a> had a name for the people left out of such a reckoning. The French Academy had forty seats. Consider some of the occupants of the forty-first. Pascal. Descartes. Molière.</p>
+<p>You could fill the forty-first chair handsomely by drawing lots among fifty splendid candidates. I have a more disagreeable suggestion about the way we fill it.</p>
+<p>Hirzebruch had a chair. What interests me is what happens to the mathematician who still needs one. That is where I would look for a Goldilocks principle. At one end you are of no particular use to the people who have to recommend you. At the other you can become a considerable inconvenience to them. In between there is a kind of brilliance for which a department can hardly do enough.</p>
+<p><strong>I suspect that among the very good we sometimes prefer the inferior mathematician precisely because he is inferior.</strong> I think we do it often enough to change the names by which a generation is remembered.</p>
+<p>My bet is that in some parts of mathematics the chance of getting the job actually turns down at the top. There are plenty more very good mathematicians than extraordinary ones. Count how many of each applied. I am betting on the odds for each man.</p>
+<p>The man who would have changed the subject loses the job. The man who will carry it on gets the job. In time we tell the public that nobody of his generation could touch him.</p>
+<h2 id="the-third-page">The third page</h2>
+<p>A professor gives two students the hardest open problem in his program. Each deposits a dated solution before either has heard a word about the other’s progress. One solves it by a brilliant use of his method. The other finds a different proof. By the end of her second page she has the first student’s theorem. On the third she drops a hypothesis and gets the professor’s last six papers into the bargain.</p>
+<p>I would give quite a lot to read the two letters. In particular I would like to know how prominently the second letter features the number six.</p>
+<p>The first student can have the importance of her work certified by a man whose importance it certifies.</p>
+<p>The second needs the same man to testify to how much of his own machinery can be dispensed with.</p>
+<p>Suppose the second student had stopped a page earlier. Would the letter have been better?</p>
+<p>Give the first student a problem ten times as hard. Her stock may go up again. A professor may be delighted to have a student clever enough to do anything he asks. I am interested in how clever it is safe to be about what he asks.</p>
+<p>Let the two students be equally tactful. Let the professor have spent ten years arguing for the necessity of a hypothesis. The first student does something wonderful under that hypothesis. The second discovers why it had looked necessary. She has found the one place where a choice of coordinates introduced it. She changes coordinates.</p>
+<p>Let her be every bit as ingenious with his method too. Give the two women equal gifts in every other respect. Now take away just the ability to see what went wrong with the question.</p>
+<p><strong>Have I improved her prospects?</strong></p>
+<p>That is my Goldilocks problem. A man who has a use for nine tenths of your ability may have an excellent reason to prefer somebody who has only the nine tenths.</p>
+<p>It is a considerable distinction to have asked a question that a much cleverer man than you was required to answer. You may live very handsomely on a succession of such distinctions.</p>
+<p>Suppose the department has been taking your advice for fifteen years about which problems are worth paying people to work on. The first student has just given it a splendid reason to go on taking your advice.</p>
+<p>The second has given it a splendid reason to take hers.</p>
+<p>You may keep every ounce of credit for your six papers. What is at issue is who gets to direct the next six.</p>
+<p><strong>How much of the judgment of the person writing the letter is it safe for her to supersede?</strong></p>
+<h2 id="the-man-to-put-in-charge">The man to put in charge</h2>
+<p>I have a second recommendation concerning Hirzebruch.</p>
+<p>In 1960 the Max Planck Society was considering a proposal for a mathematical institute with Hirzebruch at its head. On July 12 Richard Courant <a href="https://hirzebruch.mpim-bonn.mpg.de/id/eprint/252/1/Scharlau-HirzebruchUndSeineZeit.pdf#page=129">gave his opinion</a>.</p>
+<p>Hirzebruch was one of the very best mathematicians of the younger generation. He was one of the best lecturers Courant knew. Courant had always supported him.</p>
+<p>Courant strongly advised against the proposed arrangement.</p>
+<p>For one thing, it would be a great wrong to mathematics to take such a man away from his students. <a href="https://celebratio.org/media/essaypdf/None_dmv-FH.pdf#page=20">Hirzebruch intended to go on teaching</a>. There was a further difficulty about the students.</p>
+<p>Consider what the brilliant successes of a closely associated group of pure mathematicians had already done to the supply of young people willing to undertake the difficult and less immediately rewarding work of applied mathematics. As Courant saw it, the young were going where the successes were. The pure mathematicians, he was careful to add, were doing it quite unintentionally. Courant feared that to put Hirzebruch in charge of a Max Planck institute would make the ascendancy of abstraction conspicuous to everybody.</p>
+<p><a href="https://smf.emath.fr/system/files/filepdf/gaz-63.pdf#page=29">He allowed that achievement and reputation might well justify it</a>.</p>
+<p>I have no difficulty understanding a man who wants to save applied mathematics from a shortage of good mathematicians. I should like to ask him one question. Would it have been safer to appoint a less persuasive exponent of pure mathematics?</p>
+<p>Courant made other objections to the plan. <a href="https://publications.mfo.de/bitstream/handle/mfo/479/Festschrift_2004.pdf?sequence=1#page=31">He sent Hirzebruch a copy</a>. Hirzebruch himself thought the report decisive. I cannot tell you which argument did the work. The Society had conflicting advice and <a href="https://irma.math.unistra.fr/~schappa/NSch/Publications_files/1985b_HistMPIM.pdf#page=6">turned down the project</a>. Nobody else got the job. <a href="https://www.mpim-bonn.mpg.de/node/91/">Hirzebruch founded a Max Planck institute in Bonn twenty years later</a>.</p>
+<p>I had imagined that to hear a professor say how dangerous a group of exceptionally able mathematicians could be to the recruitment of students to his subject, I should have to get him alone.</p>
+<p>It had escaped me that he might put it in writing and send one of the mathematicians a copy.</p>
+<p>Back to my two imaginary students. Suppose the chairman reads us a passage from each of the two recommendations I have been wanting to see.</p>
+<blockquote>
+<p>“She solved the hardest problem I ever put to a student.”</p>
+</blockquote>
+<blockquote>
+<p>“She has an extraordinary gift for simplification. I can think of six papers of my own which I should now write quite differently.”</p>
+</blockquote>
+<p>There. I have my six.</p>
+<p>Where in the second passage did you learn that she too had solved the problem?</p>
+<h2 id="the-general-case">The general case</h2>
+<p>I have found out what two mathematicians actually said when the younger of them did in general what the elder had been able to do only in special cases.</p>
+<blockquote>
+<p>The general case was then settled by Hirzebruch.</p>
+</blockquote>
+<p>The other author of the paper was Heinz Hopf.</p>
+<p>The journal had <a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/hirzhopf.pdf#page=18">received the manuscript</a> sixty-five days before the speech in Edinburgh. The question concerned the coefficients of two quadratic polynomials. A few lines below the sentence I have quoted the authors go out of their way to commend the cooperation of mathematicians of different generations.</p>
+<p>I have translated the sentence from <a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/hirzhopf.pdf#page=4">the third page</a>.</p>
+<p>I had better be careful about my professor.</p>
+<p>In January 1917 Mikhail Suslin published four pages in the <em>Comptes rendus</em> of the Paris Academy. On <a href="https://archive.org/download/comptesrendusheb164acad/comptesrendusheb164acad.pdf#page=93">page 89</a> he tells us that every Borel set belongs to a certain class of sets he calls A. Does the converse hold?</p>
+<p>On <a href="https://archive.org/download/comptesrendusheb164acad/comptesrendusheb164acad.pdf#page=94">page 90</a> he announces an A-set whose complement in the interval is no A-set. The complement of a Borel set would itself be Borel. There goes the converse.</p>
+<p>That is Suslin’s third page.</p>
+<p>On <a href="https://archive.org/download/comptesrendusheb164acad/comptesrendusheb164acad.pdf#page=95">page 91</a> he tells us where Henri Lebesgue has gone wrong. A Borel set in the plane can have a projection on a line that is no longer Borel.</p>
+<p>I wanted to know how his teacher had taken all this. I had only to go a little further down page 91.</p>
+<p>There begins a paper by Nikolai Luzin. He is already using the results.</p>
+<p>In September <a href="https://doi.org/10.1070/RM1996v051n03ABEH002905">Luzin asked for money for Suslin</a>. He had a good deal to say about what his pupil had managed to do <em>without</em>. The transfinite numbers had seemed indispensable. And there was the discovery about the Borel sets into the bargain.</p>
+<p>I have two recommendations in Suslin’s favor from his teacher that year. Both were written after the discovery.</p>
+<h2 id="a-chair-at-saratov">A chair at Saratov</h2>
+<p>Two years later Suslin wanted a chair at Saratov. Luzin <a href="https://www.mat.univie.ac.at/~neretin/misc/luzin/luz-bolvanka.pdf#page=121">advised against giving it to him</a>.</p>
+<p>In a <a href="https://theor.jinr.ru/~kuzemsky/delo-luzina.pdf#page=268">letter dated July 7, 1936</a> Luzin put it this way, in my translation.</p>
+<blockquote>
+<p>I expressed the opinion that he should not be given a chair there.</p>
+</blockquote>
+<p>He thought it intolerable that a man of Suslin’s talent should do so much teaching at the expense of his scientific work. He thought this the only way to oblige him to get down to research. There had been trouble over preparation for examinations. At a <a href="https://theor.jinr.ru/~kuzemsky/delo-luzina.pdf#page=163">hearing in 1936</a> he spoke of a telegram whose wording he had forgotten. He was unsure how much influence he had had.</p>
+<p>I was coming to a question about the man of rather less talent who might have been allowed to do the teaching.</p>
+<p><a href="https://theor.jinr.ru/~kuzemsky/delo-luzina.pdf#page=164">Aleksandr Khinchin got there before me</a>.</p>
+<p>Khinchin said he had taken Suslin’s place at the Polytechnic in Ivanovo. He had two notes in the Paris proceedings. He didn’t think the two of them could compare in importance with Suslin’s one. Why hadn’t he been put under any such conditions?</p>
+<p>Luzin disputed the comparison. And I have changed towns in the middle of the story. Ivanovo was the post Suslin had left. I have <a href="https://doi.org/10.1070/RM1996v051n03ABEH002905">his letter of resignation and a petition from thirty-five students</a> who wanted to keep him. Khinchin was talking about Ivanovo. I have no rival candidate to show you at Saratov.</p>
+<p><a href="https://old.math.nsc.ru/LBRT/g2/english/ssk/lsp_2.html">Lev Pontryagin</a> had an explanation of the trouble. Luzin’s gifted pupils were getting ahead of him. He attributed the interference with Suslin’s employment to jealousy.</p>
+<p>Pontryagin was a child in 1919. <a href="https://www.mat.univie.ac.at/~neretin/misc/luzin/luz-bolvanka.pdf#page=119">Parts of his account are very doubtful</a>. The hearing took place seventeen years after the event in the course of a very dangerous campaign against Luzin in Stalin’s Russia.</p>
+<p>The man whose word I have for the advice is the one whose word I should like to have had for the jealousy.</p>
+<p>Consider what I am left with if I accept the teacher’s explanation in full.</p>
+<p><strong>Would a little less talent have made it all right to let him teach?</strong></p>
+<h2 id="two-piles-of-applications">Two piles of applications</h2>
+<p>I should like to have a look at a competition in mathematics in which I can see the records of the people who failed.</p>
+<p><a href="https://www.roars.it/unanalisi-della-prima-tornata-asn/">The Italians have obliged</a>.</p>
+<p>In the first round of the Italian national qualification, announced in 2012, six mathematics committees had applications for two ranks of professorship. Of 1,970 applications, 376 were withdrawn. The committees considered 1,594 and passed 750. A man who passed could compete for a job. The committee could have passed everybody.</p>
+<p>I made two piles of a hundred and sixty applications apiece. Every one of the three hundred and twenty had cleared all three of the official medians for its examination.</p>
+<p>In one pile a hundred and two qualified. In the other, seventy-nine.</p>
+<p><strong>I have given you the better figures first. I gave the higher combined ranks on the three official measures to the second pile.</strong></p>
+<p>Here is how I did it. Take the candidates for associate professor in algebra and geometry. Rank the applications on each of the three official measures, having to do with articles, citations and the h-index. Average the three ranks. Put the top tenth in the second pile and the tenth just below in the first. Do the same for full professor. Repeat for the other five committees. Keep files whole and put ties in the middle of the places they occupy.</p>
+<p>You may have an objection to the way I added things up. Pair the files yourself. Insist on the same subject, the same rank of professorship and a strictly higher score in the second pile on <strong>every one of the three measures</strong>. Use each file at most once. Make as many pairs as you can.</p>
+<p>You can make 149. You can have the verdicts in front of you while you choose them.</p>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#two-piles-of-applications">You will still come up at least fourteen qualifications short</a>.</p>
+<p>Eleven files in each pile have to go. I can tell you something about two of them. A failure in the first pile has no possible partner. Neither has a success in the second. So you can throw away at most ten of the first pile’s 102 successes. You must throw away at least one of the second pile’s 79.</p>
+<p>You are left with at least ninety-two against at most seventy-eight. You can actually get ninety-two and seventy-eight.</p>
+<p>There is a trick I have played on you. You may have used the same man in two different pairs, once on each side.</p>
+<h2 id="the-man-in-both-piles">The man in both piles</h2>
+<p>Twenty-three of the anonymous codes in the <a href="https://www.roars.it/wp-content/uploads/2014/05/Analisi-ASN_12-Apr-2014_anonimo.xlsx">workbook</a> occur in both piles. A man might have applied in two subjects. He might have tried for both grades.</p>
+<p>Forbid a second appearance of any code, anywhere. Now you can make 124 pairs. Make all 124 and you can get the deficit down to one.</p>
+<p>You cannot get it down to zero.</p>
+<p>I have a more serious objection. An excellent physicist may have put in for a qualification in mathematics. Another man may have done mathematics so good that his physicist friends have had to read it too. It would be rather easier to distinguish the two if we read them.</p>
+<p>The committees had <a href="https://umi.dm.unibo.it/argomenti-di-attualita/abilitazione-nazionale/">up to twelve of the applicant’s principal papers for associate professor and twenty for full</a>. I have three numbers.</p>
+<p>Try looking the applicants up in the register of university teachers. Does the entry under the applicant’s name match the subject of the application? Names can deceive us too.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Qualification by registered sector and publication record"><table>
+<thead>
+<tr>
+<th scope="col">Qualified</th>
+<th scope="col">Next tenth</th>
+<th scope="col">Top tenth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A match</td>
+<td>71 of 79</td>
+<td>49 of 58</td>
+</tr>
+<tr>
+<td>No exact match</td>
+<td>31 of 81</td>
+<td>30 of 102</td>
+</tr>
+<tr>
+<td>Everybody</td>
+<td>102 of 160</td>
+<td>79 of 160</td>
+</tr>
+</tbody>
+</table></div>
+<p>Read across. Both rows go down. Read down. I am twenty-one applications short in the row in which nearly everybody gets through. The change in the mixture alone will account for about half the fall.</p>
+<p>Now take the 857 applications with a match and <strong>start the ranking all over again</strong>. Give each examination exactly a tenth in each pile by dividing the weight at the edges. Over all 1,594 files this way of counting gives 63.4 percent and 49.4. Among the 857 it gives 90.0 and 88.3. Allow a register entry in any of the six mathematical subjects and the order reverses. The figures are 83.3 and 86.2.</p>
+<p>Which competition ought I to have studied?</p>
+<p>There is something to be said for comparing only people already established in the subject. There is one difficulty about using that comparison to find out whether a subject keeps people out.</p>
+<p><strong>How did you get into the register?</strong></p>
+<h2 id="five-reports-against">Five reports against</h2>
+<p>How far down do you have to go to do as badly as the people at the very top?</p>
+<p>Down to the third tenth. Fewer than five percent qualified in the bottom tenth. By the fourth it was 58 percent. Every group from the fourth through the ninth did better than the top.</p>
+<p>I went looking for the votes. <a href="https://doi.org/10.1257/aer.20151211">Manuel Bagues, Mauro Sylos-Labini and Natalia Zinovyeva</a> had studied the composition of the committees. I remade my two piles from <a href="https://doi.org/10.3886/E113091V1">their files</a>. They <a href="https://www.manuelbagues.com/BSZ_gender.pdf#page=47">inferred votes from written assessments</a>. Discussion <a href="https://www.manuelbagues.com/BSZ_gender.pdf#page=21">preceded voting</a>.</p>
+<p>Of the fifty-eight failures in the first pile, fifty-two had five adverse reports. Of the eighty-one in the second, seventy-eight did.</p>
+<p><strong>Twenty-three more failures. Twenty-six more failures with five adverse reports.</strong></p>
+<p>Under the original rule it took four votes out of five. My professor could hardly have managed it alone.</p>
+<p>I had the professors’ publication records too.</p>
+<p>For four of the five, the members at Italian universities, I can compare the recorded number of publications and the sum of the Article Influence Scores of the journals, counted for the papers. Give the applicant a point for each professor he exceeds on <strong>both</strong> counts.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Qualifications by number of judges exceeded on both measures"><table>
+<thead>
+<tr>
+<th scope="col">Professors exceeded</th>
+<th scope="col">Applications</th>
+<th scope="col">Qualified</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>None</td>
+<td>1,459</td>
+<td>712</td>
+</tr>
+<tr>
+<td>One</td>
+<td>97</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Two</td>
+<td>13</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Three</td>
+<td>16</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Four</td>
+<td>9</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>Twenty-five applications, bearing twenty different codes, outscored at least three of the four professors I could compare. Three was already a majority of the committee. All twenty-five cleared all three official medians.</p>
+<p><strong>One qualified.</strong></p>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#the-records-of-the-judges">Nine</a> outscored every member for whom I have the two figures. All nine had five adverse reports.</p>
+<p>How many held a regular post in the same subject, by the researchers’ reckoning?</p>
+<p>One.</p>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#the-records-of-the-judges">Substitute other professors as measuring rods</a> and keep the actual verdicts. Among sets of twenty-five with one such incumbent, 71 percent do as badly or worse.</p>
+<p>You will want to know whether they had done a great deal of something else.</p>
+<p>So did I.</p>
+<h2 id="five-reports-in-favor">Five reports in favor</h2>
+<p>Twenty-two of the twenty-five were in my top tenth. All twenty-two failed. They bore seventeen different codes. I couldn’t find a single mathematical qualification for any of the seventeen in the workbook.</p>
+<p>Fourteen had also applied outside mathematics and computer science. Eleven qualified there.</p>
+<p>I can hear the physicist. <em>I told you so.</em></p>
+<p>Same code, same grade, same round. Make all three official figures agree exactly. I can still follow nine of the seventeen into other scientific subjects. For six I find five adverse assessments in mathematics and five favorable ones elsewhere.</p>
+<p>Very well. Leave the physicist out of it.</p>
+<p>Take all 1,594 applications again. Stay inside mathematics. Require the two figures I used to compare the applicant with the judges to be identical too. <a href="https://refactor.press/essays/the-thirty-six/evidence#five-reports-in-favor">I get 104 pairs of applications</a>, from 77 codes. In thirty-nine pairs the committees came to opposite conclusions.</p>
+<p>How often did all five reports go one way in one subject and all five the other way in the other?</p>
+<p><strong>Thirty-seven times.</strong></p>
+<p>I thought this extraordinary until I asked how often a dissent reached the record. Of 744 successes with five reports, 731 had five favorable ones. Of 843 failures, 802 had five adverse ones. Keep the decisions and deal out the unanimities afresh among the successes and among the failures in each examination.</p>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#how-often-did-anybody-dissent">You expect thirty-seven</a>.</p>
+<p>I should dearly like to have the five opinions before the first person spoke.</p>
+<p>In twenty-six of the thirty-nine the applicant qualified where he ranked <em>lower</em> against his competitors. In thirteen he qualified where he ranked higher.</p>
+<p>It took just two subjects to do it.</p>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#the-two-subjects">Forty-one pairs</a> involved the examination in analysis, probability and mathematical statistics and the one in mathematical physics. Every time, the applicant ranked higher in the former. Eighteen times he qualified in mathematical physics alone. Once in the other direction.</p>
+<p>Omit the forty-one pairs. Twenty-six to thirteen becomes eight to twelve.</p>
+<p>I can tell you the subject from the direction in which the man’s rank changed. I can’t tell you which of the two things that changed mattered. He could even have submitted different papers.</p>
+<p>In only one of the thirty-nine did the number of judges he outscored change at all.</p>
+<p>I had better change the judges myself.</p>
+<h2 id="draw-the-professors-again">Draw the professors again</h2>
+<p>I tried to get rid of the professors.</p>
+<p>In each of the six subjects I took the whole list of professors at Italian universities who were eligible to serve. Make up every possible group of four. <a href="https://refactor.press/essays/the-thirty-six/evidence#draw-the-professors-again">How often would the applicant have beaten at least three of them</a> on both my counts?</p>
+<p>Seven of my twenty-five would have done it <strong>every time</strong>. All seven failed. Twenty-three would have done it more often than not.</p>
+<p>I can now go through the entire competition without looking to see who sat on a single committee. Take everybody who would have done it more often than not.</p>
+<p>Two out of twenty-eight qualified.</p>
+<p>These are groups of professors to compare people with. Some of the groups could never have sat together. I have no way of finding out how they would have voted. But I have managed to come quite close to one in twenty-five without once asking who the four professors were.</p>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#the-spanish-draw">In Spain I could try something different</a>. There were seven seats. Suppose you can ordinarily expect to outscore four members of the committee. On the day they draw the names you get six.</p>
+<p>Is that bad luck?</p>
+<p>I tried it on 1,823 applications in thirty-five examinations in the broad mathematical group. For each extra professor an applicant outscored beyond what the draw led me to expect, the qualification rate was just over half a percentage point lower. Among the top tenth by the two figures taken together I get a fall of six points.</p>
+<p>I should like to believe the six points.</p>
+<p>I drew the thirty-five committees again fifty thousand times, leaving every qualification where it was. In the top tenth about one draw in eight gave a test score at least as unfavorable as the one I got. For the whole group it was nearly three in ten. Count publications alone and the result for the whole group goes the other way.</p>
+<p>I had hoped to introduce you to a mathematician who would have been better off with a less distinguished record. I have introduced you to several who might have been better off in another subject.</p>
+<p>I still have no column in either country for the man whose last six papers you have just shortened.</p>
+<p>How do you get him to read yours?</p>
+<h2 id="two-unknowns">Two unknowns</h2>
+<p>On April 24, 2013, John Friedlander sent an editor of the <em>Annals of Mathematics</em> a <a href="https://doi.org/10.1090/noti1257">quick opinion</a>.</p>
+<blockquote>
+<p>At first glance this looks serious.</p>
+</blockquote>
+<p>The paper was Yitang Zhang’s. Friedlander and Henryk Iwaniec declined separately and together. They reconsidered and checked it together. <a href="https://annals.math.princeton.edu/2014/179-3/p07">Received April 17. Accepted May 21.</a> Thirty-four days.</p>
+<p>It would be difficult to improve on this story as an answer to the charge that an unknown mathematician can’t get a great paper read. It also helps to know which of the two unknowns the editors had to contend with. <a href="https://www.ias.edu/sites/default/files/pdfs/publications/annualreport1314.pdf#page=16">The Institute for Advanced Study calls Zhang an unknown mathematician.</a> The question whether there are infinitely many pairs of primes a bounded distance apart needed no introduction.</p>
+<p>What happens when the question is unknown too?</p>
+<p>Christian Greiffenhagen <a href="https://ira.lib.polyu.edu.hk/bitstream/10397/109688/1/Greiffenhagen_Judging_Importance_Before.pdf#page=4">interviewed eighty-seven mathematicians who had served as editors</a> and eight people in publishing. At leading journals a quick opinion on importance can determine whether anybody will be asked to check the mathematics. One editor expected <a href="https://ira.lib.polyu.edu.hk/bitstream/10397/109688/1/Greiffenhagen_Judging_Importance_Before.pdf#page=9">“one to five minutes”</a>. Another thought half an hour quite informative.</p>
+<p>One of Greiffenhagen’s editors had a suggestion about which papers go down easily at the leading journals. Those <a href="https://ira.lib.polyu.edu.hk/bitstream/10397/109688/1/Greiffenhagen_Judging_Importance_Before.pdf#page=15">“solving the problems proposed by this top group of mathematicians”</a>.</p>
+<p>A named conjecture is an extraordinary convenience. Somebody has done half your refereeing for you, possibly before you were born. A stranger can judge in a minute that if you have proved it, your paper matters.</p>
+<p>Now imagine that the most important thing you have done is to discover the question. Perhaps I can appreciate why it was worth asking only by seeing what you can do with the answer. The editor would like to know whether it was worth asking before he imposes on me to find out.</p>
+<p>Jeff Schmidt had a wonderful expression for one of the qualifications of the salaried scientist, <a href="https://web.cs.ucdavis.edu/~rogaway/classes/188/materials/reader-fall09.pdf#page=405">“assignable curiosity”</a>. A mathematician enjoys an unusual degree of freedom in deciding what to be curious about. It takes a little longer to find out who has the power of assignment.</p>
+<h2 id="the-fifth-teacher">The fifth teacher</h2>
+<p>The Prussian Ministry of Education had a very good idea in 1847. It asked Ernst Kummer to assess Hermann Grassmann.</p>
+<p>Grassmann wanted a university position. He had invented <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Grassmann/">exterior algebra</a>. Why does a determinant vanish if two columns agree? The exterior product of the columns is the determinant times the exterior product of the basis vectors. Bring the two identical vectors together. Their product is zero.</p>
+<p>There is the small matter of learning Grassmann’s multiplication. Kummer acknowledged new ideas. As for the trouble of learning to read his 1844 book, <a href="https://link.springer.com/book/10.1007/978-3-7643-8860-7">in Mark Minnes’s translation</a>,</p>
+<blockquote>
+<p>the insights it seems to offer are really not worth such an effort</p>
+</blockquote>
+<p>Kummer also had doubts about the range of Grassmann’s education and preferred other candidates. He recommended against a university appointment. He thought Grassmann had earned the title of professor.</p>
+<p>Now the school in Stettin had an objection. Grassmann ranked fifth among the teachers. None of the men above him, including the headmaster, had that title.</p>
+<p>I like the distribution of labor in this correspondence. It took a mathematician of Kummer’s stature to judge whether Grassmann had invented anything worth learning. To answer the remaining question it was sufficient to count to five.</p>
+<p>Grassmann got the title five years later. He never got the university chair.</p>
+<p>There is an economy to consulting experts that we generally calculate from the wrong end. Kummer was in a position to estimate how much it would cost <em>him</em> to learn Grassmann’s algebra. Who in 1847 was in a position to estimate the sum of the trouble it would save the rest of us?</p>
+<h2 id="the-mistake-in-somebody-else-s-paper">The mistake in somebody else’s paper</h2>
+<p>In 2015 Bo’az Klartag received an email containing three purported proofs of the Gaussian correlation inequality. He looked at one, found a mistake and, having other things to do, put the rest aside.</p>
+<p>One of the others was correct. Thomas Royen had himself chosen quick publication in a little-known journal.</p>
+<p><a href="https://www.quantamagazine.org/statistician-proves-gaussian-correlation-inequality-20170328/">Donald Richards recognized Thomas Royen’s solution immediately</a>. Richards had been after the problem for thirty years. I should like to enter in the accounts, against Royen’s name, the cost to him of the mistake in somebody else’s paper.</p>
+<p>When Latała and Matlak rewrote Royen’s proof they cut away much of its generality. <a href="https://refactor.press/essays/the-thirty-six/evidence#three-copies">There is a nice place on their third page</a> to see how much of it they had to keep.</p>
+<p>A good expositor can often identify, after a discovery, just how much further than the statement of the problem it was necessary to go. I wonder how often we decline to support a man on his way out because we have quite correctly calculated how little of his luggage we will want when he gets back.</p>
+<h2 id="a-million-sevens">A million sevens</h2>
+<p>Consider the conjecture that somewhere in the decimal expansion of π there are a million consecutive sevens.</p>
+<p>How much more persuaded would you be by a heuristic argument for that claim if I told you it came from a talk by Cambridge’s Timothy Gowers?</p>
+<p><a href="https://sites.math.rutgers.edu/~jpmejia/files/C%26I_authority_dist.pdf#page=24">Matthew Inglis and Juan Pablo Mejia-Ramos</a> tried the experiment. Among 214 research-active mathematicians, giving the source raised the mean persuasiveness rating from 24.2 to 35.8 out of 100. In <a href="https://refactor.press/essays/the-thirty-six/evidence#a-name-on-the-invitation">a separate experiment</a> a more substantial proof scored 78.7 without George Pólya’s name and 78.7 with it.</p>
+<p>I can think of excellent reasons for attending to the source of a heuristic. I can also think of a good reason for being proud that an argument I have checked works just as well after I have forgotten who gave it.</p>
+<p>Which of these two sorts of judgment do you suppose you are making when you give an editor a quick opinion about the future importance of a new idea?</p>
+<p><a href="https://doi.org/10.1073/pnas.2205779119">Jürgen Huber and colleagues</a> varied the names shown on a finance paper by Sabiou Inoua and Vernon Smith. When the invitation named neither author, the recommendation to reject came from 23 of 102 referees shown only the Nobel laureate’s name, 53 of 110 shown neither and 66 of 101 shown only his junior coauthor’s.</p>
+<p>There was a penalty for having the wrong name on the paper. What if you had put it on the invitation too?</p>
+<p><a href="https://utstat.toronto.edu/reid/sta2101f/Peer-Review-paper.pdf#page=7">Inoua got milder referees</a>. In the comparison of the complete procedures his disadvantage was no longer statistically significant. Smith’s advantage survived.</p>
+<p>A name on a manuscript can change a man’s mind. <a href="https://refactor.press/essays/the-performance-of-depth#how-recognition-reproduces-itself">A name on an invitation</a> can change the man.</p>
+<h2 id="an-interested-reader">An interested reader</h2>
+<p><a href="https://www.gutenberg.org/cache/epub/10714/pg10714-images.html#:~:text=This%20malicious%20silence">Schopenhauer</a> noticed who must introduce a stranger to the public. His competitors. The “rival workers and professed students, who then form the channel of his fame”.</p>
+<p>The most economical way of injuring a rival under this arrangement is to have no news of him.</p>
+<p>I should like the job of selecting the best student in a class. Give me the marks in advance. Tell me to hire in descending order of marks. I can hardly go wrong.</p>
+<p>There is a small preliminary matter. Whom shall I tell about the job?</p>
+<p><a href="https://www.gregoryvlane.com/pdfs/Employability_Training_Project.pdf#page=9">Gaurav Chiplunkar, Erin Kelley and Gregory Lane</a> had some work for students in India. Find five articles on a question of public policy and summarize them. Forty-five minutes. They told a fifth of the students. There were several places. Would the students care to pass the news along?</p>
+<p>Sometimes the student who got the news first was sure of a place if he applied. Sometimes he had to take his chances with the friends he told. The experimenters arranged that by lot.</p>
+<p>Suppose I have better marks than my friend. What difference does it make that he has been told about the job? How much more likely am I to hear of it from him?</p>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#before-a-committee-votes">When his place was safe</a>, the increase for the better student was eight and a half percentage points greater than for the others. When we had to compete, it was seven and a half points smaller.</p>
+<p>I thought the authors might have stopped there. They went to the trouble of hiring the students and reading the summaries.</p>
+<p>Set aside the students guaranteed a place. The rest were hired in order of marks. Nobody applying knew the rule.</p>
+<p>Where the first recipients could afford to tell their cleverer friends, <a href="https://www.gregoryvlane.com/pdfs/Employability_Training_Project.pdf#page=30">the difference in marks was already there in the applications</a>. It was thirteen hundredths of a standard deviation. Among those hired it was thirty-eight hundredths. They were twenty percentage points more likely to finish on time. With the marking done anonymously, <a href="https://www.gregoryvlane.com/pdfs/Employability_Training_Project.pdf#page=31">the authors report an average score 1.6 points higher out of ten</a>.</p>
+<p>The jobs lasted three quarters of an hour. I should be very much interested in the result for a job lasting thirty years.</p>
+<p><strong>You can give me every application, sit beside me as I read them and verify that I have hired the best man in the pile.</strong></p>
+<p>Who gave me the pile?</p>
+<h2 id="who-gets-to-stay">Who gets to stay?</h2>
+<p>There is a nasty little experiment by <a href="https://www.jonmaner.com/s/the-essential-tension-between-leadership-and-power-9t3h.pdf#page=8">Jon Maner and Nicole Mead</a>. You are told that your group will earn two dollars for each correct answer. One of the other people has outscored you on just the kind of problem you will be solving. Would you like him left out?</p>
+<p>You are the leader. Can they replace you?</p>
+<p>The reported scores were fixed. Among people high in the desire to dominate, insecurity in office increased the wish to exclude the best solver. Take all the leaders. Asked to explain themselves, <a href="https://www.jonmaner.com/s/the-essential-tension-between-leadership-and-power-9t3h.pdf#page=9">47 percent of the insecure ones mentioned keeping power, against 18 percent of the secure ones</a>. These are answers to a question. Nobody lost a job.</p>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/20649369/">In a later experiment</a> competition with another group made leaders with a strong desire to dominate more willing to put an experienced teammate in charge.</p>
+<p>This suggests a question to ask about a mathematics department. When does it have to beat another department, and when do the people in it have to beat one another?</p>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#two-competitions">Thirty-eight million ratings of designs</a> give us a good look at people playing both parts. At Threadless the more skilled contestants were particularly apt to give a formidable rival a zero when competing for the same prize. The highly skilled targets were more likely to come back.</p>
+<p>I mention the last result because it is extraordinarily easy to go from an incentive to get rid of somebody to the gratifying conviction that one has got rid of him.</p>
+<p>Can we see the entries in a competition for the honor of judging the next competition?</p>
+<h2 id="the-next-election">The next election</h2>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#two-competitions">In the Chinese academies</a> the advantage of having published a paper with a hundred citations disappeared in the very group one might have expected to get the most help making the paper known. These candidates shared a hometown with a member of their department’s standing committee. Without the tie my reconstruction gives a rise from eleven to twenty percent. With it, a fall from twenty-one to seventeen. The fall is fragile. Look how well the man without the paper did.</p>
+<p>One possibility <a href="https://faculty.marshall.usc.edu/Yongxiang-Wang/JPE_2018_preprint%20version.pdf#page=27">Fisman and his colleagues entertain</a> is that a senior man might find himself displaced in his own circle by the more able man he helped elect.</p>
+<p>Give him a more generous motive. He has two people to help and believes the better one can get in without him.</p>
+<p>Where did I last hear that argument?</p>
+<h2 id="one-bad-report">One bad report</h2>
+<p><a href="https://arxiv.org/pdf/1008.4324#page=2">Thurner and Hanel</a> gave a referee in their simulation a floor and a ceiling. Below a certain level he rejects your paper. Above his own level he rejects it too. This is a very efficient way of putting the conclusion into the assumptions.</p>
+<p>Suppose a difficult paper needs two favorable reports. For a stronger paper the ordinary chance per reader goes up from 80 to 95 percent. Of the readers who would otherwise recommend the stronger paper, one in five has an interest in stopping it and does. Only the stronger result runs into this trouble. Draw readers independently.</p>
+<p>The first paper gets two yeses 64 percent of the time. The second gets them just under 58 percent of the time. Four fifths of the readers can be disinterested and the journal can still prefer the weaker theorem.</p>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#the-deciding-reader">Ask a third reader on a split decision</a>. Draw him from the same pool and the weaker paper still leads, 89.6 percent to 85.5. Send the third copy to a reader with no stake in the outcome. The first paper still gets in 89.6 percent of the time. The second gets in <strong>92.4</strong> percent of the time.</p>
+<p>I have made no change in the number of referees. I have made no change in the majority required. I have changed the address to which the editor sent the third copy.</p>
+<p>All the numbers are invented. I have cheated in a particularly instructive way. I have given the stronger mathematician a dangerous paper every time.</p>
+<p>Go back to two required yeses. Give each applicant one decisive paper. Let only a fraction <em>g</em> of the better mathematicians have done the dangerous thing. The two readers vote independently once we know which sort of paper they have. For that group of mathematicians the chance of getting through is</p>
+<p><strong>(1 − g) × 0.95² + g × 0.76² = 0.9025 − 0.3249g.</strong></p>
+<p>Even if half of them do it, they win by 74 percent to 64. I need a little over four fifths to do it to get my reversal.</p>
+<p>A profession can do a magnificent job of sorting out its talent over most of the range and get the order wrong at the one end where it advertises its verdicts to the world.</p>
+<h2 id="one-vacancy">One vacancy</h2>
+<p>Now compare the very best people. The two groups start at 94 and 95 percent per reader.</p>
+<p>This time it takes less than six percent. The two ordinary approvals are worth 88.36 percent to the others. At six percent exposure the better group gets 88.30.</p>
+<p>Even if one in ten of the others writes a dangerous paper, one in six of the better mathematicians will suffice. How much more often does the better mathematician write one?</p>
+<p><strong>How much more likely can you make a man to say yes who already says yes 94 times in a hundred?</strong></p>
+<p>You can still give him an excellent reason to say no.</p>
+<p>“Would you be glad to have her?”</p>
+<p>“We should be delighted to have either of them.”</p>
+<p>“How many appointments have you?”</p>
+<p>“One.”</p>
+<p>At six percent exposure the difference is about six failures in ten thousand. Give me one applicant of each kind. If just one passes, hire that one. If both pass, pick the better mathematician just 51 percent of the time. <a href="https://refactor.press/essays/the-thirty-six/evidence#one-vacancy">She comes out ahead</a>. I need to know who ranks the survivors.</p>
+<p>Can I get my Goldilocks result even with a final committee that prefers the better mathematician?</p>
+<p>Put three applicants in for the same job. Give them the ordinary chances per referee we have been using, 80, 94 and 95 percent. Each needs two yeses. Screen the files independently. Give the survivors four, six and nine tickets respectively, according to their original rank. Draw one ticket. If nobody gets through, leave the job open.</p>
+<p>Whenever the best and the middle candidate both get through, the best has 50 percent more chances than the middle one.</p>
+<p>First abolish vetoes. Then suppose three in four of the best applicants write a dangerous paper and nobody else does. Restore the one-in-five veto on those papers. Leave the final committee alone.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Appointment probabilities for three applicants"><table>
+<thead>
+<tr>
+<th scope="col">Applicant</th>
+<th scope="col">No veto</th>
+<th scope="col">With veto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Good</td>
+<td>15.7%</td>
+<td>19.6%</td>
+</tr>
+<tr>
+<td>Better</td>
+<td>34.0%</td>
+<td>42.6%</td>
+</tr>
+<tr>
+<td>Best</td>
+<td>49.8%</td>
+<td>36.4%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Raise three quarters to four fifths. <a href="https://refactor.press/essays/the-thirty-six/evidence#one-vacancy">The middle candidate wins most often however the three screening decisions are related.</a></p>
+<p><strong>I can give you a committee that genuinely prefers the best mathematician on every shortlist she makes and a profession that prefers the next best.</strong></p>
+<h2 id="what-counts-as-too-new">What counts as too new?</h2>
+<p>In <a href="https://purehost.bath.ac.uk/ws/portalfiles/portal/158690690/Evaluatingnoveltypdf.pdf#page=33">556 applications to an engineering firm</a> the expected share of requested funding first rose with novelty and then fell. Thirty-nine percent of the proposals lay beyond the estimated peak.</p>
+<p>I should dearly like to be able to put the ability of the proposer along the bottom of that graph.</p>
+<p><a href="https://gwern.net/doc/statistics/bias/2016-boudreau.pdf#page=12">Kevin Boudreau and colleagues</a> randomly distributed 150 biomedical proposals among 142 evaluators. The closest experts gave lower marks. The investigators asked the question I most wanted asked. Did a proposal suffer particularly when it was both novel and close to the judge’s own work? <a href="https://gwern.net/doc/statistics/bias/2016-boudreau.pdf#page=13">They could detect no such extra penalty</a>.</p>
+<p>A close reader may simply see more difficulties. I want to distinguish two men equally close to the subject. One can now finish a book. The other has to start his over.</p>
+<p>Consider the <a href="https://refactor.press/essays/the-thirty-six/evidence#17-18-novelty-at-three-different-decisions">8,688 applications to the European Research Council</a> in one analysis. Among applicants with a paper in the top one percent for citations, those who also had one in the top one percent for novelty fared worse in the adjusted comparison. The difference showed up at the first cut. Imagine auditing the treatment of the most accomplished applicants by examining how the panel dealt with their full proposals. There were important exceptions at leading institutions.</p>
+<h2 id="new-to-whom">New to whom?</h2>
+<p>The European study rewards unusual new pairings of journals in a bibliography. You could transform algebraic geometry citing nothing but algebraic geometry. In <a href="https://www.isi.it/wp-content/uploads/2024/01/new-and-atypical-combinations-an-assessment-of-novelty-and-interdisciplinarity_1-s2.0-S0048733320301414-main.pdf#page=11">one adaptation to physics</a>, 44 of 61 papers associated with Nobel Prizes or singled out as milestones scored zero.</p>
+<p>Try measuring the novelty of the third page. Let the student cite the professor’s six papers and nothing else. They all appeared in the same journal.</p>
+<p>There is <a href="https://refactor.press/essays/what-a-new-proof-makes-possible#economy-across-a-body-of-mathematics">another way of keeping the accounts</a>. On Monday it takes a new student the better part of a year to learn six methods. On Tuesday you show her a change of coordinates and she can start work on Wednesday. Charge the woman who invented it for the year she spent mastering the methods. Credit her with the time saved by the next hundred students.</p>
+<p>In a study of 661,643 papers the most novel one percent were compared with papers making no qualifying new journal pairing. Their adjusted odds of a citation hit were lower at two years, higher at four. <a href="https://refactor.press/essays/the-thirty-six/evidence#17-18-novelty-at-three-different-decisions">The intervening years and the catches are worth looking at</a>.</p>
+<h2 id="the-letter-arrives-on-time">The letter arrives on time</h2>
+<p><a href="https://www.math.harvard.edu/jobs/benjamin-peirce-position-in-mathematics/">Harvard’s Benjamin Peirce fellowship</a> lasts three years. You need at least three letters.</p>
+<p>I should like to get that fourth year into one of them.</p>
+<p><a href="https://ems.press/content/book-files/47870#page=95">Klaus Hulek and Olaf Teschke</a> matched arXiv postings to publications. In the group containing number theory and algebraic geometry the average gap exceeded two years. For core mathematics the typical peak in relative citation activity came some five years after posting.</p>
+<p>The first gap can include time outside journals. A committee has a perfectly reasonable answer to the whole calculation. It can read preprints. Who would wait eight years to count citations?</p>
+<p><a href="https://sc.edu/about/offices_and_divisions/provost/docs/tenure/unit_criteria_tenure/mathematics_2017.pdf#page=5">South Carolina’s mathematics department</a> put its answer in writing. Long delays are one reason to give much greater weight to expert assessments of the work.</p>
+<p>There is Schopenhauer again. Having sensibly discounted a bad measure of your reputation, we have sent out for the people who make it.</p>
+<p><a href="https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Van-de-Rijt/boletal-2018.pdf#page=3">Thijs Bol and colleagues</a> compared applicants just either side of a Dutch early-career funding cutoff. Across that line the chances of applying for the next grant went from 40 to 59 percent. The chances of winning one went from 10 to 26. There was no detectable jump in publications, citations or h-index.</p>
+<p>Notice that the second committee need never see the first committee’s verdict. The candidate has seen it.</p>
+<p>Give me a grant at twenty-eight. At thirty-five the grant is evidence that I have done important work. So is the second grant, which the first one helped me get. At forty-five you can ask the professor. By now the professor is me.</p>
+<p>When we add up a great man’s distinctions we ask you to consider how many independent judgments would have to be wrong. What did we send each of the judges? A list of the previous verdicts.</p>
+<p><a href="https://gborjas.scholars.harvard.edu/sites/g/files/omnuum4696/files/gborjas/files/jhr2015.pdf#page=26">George Borjas and Kirk Doran</a> compared Fields Medalists with highly cited winners of other prizes. After the medal, the chance that a paper fell outside its author’s established specialties rose an extra 16 percentage points for the medalists in one comparison. We don’t know how far they would have ventured anyway.</p>
+<p>I like the idea that a man might win the Fields Medal and at last feel free to choose his own problems.</p>
+<h2 id="the-morning-papers">The morning papers</h2>
+<p>How long does it take to make a famous mathematician?</p>
+<p>Take the eight people who won Fields Medals on <a href="https://www.mathunion.org/imu-net/archive/2018/imu-net-90b">August 1, 2018</a> and <a href="https://www.mathunion.org/imu-news/archive/2022/imu-news-113c-special-issue-imu-awards-2022">July 5, 2022</a>. Each had an article on the English Wikipedia. I added up the <a href="https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/concepts/page-views.html">page views</a> for the 365 days preceding the announcement in each case.</p>
+<p>172,392.</p>
+<p>I did the same calculation for the day of the announcement.</p>
+<p><strong>217,389.</strong></p>
+<p>Six of the eight articles drew more views in a day than in the preceding year. June Huh’s article got <a href="https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/June_Huh/daily/20210705/20220704">14,067 views in a year</a> and <a href="https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/June_Huh/daily/20220701/20220731">33,109 in a day</a>. Peter Scholze’s, which had attracted 59,821 in a year, had to settle for 31,534 in a day.</p>
+<p>Caucher Birkar had the additional publicity of having his medal <a href="https://www.mathunion.org/fileadmin/IMU/ICM2018/static_site/portal/im-more-famous-now-than-i-would-be-jokes-birkar.html">stolen</a>. Leave him out. It is 187,529 to 168,477.</p>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#19-28-the-careers-one-gets-to-count">Leave out the month of the announcement altogether.</a> Compare the four Fields Medalists at each ceremony with the three winners of the Gauss and Chern distinctions and the Nevanlinna Prize or its successor.</p>
+<p>Let me make you an offer. Take the seven biographies at either ceremony. Give me seven slips of paper bearing only the number of times each was looked up in the twelve full months following the month in which the newspapers told us who won.</p>
+<p>I can pick out the four Fields Medals.</p>
+<p><strong>I can do it with the fourth year too.</strong></p>
+<h2 id="seven-slips-of-paper">Seven slips of paper</h2>
+<p>Pick the four largest numbers.</p>
+<p>In the year before the month of the 2022 ceremony, Barry Mazur’s article had 20,984 views. Maryna Viazovska’s had 20,767. In the twelve full months after it the figures were 23,450 and 75,295. Both mathematicians had won a distinction that day.</p>
+<p>Compare each Fields biography with each of the other three at its own ceremony. In the year before, the Fields article led seven times in twelve for 2018 and eight in twelve for 2022. In each of the next four years, twelve times in twelve at both ceremonies. Throw out each article’s thirty busiest days in the first year. I can still do it.</p>
+<p>Try it a month at a time. With one year before each ceremony the rule worked <strong>zero times in twenty-four months</strong>. With four years after each it worked <strong>ninety-two times in ninety-six</strong>.</p>
+<p>There is a trick to this. You must let me choose the prizes. I tried the same seven research awards for the four full months available after <a href="https://www.mathunion.org/imu-news/archive/2026/imu-news-138-july-2026">July 2026</a>. It worked again. Admit Hannah Fry, who won the prize for public outreach, and her article alone had more views than the four Fields articles put together.</p>
+<p>I have told you which articles people looked up. I should like to know whom they could name without looking anybody up.</p>
+<p>I have been rather unfair to the first student. I have given her the hardest problem in the subject, allowed her to solve it, and taken no further interest in her career.</p>
+<p>Give her the chair. In due course she writes the survey. Where would you have her begin the history of the subject? Her professor had the wit to ask the question. She answered it. Half the people now working on it learned it from one of the two of them.</p>
+<p>I see that when I introduced the two women I called it “the first student’s theorem.”</p>
+<p>Which of them proved it first?</p>
+<p>All I have told you is which of them I mentioned first.</p>
+<p>A reporter rings up three of those people independently.</p>
+<h2 id="the-compliment">The compliment</h2>
+<p>William Thurston was told that he was killing his subject. <a href="https://arxiv.org/pdf/math/9404236#page=13">He says it was meant as a compliment.</a></p>
+<p>He had proved so much so quickly that mathematicians were advising students to stay out of foliations. Thurston could think of all sorts of good problems that were left. He had made the subject rather expensive to enter, and a student had to have a reasonable expectation of getting credit for something. In three-manifold topology he took a great deal more trouble to teach the ideas and to <a href="https://arxiv.org/pdf/math/9404236#page=15">leave work for other people</a>.</p>
+<p>I would like to meet the student who took the advice. He is the one person whose opinion we are unlikely to find in the literature on foliations.</p>
+<p>There is an ingenious way to get some information about people in his position. <a href="https://www.aeaweb.org/articles?id=10.1257/aer.20161574">Pierre Azoulay, Christian Fons-Rosen and Joshua Graff Zivin</a> studied 3,076 research specialties associated with 452 eminent life scientists who died while still active. They had 31,142 comparison specialties. Relative to the comparison fields, publication by the stars’ collaborators declined. Publication by noncollaborators gradually increased.</p>
+<p>The estimate was 8.55 percent. <a href="https://refactor.press/essays/the-thirty-six/evidence#the-compliment">Put the papers in order of the citations they would eventually get</a>. In the bottom three quarters there was little to see. In the top one percent the estimated increase in the annual number of papers by noncollaborators was 37.7 percent. Fewer fields enter that last calculation.</p>
+<p>Across fields there was <a href="https://gps.ucsd.edu/_files/faculty/graff-zivin/graff-zivin_publication_funerals_aer.pdf#page=27">no detectable rise in the noncollaborators’ output</a>. They had been writing other papers. The authors found little sign that the stars themselves were keeping people out through control of journals or grants. They caution against generalizing to pure mathematics.</p>
+<p>I wonder what the student wrote instead.</p>
+<p>There is an embarrassing possibility for the theory that the established genius is a mediocrity. <strong>He may have to be as good as advertised to keep that much talent at a distance.</strong></p>
+<h2 id="count-them-before-they-disappear">Count them before they disappear</h2>
+<p>Here is what it takes to establish even a small part of the argument about the people we lost.</p>
+<p>In 1979 Boris Kanevskii and Valerii Senderov reported figures for 87 graduates of six Moscow schools who sat the entrance examinations for the Faculty of Mechanics and Mathematics at Moscow State University. <a href="https://old.mccme.ru/shen/senderov/intelligencer1994.pdf#page=5">Alexander Shen prints the table</a>. The division is the investigators’. The discrimination they were documenting was <a href="https://web.mit.edu/slava/homepage/articles/Gerovitch-Parallel-Worlds.pdf#page=5">antisemitism</a>.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Moscow mathematics admissions"><table>
+<thead>
+<tr>
+<th scope="col">Graduates</th>
+<th scope="col">Total</th>
+<th scope="col">Olympiad winners</th>
+<th scope="col">Admitted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>At least one Jewish parent or grandparent</td>
+<td>40</td>
+<td>26</td>
+<td>6</td>
+</tr>
+<tr>
+<td>None identified</td>
+<td>47</td>
+<td>14</td>
+<td>40</td>
+</tr>
+</tbody>
+</table></div>
+<p>How many of the Olympiad winners got in?</p>
+<p>The table doesn’t say. Give the university every benefit of the doubt. Let all six admitted from the first group be winners. Admit all fourteen winners from the second. You can get at most twenty of the forty winners in. Of the forty-six places accounted for, that leaves at least twenty-six for the forty-seven others.</p>
+<p>At most 50 percent of the winners got in. More than 55 percent of the others did. At least twenty winners in the first row alone were left out.</p>
+<p>I went back to the <a href="https://old.mccme.ru/shen/senderov/mhg-112%2Bpril.pdf#page=2">archived transcription of the report</a>. It says fourteen, as Shen does. The <a href="https://old.mccme.ru/shen/senderov/mhg-112%2Bpril.pdf#page=3">appendix</a> says fifteen. Give the extra winner a place too. At most 21 of 41 winners get in, against at least 25 of 46 others. The reversal survives.</p>
+<p>In the most favorable reconstruction of Shen’s table the winners actually do better inside <strong>each</strong> group. We don’t know whether they did.</p>
+<p>Publish only the combined figures and you have the makings of a stirring paper on the persecution of talent for being talented.</p>
+<p>I do not want to write that paper.</p>
+<p>I want the first column. Who sat the examination? Who judged whom? What would the judge have to revise if the applicant was right? Who else could have given an opinion? Who was asked? No collection of biographies of famous men who had a hard time getting started can supply the people we lost.</p>
+<h2 id="better-at-both">Better at both</h2>
+<p>I would expect the advantage of being very good at answering a question set by somebody else to survive.</p>
+<p>Among <a href="https://www.aeaweb.org/articles?id=10.1257/aeri.20190457">4,710 International Mathematical Olympiad contestants</a> studied by Ruchir Agarwal and Patrick Gaule, the <a href="https://purehost.bath.ac.uk/ws/files/204885084/11841.pdf#page=12">better scorers</a> tended to publish more mathematics and were more likely to speak at an International Congress or win a Fields Medal.</p>
+<p>But I have been insisting that you can go on doing better nearly all the way up and lose at the very top. Take just the gold medalists. Between 1981 and 2000 I get 421 distinct contestants in the <a href="https://www.imo-official.org/results/individual/year/1995/">Olympiad records</a>. Of the 133 who scored a perfect 42 at least once, five were <a href="https://www.mathunion.org/imu-awards/fields-medal">chosen for a Fields Medal</a>. Of the other 288, two. Seven selections are precious few. In 1987 every gold was a perfect score. In 1999 none was.</p>
+<p>I should hate to have to defend the proposition that on the whole it is bad for your mathematical career to be extremely good at mathematics.</p>
+<p>I should also hate to have to catch my second student with an Olympiad problem. For one thing she might win the Olympiad.</p>
+<p>I gave her the ingenuity to solve the professor’s problem too. The inquiry I want to make starts with two people who have it. Which of them will also discover that a piece of mathematics on which a great many distinguished careers depend can be done without? Which will do it again in a second subject?</p>
+<p>The first time, a professor can be delighted that his pupil has shortened six proofs. The second time she may have shortened the proofs of a man who was counting on hiring her to carry the method further. I am especially interested in the woman who makes a habit of it. The list of people qualified to judge her work begins to look remarkably like the list of people qualified to take it personally.</p>
+<p>She can use up her supply of disinterested experts very fast.</p>
+<p>Of course another department can make a killing by hiring her. I should like to know whom it wrote to.</p>
+<h2 id="another-department">Another department</h2>
+<p>Give her two departments. Give them the same three applicants. Four, six and nine tickets again. She has the nine. Let her have written a dangerous paper in half the contests. It is the same paper wherever she sends it. Each department gets two fresh reports on each applicant. Draw the reports independently once we know which paper she wrote.</p>
+<p>Have them make their offers on Monday. Everybody would rather have either job than none. On Tuesday a department whose offer has been declined calls its second choice. To find the second choice remove all the first choice’s tickets and draw again from the people who passed.</p>
+<p>Here are <a href="https://refactor.press/essays/the-thirty-six/evidence#the-second-telephone-call">the chances</a>.</p>
+<div class="table-scroll payoff-table" tabindex="0" role="region" aria-label="Two vacancies before and after second offers"><table>
+<thead>
+<tr>
+<th scope="col">What I count</th>
+<th scope="col">Middle</th>
+<th scope="col">Best</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First choice at one department</td>
+<td>39.72%</td>
+<td>40.87%</td>
+</tr>
+<tr>
+<td>An offer somewhere on Monday</td>
+<td>63.34%</td>
+<td>64.23%</td>
+</tr>
+<tr>
+<td>A job on Tuesday</td>
+<td>76.28%</td>
+<td>72.61%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both women’s prospects have improved. Look who has taken the lead.</p>
+<p>When the second student gets through to the draw she has nine tickets. She stands an excellent chance of getting the call on Monday. When she fails to get through, the department can go right down the list on Tuesday and never get to her.</p>
+<p><strong>It is a great help to be somebody’s second choice. You have to be on the list.</strong></p>
+<p>I haven’t had to give the two departments a single referee in common. <a href="https://refactor.press/essays/the-thirty-six/evidence#three-departments">With three departments and one common letter</a> I can get the reversal by Monday.</p>
+<p>I can now answer a question I asked the student some time ago. In this imaginary competition give her just her rival’s standing if she submits two pages. Six tickets. A 94 percent chance with each reader. Leave her rival in the competition.</p>
+<p>If her third page is harmless, adding it raises her chance of a job from 76 percent to 84.</p>
+<p>If it is the dangerous page, it brings her down to 61.</p>
+<p>I have allowed her to see what six papers have in common and assumed it won’t occur to her to stop at the bottom of page two. I shall have to do the arithmetic from her side of the desk.</p>
+<p>Perhaps she got the chair.</p>
+<p><strong>Where is the third page?</strong></p>
+<h2 id="the-second-letter">The second letter</h2>
+<p>I may have been doing the professor an injustice. Here is the passage the chairman read us from the second letter.</p>
+<blockquote>
+<p>“She has an extraordinary gift for simplification. I can think of six papers of my own which I should now write quite differently.”</p>
+</blockquote>
+<p>I had better read the whole letter. It may have been the chairman who left out the theorem.</p>
+<p>In 1949, in a <a href="https://doi.org/10.1016/j.hm.2017.04.002">round of nominations for the 1950 Fields Medals</a>, André Weil headed three lists. Harald Bohr, the chairman, circulated W. V. D. Hodge’s dissent in full. He sent an extract from Maurice Fréchet. Bohr told Børge Jessen what D. D. Kosambi thought of denying Weil a medal. Ridiculous. In his summary for the committee Bohr discussed objections of Kosambi’s. He left out that judgment.</p>
+<p>I don’t know what difference it made. I know whom to ask for the whole letter.</p>
+<p>I should like to withdraw a small piece of advice I was about to give the second student. I was going to tell her to make quite sure that the professor understood what she had done.</p>
+<p>He may understand it beautifully. He has had to think of six examples. He may have told her in private that hers was the best thesis he ever directed. I should like to see which of his two assessments travels.</p>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#the-private-rating">A manager can have an excellent reason to keep a good worker to himself</a>. A stronger letter might get her hired down the hall.</p>
+<p>The French <a href="https://smf.emath.fr/sites/default/files/2026-11/Conseils_CR2027.pdf#page=4">CNRS mathematics jury</a> warns other juries against using its interview list to estimate a young colleague’s mathematical worth.</p>
+<p><a href="https://smf.emath.fr/sites/default/files/2026-11/Conseils_CR2027.pdf#page=2">Its advice</a> asks candidates to show independence from their supervisors. I should like to read the supervisor’s account of that independence.</p>
+<p>Perhaps the student should have chosen a different subject. <a href="https://www.tandfonline.com/doi/full/10.1080/03075079.2024.2314584">Sofia Patsali, Michele Pezzoni and Fabiana Visentin</a> compared 42,630 thesis abstracts in France with abstracts of the supervisors’ papers. The further the thesis stood from the closest paper, the more likely, broadly speaking, its author was to publish with an academic address two to six years later. They found a positive association in mathematics too.</p>
+<p>How far would you expect to have to go to get from the professor’s abstract to the second student’s?</p>
+<p>The same objects. The same conclusion. The same name for the hypothesis.</p>
+<p>They differ over the word <em>without</em>.</p>
+<h2 id="the-chair-in-zurich">The chair in Zurich</h2>
+<p>I have found a professor who was good enough to tell the man who sought his advice why he would not recommend one of his best students.</p>
+<p>In 1913 the Swiss were consulting Ferdinand Georg Frobenius about a chair in mathematics in Zurich. Issai Schur, who had taken his doctorate with Frobenius, was in Bonn. Frobenius said he wasn’t even recommending Schur. Here is his reason, in <a href="https://www.math.uni-bielefeld.de/birep/meetings/wpf2013/wpf2013_siegmund_schultze.pdf#page=10">Reinhard Siegmund-Schultze’s translation</a>.</p>
+<blockquote>
+<p>He is much too good for Zurich. He shall become my successor in Berlin one day.</p>
+</blockquote>
+<p>The Swiss were also considering Hermann Weyl. Frobenius thought they would be making an excellent choice.</p>
+<p>They made it.</p>
+<p>I decline an invitation I seem to have issued myself to explain in what respect Hermann Weyl was a mediocrity.</p>
+<p>I don’t know that Schur wanted to go to Zurich. I don’t know which man Frobenius would have put first. I have some difficulty imagining a more effective way of interesting the Swiss in Schur.</p>
+<p>What I wanted to catch a professor doing was making the excellence of a pupil his reason for withholding a recommendation. What I hadn’t sufficiently considered was how badly he might want the pupil.</p>
+<p><a href="https://www.deutsche-biographie.de/gnd118795627.html">Frobenius helped get Schur back to Berlin</a> in 1916. The chair Schur eventually succeeded to was Schottky’s.</p>
+<p>I was going to follow Schur. It pays to follow the chair in Zurich.</p>
+<p>In looking for Weyl’s successor the Swiss once again had occasion to consult a professor of mathematics in Berlin. This time the professor was Schur. <a href="https://www.math.uni-bielefeld.de/birep/meetings/wpf2013/wpf2013_siegmund_schultze.pdf#page=16">We have part of his recommendation</a>. He took care to tell the Swiss what use the young man made of topology in analysis. The letter <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Hopf/">helped him get the offer</a>.</p>
+<p>In 1931 <a href="https://math.ethz.ch/the-department/history/early-20th-century.html">the new man took Weyl’s place</a>.</p>
+<p>He was Heinz Hopf.</p>
+<p>I have been asking how much a man’s letter can do for the mathematician who needs a job. It had not occurred to me to ask who wrote the letter for the man who stood up in Edinburgh to tell us which mathematicians we were to remember.</p>
+<h2 id="the-job">The job</h2>
+<p>Imagine the pieces working together. The unknown question costs you a reading. The interested reader costs you a letter. A grant you might have won on eight years’ evidence is awarded on two. By the time the right people have read you, the other student has become one of the right people.</p>
+<p>My bet is that the profession loses some of its most independent mathematicians precisely where it thinks it is taking the greatest care to identify them. You can be clever enough to do things your seniors cannot do. It helps if they can still tell at a glance why they wanted them done.</p>
+<p>Here is how I would try to lose that bet.</p>
+<p>Start with real solutions to recognized problems. Pay an independent set of specialists to check the work, measure the gain in the third page and choose an application of comparable importance for an alternative ending. Settle this before telling anybody who stands to lose by it.</p>
+<p>Give other specialists, by lot, the same two pages alone, with the extra application or with the stronger theorem. Announce the result in the introduction. A reader may stop there. Vary separately whether the consequences for named predecessors are spelled out. Otherwise we may be measuring manners.</p>
+<p>Take specialists equally close to the question. Let the professor keep his money and every acknowledgment in the paper. In one version of the exercise she takes over his program if she succeeds. In a second he gets to direct hers. In a third the answer makes no difference to either person’s authority. Decide that by lot too. Separately vary whether their projects compete for money. Tell him the terms before he decides anything.</p>
+<p>Give him one seminar slot. Whom does he invite? Who gets a reading, an interview, an offer? Ask for a letter. Count refusals. Afterwards ask in private what she proved and how much it matters. How often does the theorem make it into the letter? Give a second panel the letters alone and a third the independent mathematicians’ account as well. Ask each panel which students independently solved the original problem. Then ask whom it would hire.</p>
+<p>Give half the committees reason to believe she would take the job and stay. <a href="https://education.umd.edu/sites/default/files/uploads/inline-files/The%20Safest%20Bet.pdf#page=23">Some committees worry that an exceptionally good candidate will leave</a>. That fear has quite a different remedy.</p>
+<p>Suppose the theorem gains her two points with the threatened group and twelve with the neutral one. Even two is a gain. If the extra application earns twelve, she has a reason to work on that instead. <strong>I want to know whether the third page costs her invitations.</strong> If it costs her just as many with the disinterested readers, I lose a favorite explanation.</p>
+<p>If the professor would have given her the slot on two pages, gives it to somebody else on three, and gives it back to her when he gets to direct the work, I should be interested to hear his account of the seminar.</p>
+<h2 id="what-to-send">What to send</h2>
+<p>I have been rather slow about answering a practical question. The student must post her application tonight. She has no idea who will read it. How dangerous must the third page be before she ought to leave it out?</p>
+<p>I went back to my <a href="https://refactor.press/essays/the-thirty-six/evidence#what-to-send">two departments and the second telephone call</a>. I had given her a chance of getting a job of 76.41 percent if she stopped at two pages. With three, her chance was 83.88 if the page was harmless and 61.34 if it was dangerous.</p>
+<p>Suppose that as she sits down to address the envelopes she puts the chance of its being dangerous at thirty-five percent.</p>
+<p>With three pages she gets a job 75.99 percent of the time. Her rival gets one 75.38 percent of the time.</p>
+<p>She is still the favorite. If all she wants tonight is the best chance of a job, she ought to leave it out.</p>
+<p>I had been counting how often she beat the other woman. She has to beat the woman she was at the bottom of page two.</p>
+<p><a href="https://refactor.press/essays/the-thirty-six/evidence#what-to-send">At about thirty-three percent</a> she begins to gain by withholding the result. It takes about thirty-seven before she falls behind her rival in employment, and over fifty-two before she falls behind on getting at least one first offer. I made up the chances. I hadn’t realized I had given the mathematician a reason to stop writing before I had given the statistician a reversal to find.</p>
+<p>I wanted a manuscript whose author had been advised to hold it back, and a letter in which I could read the advice.</p>
+<p>On March 9, 1885, <a href="https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6089-11511_2006_Article_BF02394569.pdf#page=37">Gösta Mittag-Leffler wrote to Georg Cantor</a> about a paper on order types. The generality of the work was among the things he admired. It was also what he thought might put people off. An application would help. He was willing to publish it at once if Cantor wished.</p>
+<p>Six days later Cantor thanked him and asked for the paper back.</p>
+<p>I had better say what an accommodating editor would have done if Cantor had insisted on immediate publication.</p>
+<p>Exactly what this one offered to do.</p>
+<p>Where in a file of rejected papers would you look for Cantor’s?</p>
+<h2 id="the-missing-manuscript">The missing manuscript</h2>
+<p>The student who lost the appointment may have her letter in a file somewhere. The one who got it by leaving something out has a splendid letter and a good job. Try discovering from her file that anything went wrong.</p>
+<p>With her permission, get a confidential copy of what she had proved before she applied. Compare what she submitted, what the letter mentioned and what eventually appeared. Ask her what happened. There are many excellent reasons for leaving a result out.</p>
+<p>Ask the first student for her drafts too.</p>
+<p>Drop my assumption about the one advantage I gave the second student. Suppose the first had the third page all along and the wit to keep it out of her application. I could have written this entire essay about the inferiority of a woman who saw everything her rival saw and one thing more. She saw the professor coming.</p>
+<p>There need be nothing middling about the intelligence of the first student.</p>
+<p>We may have lost the mathematician. <strong>We may have hired her and lost the mathematics.</strong></p>
+<p>If she gives us all three pages and we hire her more often, I have lost my bet about her. I do not get it back by discovering that somebody else stopped at two.</p>
+<p>Follow a class of young mathematicians from before the first appointments. Have independent readers, ignorant of the names, judge several pieces of work apiece. Do this before the jobs are awarded. Find the people best at solving the assigned problems. Among those, find the ones best at discovering fruitful new questions and replacing whole families of arguments. Decide in advance what will count as success. For each group count how often a judge has something to lose. Count who hears of an opening and who never applies. Keep the unsuccessful applications. Count offers elsewhere and subjects abandoned.</p>
+<p>I will make a stronger bet about the specialties where the same few people get asked about nearly everybody. I think the best at both can have a worse chance of a good appointment than the group just below them. If their chances keep improving, I lose that bet even if I win the one about the letters.</p>
+<p>For the newspaper end of the business keep the same two students. Give new readers both records. Tell half of them, chosen by lot, which student the panel selected. A week later ask for names before supplying any. Ask which could have done the other’s work. Ask which is the greater mathematician.</p>
+<p>The day I should particularly like to know about is the day the first student is asked to recommend the second. Give her all three pages. She may be the only person in the room who knows what it took to write the last one.</p>
+<p>In the meantime, get the professor’s letter. It may be the best one in the file.</p>
+<p>Get another from somebody whose last six papers the third page hasn’t just shortened.</p>
+<h2 id="the-index">The index</h2>
+<p>One of the thirty-six came third in the final ballot, according to <a href="https://chalkdustmagazine.com/features/how-i-became-a-fields-medal-killjoy/">Barany</a>. In this case the majority appear to have been less persuaded of the merits of the work than they were of the winners’.</p>
+<p>Try looking him up under N in the <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=637">index to the Edinburgh proceedings</a>.</p>
+<p>Nagata. Nijenhuis. Then Papakyriakopoulos.</p>
+<p>Turn back to <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=26">page xxvi</a> of the program.</p>
+<blockquote>
+<p>Nash, J. Parabolic equations.</p>
+</blockquote>
+<p>And <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=32">page xxxii</a>.</p>
+<blockquote>
+<p>Nash, J. The imbedding problem for Riemannian manifolds.</p>
+</blockquote>
+<p>The secretary <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=45">reports</a> fifty-six invited addresses and 604 short communications. Six invited addresses supplied no manuscript. I counted. The other fifty account for every distinct opening page in the index.</p>
+<p>The short communications are listed in the program. The editors <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=7">had explained on page vii</a> that the texts would be left out. Summaries received in time went into a separate volume.</p>
+<p>There is no mystery about the omission of John Nash. There is no suggestion that anybody tried to do him an injury. The <a href="https://www.mathunion.org/fileadmin/IMU/Prizes/Abel/2015/Abelprize_2015_Nash_Nirenberg_Citation.pdf">Abel Prize citation</a> fifty-seven years later makes rather a fuss about the imbedding problem.</p>
+<p>I have picked an absurdly famous man for the demonstration because I wanted a reader who got to N to feel with complete confidence that there was something wrong with <a href="https://refactor.press/essays/the-name-was-already-there#an-index-of-names">his method of looking</a>.</p>
+<p>I had one great advantage over the reporter. I knew John Nash’s name.</p>
+<p>I gave you a page number at the beginning of this essay. Turn back to <a href="https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1958/ICM1958.ocr.pdf#page=172">page 108</a>.</p>
+<p>I told you that Grothendieck said Hirzebruch would explain the theorem. I neglected to tell you that in the very same sentence Grothendieck named a man to whom he credited an independent proof.</p>
+<p>His name was Washnitzer.</p>
+<p><a href="https://hirzebruch.mpim-bonn.mpg.de/id/eprint/114/1/M2_Topological%20methods.pdf#page=169">Hirzebruch credits him with the arithmetic genus case</a> and points out a verification missing from the published argument. He could tell you which step Washnitzer had left out. I had left out Washnitzer.</p>
+<p>I had the sentence in front of me.</p>
+<p>Go back to the case in which the second student sent in all three pages. The reporter has asked each of his three informants whether anyone else in the first student’s generation could have solved the problem independently. All three say no.</p>
+<p>Who is going to give him the second student’s name?</p>
+<p>The answer to his question is on page two.</p>
+<p><strong>I wonder whether it was page three that kept us from reading it.</strong></p>
+</article>
+          <section class="essay-related" aria-label="Related essays"><h2>Related essays</h2><div><h3><a href="/essays/the-second-signature">The Second Signature</a></h3><p>What is the cost of disagreeing with the person writing your recommendation?</p></div><div><h3><a href="/essays/who-gets-the-half-hour">Who Gets the Half Hour?</a></h3><p>Which candidates ever get a close reading?</p></div><div><h3><a href="/essays/only-a-proxy">Only a Proxy</a></h3><p>Who gets the credit for understanding a proof?</p></div></section>
+          <footer class="essay-end"><p>Henry Shin</p><p><a href="/about">About the author</a> · <a href="mailto:hkshin@gmail.com">Correspondence</a></p><div class="text-links essay-download-actions" role="group" aria-label="Download editions of The Thirty-Six" data-essay-downloads="the-thirty-six"><span class="essay-download-label" aria-hidden="true">Download</span><a href="/assets/essays/the-thirty-six.8ab210c1cfcb2e64.pdf" aria-label="Download PDF of The Thirty-Six">PDF</a><a href="/assets/essays/the-thirty-six.984357f84343bfc1.md" aria-label="Download text of The Thirty-Six (.md)">Text (.md)</a><a class="essay-collection-link" href="/essays/the-thirty-six/evidence">Evidence and calculations</a></div><a class="back-link" href="/essays">Back to essays</a></footer>
+        </div>
+      </div></main><footer class="footer"><p>© 2026 Henry Shin · Refactor</p><div><a href="/papers">Research</a><a href="/expositions">Mathematics</a><a href="/essays">Essays</a><a href="/refactor">The approach</a><a href="/archive">Tensorgami archive</a><a href="/editions">Editions and archives</a><a href="/about#dated-snapshot">Snapshot verification</a><a href="/site-map">Site map</a><a href="/interests">Interests</a><a href="mailto:hkshin@gmail.com">Email</a><a href="/privacy">Privacy</a><a href="/license">Reuse</a></div></footer></div><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a7121a09be5e5041',t:'MTc5ODQ3NzAyMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a7121a09be5e5041',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
