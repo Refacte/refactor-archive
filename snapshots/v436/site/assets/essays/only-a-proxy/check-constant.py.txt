@@ -1,0 +1,53 @@
+"""Numerical audit for Exercise 5. Python 3.9+ standard library. No network.
+
+The finite sums test the formulas. They do not establish the limiting claim.
+The independent product calculation uses the functional equation stated in
+the mathematical note. The tail bound is for truncation, not roundoff.
+"""
+from math import log, lgamma, isqrt, pi, fsum, isclose
+import json
+
+LIMIT = 10_000_000
+N = 2_000_000
+
+def sieve(n):
+    a = bytearray(b'\x01') * (n+1)
+    a[0] = a[1] = 0
+    for j in range(2, isqrt(n)+1):
+        if a[j]:
+            a[j*j::j] = b'\x00'*((n-j*j)//j+1)
+    return a
+
+def check():
+    primes = sieve(LIMIT)
+    # Check membership by listing squares for all odd primes below 1000.
+    for p in range(3,1000,2):
+        if not primes[p]:
+            continue
+        square = {k*k % p for k in range(p)}
+        assert ((-4) % p not in square) == (p % 4 == 3)
+        assert ((-36) % p not in square) == (p % 4 == 3 and p != 3)
+    # Direct sums for the two discriminants. Both exclude the prime 2.
+    rows=[]
+    for x in [3,10,100,1000,10000,100000,1000000,LIMIT]:
+        s4=fsum(log(p)/p for p in range(3,x+1,4) if primes[p])
+        s36=fsum(log(p)/p for p in range(7,x+1,4) if primes[p])
+        gap=s4-s36
+        assert isclose(gap,log(3)/3,rel_tol=0,abs_tol=3e-14)
+        rows.append(dict(x=x,residual_minus4=s4-log(x)/2,
+                         residual_minus36=s36-log(x)/2,gap=gap))
+    # Independent analytic expression with a fast converging prime sum.
+    higher=fsum(log(p)/(p*(p*p-1)) for p in range(3,N+1,4) if primes[p])
+    c=(log(2)+3*log(pi)-4*lgamma(0.25))/2-higher
+    tail=(log(N)/2+0.25)/(N*N-1)
+    # Second route via Languasco and Moree (2024), eq. (4), Table 1.
+    gamma43=0.2836402771480495411721157262743789310323
+    d=-gamma43-fsum(log(p)/(p*(p-1)) for p in range(3,LIMIT+1,4) if primes[p])
+    longtail=(log(LIMIT)+1)/(LIMIT-1)
+    assert d-longtail<c-tail<c<d
+    return dict(finite_sums=rows,product_cutoff=N,product_estimate=c,
+                product_tail_upper_bound=tail,from_table_cutoff=LIMIT,
+                from_table_estimate=d,from_table_tail_upper_bound=longtail)
+if __name__=='__main__':
+    print(json.dumps(check(),indent=2))
+

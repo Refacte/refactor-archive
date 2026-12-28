@@ -2,6 +2,12 @@
 
 Mathematical writing by Henry Shin at [refactor.press](https://refactor.press).
 
+## The Day the Examiner Took the Other Chair
+
+[Read the new essay](https://refactor.press/essays/the-day-the-examiner-took-the-other-chair) · [All twenty works, PDFs and reading texts](snapshots/v436/README.md) · [Only a Proxy, sixth edition](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-3d173aa433d2)
+
+Version 436 preserves 951 public files and 958 captured responses. The [mathematical checks](snapshots/v436/site/assets/essays/other-chair/mathematical-checks.zip) and [extended Notebook comparison](snapshots/v436/site/assets/essays/notebook/continuing-credits.zip) accompany the essays.
+
 ## Mathematical credit and professional judgment
 
 [The December 27 reading guide](snapshots/v435/README.md) links to the three new essays, four revised essays, the interactive tree demonstration and the reproducible comparison of the Kourovka Notebook. The four confirmation credits in that comparison belong to three people. See the [original publication](snapshots/v434/README.md) for the earlier synopsis and the [edition directory](https://refactor.press/editions) for the current articles.
@@ -14,6 +20,7 @@ For *Only a Proxy*, choose the [fifth edition](https://github.com/Refacte/refact
 
 | Capture date in California | Release | Archived files |
 | --- | --- | --- |
+| December 27, 2026 | [Version 436](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v436-other-chair-2026-12-27) | [Snapshot and viewer](snapshots/v436/) |
 | December 27, 2026 | [Version 435](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-27T190423Z-v435) | [Snapshot and viewer](snapshots/v435/) |
 | December 27, 2026 | [Version 434](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-27T185057Z-v434) | [Snapshot and viewer](snapshots/v434/) |
 | December 24, 2026 | [Version 429](https://github.com/Refacte/refactor-archive/releases/tag/snapshot-2026-12-24T095922Z-v429) | [Snapshot and viewer](snapshots/v429/) |

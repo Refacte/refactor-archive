@@ -1,0 +1,18 @@
+{
+  "site": "https://refactor.press",
+  "version": 436,
+  "source_commit": "a69f615d6b02e596cd5b5afac16aefba8873ece1",
+  "capture_tag": "refactor-v436-other-chair-2026-12-27",
+  "captured_from_utc": "2026-12-28T01:08:13.149Z",
+  "captured_to_utc": "2026-12-28T01:08:35.126Z",
+  "captured_urls": 958,
+  "distinct_response_bodies": 900,
+  "sitemap_urls": 101,
+  "staged_files": 951,
+  "staged_bytes": 162467989,
+  "exact_live_matches": 843,
+  "normalized_html_matches": 108,
+  "verified_redirects": 34,
+  "local_redirects": 26,
+  "capture_manifest_sha256": "c2e08c166bd8a2c09025b0ea9b813c23124d9600ff2b60779ccf9b4081db028b"
+}

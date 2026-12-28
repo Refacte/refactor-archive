@@ -1,0 +1,46 @@
+/* The Idle Shuttle. Page-local controls use the publication's navy and silver theme. */
+.essay-body .shuttle-figure {
+  --sea:#7edfd4; --red:#ffb397; --gold:#f4d087;
+  margin:2rem 0; padding:1.3rem 1.35rem; color:var(--ink);
+  background:var(--surface); border-block:1px solid var(--frame);
+  font:1rem/1.5 var(--sans); font-variant-numeric:tabular-nums;
+}
+.essay-body .shuttle-figure figcaption {font:1.7rem/1.2 var(--serif);letter-spacing:-.02em;color:var(--ink);margin:0 0 1rem;text-align:left}
+.essay-body .shuttle-figure figcaption b {display:block;color:var(--sea);font:600 .86rem/1.4 var(--sans);letter-spacing:.04em;margin-bottom:.35rem}
+.shuttle-figure svg {display:block;width:100%;height:auto;max-width:40rem;margin:1rem auto}
+.shuttle-figure svg text {font-family:var(--sans);fill:var(--ink)}
+.shuttle-figure .route {stroke:var(--sea);stroke-width:2.75;stroke-linejoin:round;fill:none}
+.shuttle-figure .route.b {stroke:var(--red)}
+.shuttle-figure .route.c {stroke:var(--gold)}
+.shuttle-figure svg .tag {fill:var(--sea);font-weight:650;font-size:13px;letter-spacing:.3px}
+.shuttle-figure svg .tag.red {fill:var(--red)}
+.shuttle-figure .guide {stroke:var(--muted);stroke-dasharray:2 3;stroke-width:.85}
+.shuttle-figure .teal {color:var(--sea)}
+.shuttle-figure .rust {color:var(--red)}
+.shuttle-figure .gold {color:var(--gold)}
+.shuttle-figure .caption {color:var(--muted);font:.94rem/1.5 var(--sans)}
+.shuttle-figure input {display:block;width:100%;accent-color:var(--sea);cursor:pointer;margin:.5rem 0 .85rem;min-height:1.65rem}
+.shuttle-figure label {display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem;font-size:.95rem;margin-top:.95rem}
+.shuttle-figure .btns {display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0}
+.shuttle-figure button {color:var(--ink);font:600 .9rem/1.35 var(--sans);border:1px solid var(--frame);border-radius:3px;background:var(--paper);padding:.53rem .74rem;cursor:pointer}
+.shuttle-figure button:hover, .shuttle-figure button[aria-pressed=true] {background:var(--sea);color:var(--paper)}
+.shuttle-figure :is(input,button):focus-visible {outline:2px solid var(--gold);outline-offset:3px}
+.shuttle-figure .readout {font:1rem/1.5 var(--sans);margin:.7rem 0 .3rem;min-height:3.1em}
+.shuttle-figure #bars {display:flex;align-items:end;gap:3px;height:7rem;margin:1rem 0;border-bottom:1px solid var(--frame)}
+.shuttle-figure #bars span {flex:1;background:var(--sea)}
+.shuttle-figure #bars .zero {background:var(--muted)}
+.shuttle-figure #bars .sel {background:var(--red);outline:1px solid var(--red);outline-offset:1px}
+.essay-body code {font:.9em Consolas,monospace;color:var(--blue)}
+@media (max-width:600px) {
+ .essay-body .shuttle-figure {padding:1rem .7rem}
+ .shuttle-figure .btns {gap:.38rem}
+ .shuttle-figure button {padding:.5rem .62rem}
+ .shuttle-figure #bars {gap:2px}
+ .shuttle-figure svg text {font-size:15px}
+ .shuttle-figure svg .tag {font-size:14px}
+ .shuttle-figure .readout {min-height:4.5em}
+}
+@media print {
+ .essay-body .shuttle-figure {break-inside:avoid}
+ .shuttle-figure :is(button,input) {display:none}
+}
