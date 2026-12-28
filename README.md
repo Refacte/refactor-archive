@@ -2,6 +2,10 @@
 
 Mathematical writing by Henry Shin at [refactor.press](https://refactor.press).
 
+## What the Examiners Remembered
+
+[What the Examiners Remembered](https://github.com/Refacte/refactor-archive/releases/tag/essay-what-the-examiners-remembered-d43b3d3194b7) follows the judges of Poincaré’s prize memoir through three accounts of stability and a calculation about a circular orbit. [Which Part of It Was Service?](https://github.com/Refacte/refactor-archive/releases/tag/essay-which-part-of-it-was-service-b2dc26bc310e) adds the two letters reported by Sobolev and the exceptional vectors in Krylov’s method. The [first edition](https://github.com/Refacte/refactor-archive/releases/tag/essay-which-part-of-it-was-service-c595ed068a11) and [previous complete collection](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v443-service-2026-12-28) remain available. [All 23 essays, PDFs and texts](snapshots/v444/README.md).
+
 ## Which Part of It Was Service?
 
 The new [essay on credit](https://refactor.press/essays/which-part-of-it-was-service) and its [documentary record](https://refactor.press/essays/which-part-of-it-was-service/evidence) accompany 21 revised essays. See [the checks](snapshots/v443/site/assets/essays/service/verification.zip) for two applications and the four-term progression counts. [Documentary essay](https://github.com/Refacte/refactor-archive/releases/tag/essay-which-part-of-it-was-service-c595ed068a11) · [Only a Proxy, seventh edition](https://github.com/Refacte/refactor-archive/releases/tag/essay-only-a-proxy-22a6caaedb05) · [The Thirty-Six, seventh edition](https://github.com/Refacte/refactor-archive/releases/tag/essay-the-thirty-six-ac462dc77b7b) · [Editions and history](https://refactor.press/editions) · [All 22 essays, PDFs and texts](snapshots/v443/README.md).
@@ -28,6 +32,7 @@ For *Only a Proxy*, choose the [fifth edition](https://github.com/Refacte/refact
 
 | Capture date in California | Release | Archived files |
 | --- | --- | --- |
+| December 28, 2026 | [Version 444](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v444-examiners-2026-12-28) | [Snapshot and viewer](snapshots/v444/) |
 | December 28, 2026 | [Version 443](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v443-service-2026-12-28) | [Snapshot and viewer](snapshots/v443/) |
 | December 28, 2026 | [Version 442](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v442-2026-12-28) | [Snapshot and viewer](snapshots/v442/) |
 | December 27, 2026 | [Version 436](https://github.com/Refacte/refactor-archive/releases/tag/refactor-v436-other-chair-2026-12-27) | [Snapshot and viewer](snapshots/v436/) |
