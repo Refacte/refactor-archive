@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Name Was Already There — Refactor</title><meta name="description" content="Three mathematicians receive four new credits for checking solutions. Count new name–problem pairs in the index and all four confirmations disappear."><meta name="refactor-page-path" content="/essays/the-name-was-already-there.html"><meta name="refactor-collection" content="refactor"><meta name="robots" content="index,follow"><meta name="theme-color" content="#08141b"><link rel="canonical" href="https://refactor.press/essays/the-name-was-already-there"><meta property="og:title" content="The Name Was Already There — Refactor"><meta property="og:description" content="Three mathematicians receive four new credits for checking solutions. Count new name–problem pairs in the index and all four confirmations disappear."><meta property="og:type" content="article"><meta property="og:url" content="https://refactor.press/essays/the-name-was-already-there"><meta property="og:image" content="https://refactor.press/assets/brand/refactor-social.png?v=8be7135d0d95"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Refactor — changing what becomes elementary"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://refactor.press/assets/brand/refactor-social.png?v=8be7135d0d95"><link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png?v=8be7135d0d95"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=8be7135d0d95"><link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png?v=8be7135d0d95"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/personal.css"><link rel="stylesheet" href="/assets/interests.css"><link rel="stylesheet" href="/assets/expositions.css"><link rel="stylesheet" href="/assets/math-typeset.css"><link rel="stylesheet" href="/assets/navy-metal.css"><link rel="stylesheet" href="/assets/calculi.css"><link rel="stylesheet" href="/assets/refactor.css"><script defer src="/assets/analytics.js" data-tensorgami-analytics="v1"></script></head><body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="masthead"><a class="brand" href="/" aria-label="Refactor home"><img class="brand-emblem" src="/assets/brand/refactor-mark.svg?v=8be7135d0d95" width="48" height="48" alt="Refactor monogram" fetchpriority="high">Refactor</a><nav class="nav" aria-label="Main navigation"><a href="/papers">Research</a><a href="/expositions">Mathematics</a><a href="/essays" aria-current="true">Essays</a><a href="/about">About</a></nav></header><main id="main">
+      <header class="page-heading essay-heading"><p class="eyebrow"><a href="/essays">Essays</a> / Research note · Group theory</p><h1>The Name Was Already There</h1><p class="essay-deck">How an index can lose a mathematician’s second contribution</p><p class="byline">Henry Shin · 10 min read · <time datetime="2026-12-27">December 27, 2026</time> · Revised <time datetime="2026-12-28">December 28, 2026</time></p><div class="text-links essay-download-actions" role="group" aria-label="Download editions of The Name Was Already There" data-essay-downloads="the-name-was-already-there"><span class="essay-download-label" aria-hidden="true">Download</span><a href="/assets/essays/the-name-was-already-there.7fc3e5bc501159a8.pdf" aria-label="Download PDF of The Name Was Already There">PDF</a><a href="/assets/essays/the-name-was-already-there.fb6b0694832df2bd.md" aria-label="Download text of The Name Was Already There (.md)">Text (.md)</a></div><nav class="edition-paths" aria-label="Key passages and editions"><a href="#compare-the-entries">Compare five problems</a><a href="#what-the-index-caught">Two errors in the index</a><a href="#reading-the-counts">Check the counts</a><a href="/assets/essays/notebook/continuing-credits.zip">Continuing credits (ZIP)</a><a href="/assets/essays/notebook/audit.zip">Original audit (ZIP)</a><a href="/editions#current-the-name-was-already-there">Archived files</a><a href="/editions#edition-the-name-was-already-there">Earlier files</a></nav></header>
+      <div class="essay-layout"><aside class="essay-sidebar"><nav aria-label="Essay contents"><h2>In this essay</h2><ol><li><a href="#an-experiment-you-can-do-with-the-book">An experiment you can do with the book</a></li><li><a href="#the-fifth-star">The fifth star</a></li><li><a href="#an-index-of-names">An index of names</a></li><li><a href="#change-the-dates">Change the dates</a></li><li><a href="#what-the-index-caught">What the index caught</a></li><li><a href="#what-to-put-beside-the-name">What to put beside the name</a></li><li><a href="#reading-the-counts">Reading the counts</a></li></ol></nav><a class="back-link" href="/essays">All essays</a></aside>
+        <div class="essay-main"><details class="mobile-contents"><summary>In this essay</summary><nav aria-label="Essay contents on small screens"><ol><li><a href="#an-experiment-you-can-do-with-the-book">An experiment you can do with the book</a></li><li><a href="#the-fifth-star">The fifth star</a></li><li><a href="#an-index-of-names">An index of names</a></li><li><a href="#change-the-dates">Change the dates</a></li><li><a href="#what-the-index-caught">What the index caught</a></li><li><a href="#what-to-put-beside-the-name">What to put beside the name</a></li><li><a href="#reading-the-counts">Reading the counts</a></li></ol></nav></details><article class="essay-body prose" aria-label="The Name Was Already There"><!-- source-sha256:cd7166fbdbc8a18bdd6a0567ec003f3253df012b0aefd81262a4f273dd987362 -->
+<p class="opening">On <a href="https://arxiv.org/pdf/1401.0300v51#page=120">page 120 of a book dated November 30</a>, V. S. Monakhov asks a question. A preprint by L. Sabatini offers an answer. The book prints the answer and tells us to regard the problem as open.</p>
+<p>Turn to <a href="https://arxiv.org/pdf/1401.0300v52#page=121">page 121 of the December 14 version</a>. Same question. Same printed answer. Same two names. Something has happened to Problem 17.91. Monakhov has acquired a second job.</p>
+<p>He is now also the person credited with confirming the solution.</p>
+<p>Go to the back of the book. Look for 17.91 under <a href="https://arxiv.org/pdf/1401.0300v51#page=312">Monakhov in November</a>, then <a href="https://arxiv.org/pdf/1401.0300v52#page=318">Monakhov in December</a>. Now try <a href="https://arxiv.org/pdf/1401.0300v51#page=315">Sabatini in November</a> and <a href="https://arxiv.org/pdf/1401.0300v52#page=321">Sabatini in December</a>.</p>
+<p>Whose entry acquired the number?</p>
+<h2 id="an-experiment-you-can-do-with-the-book">An experiment you can do with the book</h2>
+
+
+<p>The <em>Kourovka Notebook</em> collects problems in group theory. Its editors, E. I. Khukhro and V. D. Mazurov, distinguish between recording a proposed solution and accepting it. In their <a href="https://kourovkanotebookorg.wordpress.com/2026/12/14/december-2026-update-2-for-the-21st-edition/">instructions to readers</a>, a sharp (♯) marks an AI solution awaiting confirmation. Keep treating the problem as unsolved. By all means look into the argument. A reader could do considerable mathematics here without ever having to discover the answer printed on the page.</p>
+<p>Compare the <a href="https://kourovkanotebookorg.wordpress.com/2026/11/30/december-2026-update-for-the-21st-edition/">November 30</a> and <a href="https://kourovkanotebookorg.wordpress.com/2026/12/14/december-2026-update-2-for-the-21st-edition/">December 14</a> updates. Start with the numbered headings that carried a sharp. Find the ones that now carry a star alone. There are five. Read the explanations. In four, a person is newly credited with confirming the proposed solution.</p>
+<div class="table-scroll payoff-table" role="region" aria-label="Kourovka Notebook comparison" tabindex="0"><table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>November page</th>
+<th>December page</th>
+<th>Writers cited in both</th>
+<th>Newly credited with confirmation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>14.26</td>
+<td><a href="https://arxiv.org/pdf/1401.0300v51#page=78">78</a></td>
+<td><a href="https://arxiv.org/pdf/1401.0300v52#page=78">78</a></td>
+<td>M. Kinyon, J. Urban</td>
+<td>A. I. Budkin</td>
+</tr>
+<tr>
+<td>17.91</td>
+<td><a href="https://arxiv.org/pdf/1401.0300v51#page=120">120</a></td>
+<td><a href="https://arxiv.org/pdf/1401.0300v52#page=121">121</a></td>
+<td>L. Sabatini</td>
+<td>V. S. Monakhov</td>
+</tr>
+<tr>
+<td>19.56</td>
+<td><a href="https://arxiv.org/pdf/1401.0300v51#page=147">147</a></td>
+<td><a href="https://arxiv.org/pdf/1401.0300v52#page=151">151</a></td>
+<td>M. Kinyon, J. Urban</td>
+<td>V. S. Monakhov</td>
+</tr>
+<tr>
+<td>19.106</td>
+<td><a href="https://arxiv.org/pdf/1401.0300v51#page=154">154</a></td>
+<td><a href="https://arxiv.org/pdf/1401.0300v52#page=158">158</a></td>
+<td>B. G. Di Siena</td>
+<td>F. Wagner</td>
+</tr>
+</tbody></table></div>
+<p>In all four cases the person credited with confirmation had posed the question. That is an excellent way of getting your name into the book too early for the following calculation.</p>
+<p>For each problem, write down the names in the last two columns. For each name ask whether the problem number appears under it in the index. Do this twice. Keep only the additions.</p>
+<div class="table-scroll payoff-table" role="region" aria-label="Kourovka Notebook comparison" tabindex="0"><table>
+<thead>
+<tr>
+<th>What the December text tells us</th>
+<th align="right">Pairs in November</th>
+<th align="right">Pairs in December</th>
+<th align="right">New pairs</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Posed the problem and now also credited with confirmation</td>
+<td align="right">4</td>
+<td align="right">4</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Wrote a preprint cited in both versions</td>
+<td align="right">0</td>
+<td align="right">6</td>
+<td align="right">6</td>
+</tr>
+</tbody></table></div>
+<p>Count a name separately for each problem. Monakhov accounts for two pairs, as do Kinyon and Urban apiece. The range 19.56–58 includes 19.56. Compare <a href="https://arxiv.org/pdf/1401.0300v51#page=309">Kinyon in November</a> with <a href="https://arxiv.org/pdf/1401.0300v52#page=315">Kinyon in December</a> and <a href="https://arxiv.org/pdf/1401.0300v51#page=305">Di Siena in November</a> with <a href="https://arxiv.org/pdf/1401.0300v52#page=311">Di Siena in December</a>.</p>
+<p>Every one of the six additions points to somebody whose preprint was already cited in the body. Every one of the four new confirmations went to somebody whose name already had the number beside it.</p>
+<p>The editors took the trouble to name the checkers. I managed to lose all four acts of checking without misspelling a single name.</p>
+<h2 id="the-fifth-star">The fifth star</h2>
+
+
+<p><a href="https://arxiv.org/pdf/1401.0300v51#page=184">Problem 21.40 in November</a> carries two proposed AI solutions. In <a href="https://arxiv.org/pdf/1401.0300v52#page=190">December</a> the question has a star. Both proposals are still explicitly described as unverified.</p>
+<p>The December entry adds a reference to a preprint by Zhexin Jiang. The distinction is easy enough to understand. I can know the answer to your question without knowing whether either of the two arguments you sent me is correct.</p>
+<p>Try describing this episode as a human solution displacing two machine solutions. Jiang <a href="https://arxiv.org/pdf/2610.23373v1#page=1">cites both proposals</a>. He <a href="https://arxiv.org/pdf/2610.23373v1#page=13">dates the main mathematical work to July</a> and describes the help he received from AI, including a suggestion by Gemini in April for an example. The order in which papers enter a problem book is a poor calendar of discovery.</p>
+<p>A change of status belongs to the question. An endorsement belongs to a particular argument. A record of the help somebody supplied may concern a single example inside that argument.</p>
+<div class="index-compare" id="compare-the-entries"><p class="eyebrow">Look inside the two editions</p><p>Open a problem below. The first two links go to the question. The links beneath each name go to the index pages where you can check for its number.</p>
+<details name="entry" open><summary>Problem 17.91</summary><div class="case-links"><a href="https://arxiv.org/pdf/1401.0300v51#page=120">Nov 30 · p. 120 ♯</a><a href="https://arxiv.org/pdf/1401.0300v52#page=121">Dec 14 · p. 121 ∗</a></div>
+<div class="case-pair"><strong>V. S. Monakhov</strong><span>Proposer, then also checker</span>
+<a href="https://arxiv.org/pdf/1401.0300v51#page=312">Nov · p. 312<b>Listed</b></a>
+<a href="https://arxiv.org/pdf/1401.0300v52#page=318">Dec · p. 318<b>Listed</b></a>
+</div>
+<div class="case-pair"><strong>L. Sabatini</strong><span>Cited in both</span>
+<a href="https://arxiv.org/pdf/1401.0300v51#page=315">Nov · p. 315<b>Absent</b></a>
+<a href="https://arxiv.org/pdf/1401.0300v52#page=321">Dec · p. 321<b>Listed</b></a>
+</div>
+</details>
+<details name="entry"><summary>Problem 14.26</summary><div class="case-links"><a href="https://arxiv.org/pdf/1401.0300v51#page=78">Nov 30 · p. 78 ♯</a><a href="https://arxiv.org/pdf/1401.0300v52#page=78">Dec 14 · p. 78 ∗</a></div>
+<div class="case-pair"><strong>A. I. Budkin</strong><span>Proposer, then also checker</span>
+<a href="https://arxiv.org/pdf/1401.0300v51#page=304">Nov · p. 304<b>Listed</b></a>
+<a href="https://arxiv.org/pdf/1401.0300v52#page=310">Dec · p. 310<b>Listed</b></a>
+</div>
+<div class="case-pair"><strong>M. Kinyon</strong><span>Cited in both</span>
+<a href="https://arxiv.org/pdf/1401.0300v51#page=309">Nov · p. 309<b>Absent</b></a>
+<a href="https://arxiv.org/pdf/1401.0300v52#page=315">Dec · p. 315<b>Listed</b></a>
+</div>
+<div class="case-pair"><strong>J. Urban</strong><span>Cited in both</span>
+<a href="https://arxiv.org/pdf/1401.0300v51#page=319">Nov · p. 319<b>Absent</b></a>
+<a href="https://arxiv.org/pdf/1401.0300v52#page=325">Dec · p. 325<b>Listed</b></a>
+</div>
+</details>
+<details name="entry"><summary>Problem 19.56</summary><div class="case-links"><a href="https://arxiv.org/pdf/1401.0300v51#page=147">Nov 30 · p. 147 ♯</a><a href="https://arxiv.org/pdf/1401.0300v52#page=151">Dec 14 · p. 151 ∗</a></div>
+<div class="case-pair"><strong>V. S. Monakhov</strong><span>Proposer, then also checker</span>
+<a href="https://arxiv.org/pdf/1401.0300v51#page=312">Nov · p. 312<b>Listed</b></a>
+<a href="https://arxiv.org/pdf/1401.0300v52#page=318">Dec · p. 318<b>Listed</b></a>
+</div>
+<div class="case-pair"><strong>M. Kinyon</strong><span>Cited in both</span>
+<a href="https://arxiv.org/pdf/1401.0300v51#page=309">Nov · p. 309<b>Absent</b></a>
+<a href="https://arxiv.org/pdf/1401.0300v52#page=315">Dec · p. 315<b>Listed</b></a>
+</div>
+<div class="case-pair"><strong>J. Urban</strong><span>Cited in both</span>
+<a href="https://arxiv.org/pdf/1401.0300v51#page=319">Nov · p. 319<b>Absent</b></a>
+<a href="https://arxiv.org/pdf/1401.0300v52#page=325">Dec · p. 325<b>Listed</b></a>
+</div>
+</details>
+<details name="entry"><summary>Problem 19.106</summary><div class="case-links"><a href="https://arxiv.org/pdf/1401.0300v51#page=154">Nov 30 · p. 154 ♯</a><a href="https://arxiv.org/pdf/1401.0300v52#page=158">Dec 14 · p. 158 ∗</a></div>
+<div class="case-pair"><strong>F. Wagner</strong><span>Proposer, then also checker</span>
+<a href="https://arxiv.org/pdf/1401.0300v51#page=319">Nov · p. 319<b>Listed</b></a>
+<a href="https://arxiv.org/pdf/1401.0300v52#page=325">Dec · p. 325<b>Listed</b></a>
+</div>
+<div class="case-pair"><strong>B. G. Di Siena</strong><span>Cited in both</span>
+<a href="https://arxiv.org/pdf/1401.0300v51#page=305">Nov · p. 305<b>Absent</b></a>
+<a href="https://arxiv.org/pdf/1401.0300v52#page=311">Dec · p. 311<b>Listed</b></a>
+</div>
+</details>
+<details name="entry"><summary>Problem 21.40</summary><div class="case-links"><a href="https://arxiv.org/pdf/1401.0300v51#page=184">Nov 30 · p. 184 ♯</a><a href="https://arxiv.org/pdf/1401.0300v52#page=190">Dec 14 · p. 190 ∗</a></div>
+<p>Both proposed solutions still await verification. The new citation to Jiang concerns the answer to the question.</p>
+</details>
+</div>
+<h2 id="an-index-of-names">An index of names</h2>
+
+
+<p>Imagine that a perfectly accurate record answers three questions about every contribution. Who? On which problem? In what capacity?</p>
+<p>Write down the first two. Keep each pair once. For Monakhov, one entry now does the work of two.</p>
+<p>On the <a href="https://arxiv.org/pdf/1401.0300v52#page=308">very first page of the index</a>, under A. Abdollahi, <a href="https://arxiv.org/pdf/1401.0300v52#page=101">16.1</a> appears twice, once upright and once in italics. The book can print a number twice. My count can’t.</p>
+<p>This loss is unavoidable once we keep only distinct pairs. A record with both roles and a record with just the original role give exactly the same pair. No improvement in name matching, no increase in sample size and no more frequent inspection of these pairs will distinguish the two histories.</p>
+<p>There is a second operation here. The index needn’t include every citation as soon as it appears. Even a reader interested only in first appearances will get different dates from the body and the index. Those six additions measure a change in indexing. The new credit for checking is in the sentence.</p>
+<p>The <a href="https://arxiv.org/pdf/1401.0300v52#page=4">preface</a> describes an index of names. Nobody advertised it as a measure of mathematical labor. I have put it to this absurd use because a committee trying to find out what somebody did this year is in constant danger of asking for the things that acquired a new entry this year.</p>
+<h2 id="change-the-dates">Change the dates</h2>
+
+
+<p>There is a quick way to catch an overenthusiastic generalization.</p>
+<p>The December update also <a href="https://arxiv.org/pdf/1401.0300v52#page=54">names M. Linton</a> as having confirmed an answer to 11.63, a question of D. I. Moldavanskiĭ. Its <a href="https://arxiv.org/pdf/1401.0300v51#page=54">previous heading</a> had no sharp. Linton <a href="https://arxiv.org/pdf/1401.0300v52#page=317">acquires the number</a>. If we start with all numbers newly carrying confirmation language, we have five, of which four had the same proposer and checker.</p>
+<p>Now go back one update. Between <a href="https://arxiv.org/pdf/1401.0300v50#page=106">November 2</a> and <a href="https://arxiv.org/pdf/1401.0300v51#page=106">November 30</a> the one heading that went from a sharp to a star alone was 16.60. D. MacHale posed the question. T. Wilde confirmed the proposed answer. Compare <a href="https://arxiv.org/pdf/1401.0300v50#page=318">Wilde’s older entry</a> with <a href="https://arxiv.org/pdf/1401.0300v51#page=320">the new one</a>.</p>
+<p>It is particularly awkward that the procedure works here. One might test it on this case, pronounce it satisfactory, apply it to the next four and find nothing.</p>
+<p>Take <strong>all ten numbers</strong> that acquired explicit confirmation language across the two updates. <a href="https://arxiv.org/pdf/1401.0300v51#page=91">One of them</a> names three checkers. That gives twelve chances for a checker’s name to acquire a problem number. Five did. Seven already had it.</p>
+<div class="table-scroll payoff-table" role="region" aria-label="Kourovka Notebook comparison" tabindex="0"><table>
+<thead>
+<tr>
+<th>Update</th>
+<th>Number newly listed under the checker</th>
+<th>Number already listed under the checker</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>November 30</td>
+<td><a href="https://arxiv.org/pdf/1401.0300v51#page=91">15.42</a> for Kim, Lodha and de la Salle, <a href="https://arxiv.org/pdf/1401.0300v51#page=106">16.60</a> for Wilde</td>
+<td><a href="https://arxiv.org/pdf/1401.0300v51#page=132">18.62 and 18.63</a> for Mazurov, <a href="https://arxiv.org/pdf/1401.0300v51#page=132">18.65</a> for Malle</td>
+</tr>
+<tr>
+<td>December 14</td>
+<td><a href="https://arxiv.org/pdf/1401.0300v52#page=54">11.63</a> for Linton</td>
+<td>The four in the first table</td>
+</tr>
+</tbody></table></div>
+<p>Even the five successes are generous. On 15.42 the book also cites preprints by the three checkers. Try to tell from a new pair which activity put it there.</p>
+<p>And look at <a href="https://arxiv.org/pdf/1401.0300v50#page=132">18.65</a>. G. Malle’s name is up front with R. Guralnick’s, attached to the conjecture. In <a href="https://arxiv.org/pdf/1401.0300v51#page=132">the next edition</a> Malle is also credited with confirming its refutation. <a href="https://arxiv.org/pdf/1401.0300v50#page=310">Before</a> and <a href="https://arxiv.org/pdf/1401.0300v51#page=311">after</a>, his index entry says 18.65.</p>
+<p>Try to imagine two more different services to the same conjecture.</p>
+<h2 id="what-the-index-caught">What the index caught</h2>
+
+
+<p>I can now demonstrate a defect in my own more careful count. Look at numbers which already had a confirmation or verification in both editions. Compare the names following those words. Between November 2 and November 30 two attributions change. Between November 30 and December 14 I find no further change by this test.</p>
+<div class="table-scroll payoff-table" role="region" aria-label="Kourovka Notebook comparison" tabindex="0"><table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>November 2</th>
+<th>November 30</th>
+<th>December 14</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>12.20</td>
+<td><a href="https://arxiv.org/pdf/1401.0300v50#page=61">Kim and Lodha</a></td>
+<td><a href="https://arxiv.org/pdf/1401.0300v51#page=61">Both and de la Salle</a></td>
+<td><a href="https://arxiv.org/pdf/1401.0300v52#page=61">All three</a></td>
+</tr>
+<tr>
+<td>16.38</td>
+<td><a href="https://arxiv.org/pdf/1401.0300v50#page=104">B. Amberg</a></td>
+<td><a href="https://arxiv.org/pdf/1401.0300v51#page=104">M. De Falco</a></td>
+<td><a href="https://arxiv.org/pdf/1401.0300v52#page=105">M. De Falco</a></td>
+</tr>
+</tbody></table></div>
+<p>On 12.20 M. de la Salle joins S.-H. Kim and Y. Lodha. On 16.38 one printed name replaces another. The stars, the confirmation wording introducing the names and the number of clauses stand still. Go to D <a href="https://arxiv.org/pdf/1401.0300v50#page=304">before</a> and <a href="https://arxiv.org/pdf/1401.0300v51#page=305">after</a>. The index picks up both incoming names for these numbers. Compare Amberg’s entry <a href="https://arxiv.org/pdf/1401.0300v50#page=301">before</a> and <a href="https://arxiv.org/pdf/1401.0300v51#page=302">after</a>. The number disappears. The book doesn’t tell us why the attribution changed.</p>
+<p>On 17.91, from November 30 to December 14, the name stood still and the job changed. On 16.38, from November 2 to November 30, the job stood still and the name changed. Both times I am going by what the book says the mathematician did.</p>
+<p>Last time the index missed four things the sentences knew. This time the index knew two things my count of sentences missed. On one problem I could even have counted the mathematicians and missed the change of mathematician.</p>
+<p><a href="https://refactor.press/assets/essays/notebook/continuing-credits.zip">Here are the three editions compared</a>, with the <a href="https://refactor.press/assets/essays/notebook/continuing-credits.csv">two changes of attribution</a> set out separately.</p>
+<h2 id="what-to-put-beside-the-name">What to put beside the name</h2>
+
+
+<p>Keep the ordinary index. Add a line to the record of a proposal each time somebody establishes something about it. Identify the part of the problem, the version examined, the person, the act, the evidence and the date the record changed. If the examiner found a gap, what depended on it? If a replacement argument made the gap irrelevant, which argument?</p>
+<p>Even a box marked <em>checker</em> can be too small. On <a href="https://arxiv.org/pdf/1401.0300v52#page=183">21.5</a> F. Leinen is credited once for part (a) and again for part (b). A count of distinct people in each role on each problem will lose the second credit just as efficiently.</p>
+<p><a href="https://credit.niso.org/contributor-roles-defined/">CRediT</a> already gives validation a name of its own. Give each assertion a date, a version, the particular part examined and a place for an amendment. Otherwise the second examination of the same part by the same person can vanish inside a perfectly accurate statement of her role.</p>
+<p>The editors invite readers to find mistakes as well as to confirm solutions. Under the <a href="https://kourovkanotebookorg.wordpress.com/2026/12/14/december-2026-update-2-for-the-21st-edition/">announced convention</a> an erroneous proposal can disappear. The book of open problems may be improved by its disappearance. A record of the work of the person who found the mistake has an excellent reason to retain the event. These three snapshots do not establish that such a deletion occurred.</p>
+<p><a href="https://terrytao.wordpress.com/2026/10/06/changes-to-the-erdos-problems-web-site/">Thomas Bloom</a> made a different choice for the Erdős problems site. He announced that open and solved labels and the language of personal credit for future solutions would go, for humans and machines alike. Authorship would remain available in the linked sources. A scoreboard gives people an incentive to turn a question green. There is a considerable attraction to removing the scoreboard. There is still a reason to remember who found out why the light should stay red.</p>
+<p>Ask a colleague to check your proof. She has an objection. You work on it together. You send her the new version. She checks it. You invite her to look at another argument in the same paper. She does.</p>
+<p>By the end of the year your department may have become quite dependent on a mathematician who has made the elementary professional mistake of helping you twice.</p>
+<h2 id="reading-the-counts">Reading the counts</h2>
+
+
+<p>The <a href="https://arxiv.org/abs/1401.0300">version history</a> fixes the three texts. Each has the same 1,307 numbered headings in the main register before the archive of older solved problems. Each row below counts distinct problem numbers. The categories overlap.</p>
+<div class="table-scroll payoff-table" role="region" aria-label="Kourovka Notebook comparison" tabindex="0"><table>
+<thead>
+<tr>
+<th>What was counted</th>
+<th align="right">Nov 2 · v50</th>
+<th align="right">Nov 30 · v51</th>
+<th align="right">Dec 14 · v52</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Headings carrying ♯, including mixed headings</td>
+<td align="right">38</td>
+<td align="right">49</td>
+<td align="right">58</td>
+</tr>
+<tr>
+<td>Numbers with ♯ on the heading or a question subpart</td>
+<td align="right">39</td>
+<td align="right">50</td>
+<td align="right">59</td>
+</tr>
+<tr>
+<td>Numbers with explicit unverified AI solution wording</td>
+<td align="right">49</td>
+<td align="right">60</td>
+<td align="right">70</td>
+</tr>
+<tr>
+<td>Numbers with explicit named AI confirmation or verification wording</td>
+<td align="right">78</td>
+<td align="right">83</td>
+<td align="right">88</td>
+</tr>
+<tr>
+<td>Numbers with both kinds of wording</td>
+<td align="right">6</td>
+<td align="right">6</td>
+<td align="right">6</td>
+</tr>
+</tbody></table></div>
+<p><a href="https://www.secsig.org/research-library/mathematics/scottish-book-kourovka/">SecSIG’s earlier discussion</a> explains the November convention. Its 79 confirmation phrases in v50 correspond to 78 distinct numbers because <a href="https://arxiv.org/pdf/1401.0300v50#page=178">21.5</a> carries two. Watch for <a href="https://arxiv.org/pdf/1401.0300v52#page=30">8.54(b)</a>, a <a href="https://arxiv.org/pdf/1401.0300v52#page=124">mixed heading at 17.112</a>, and sharp signs beside the answers on <a href="https://arxiv.org/pdf/1401.0300v52#page=107">16.60</a> and <a href="https://arxiv.org/pdf/1401.0300v52#page=151">19.56</a> despite starred headings and explicit confirmation wording.</p>
+<p>The wider comparison selects numbers that gained the wording between adjacent versions. An additional name on a number that already carried the wording would fall outside this test. Count each person once per number, including when the index lists <a href="https://arxiv.org/pdf/1401.0300v51#page=305">de la Salle under D</a> and <a href="https://arxiv.org/pdf/1401.0300v51#page=315">again under S</a>. The dates belong to the records. We can watch the status change, the first printed confirmation arrive or the name beside a standing confirmation change. None of these tests judges the correctness of a solution or estimates private effort, the prevalence of checking or the effect on a career.</p>
+<p><a href="https://refactor.press/assets/essays/notebook/audit.zip">Download the audit</a> with the two scripts, source checksums, instructions and tables. The <a href="https://refactor.press/assets/essays/notebook/confirmation-extension.csv">twelve checker–problem pairs</a> and the <a href="https://refactor.press/assets/essays/notebook/kourovka-pairs.csv">index comparison for the four cases</a> are also available separately.</p>
+<p>The <a href="https://refactor.press/assets/essays/notebook/continuing-credits.zip">extended audit</a> includes the original audit, a third script and a <a href="https://refactor.press/assets/essays/notebook/continuing-credits.csv">separate table of changed attributions</a>. It compares 78 continuing numbers in the first interval and 83 in the second. The original ten newly labelled numbers and twelve pairs stand. This test asks a different question.</p>
+</article>
+          <section class="essay-related" aria-label="Related essays"><h2>Related essays</h2><div><h3><a href="/essays/mathematical-life-in-the-age-of-ai">Mathematical Life in the Age of AI</a></h3><p>How much can we learn from the record of who did what?</p></div><div><h3><a href="/essays/when-a-description-becomes-a-verdict">When a Description Becomes a Verdict</a></h3><p>Which questions become impossible to answer from an accurate description?</p></div><div><h3><a href="/essays/only-a-proxy">Only a Proxy</a></h3><p>What kinds of work become visible when a mathematician applies for a job?</p></div></section>
+          <footer class="essay-end"><p>Henry Shin</p><p><a href="/about">About the author</a> · <a href="mailto:hkshin@gmail.com">Correspondence</a></p><div class="text-links essay-download-actions" role="group" aria-label="Download editions of The Name Was Already There" data-essay-downloads="the-name-was-already-there"><span class="essay-download-label" aria-hidden="true">Download</span><a href="/assets/essays/the-name-was-already-there.7fc3e5bc501159a8.pdf" aria-label="Download PDF of The Name Was Already There">PDF</a><a href="/assets/essays/the-name-was-already-there.fb6b0694832df2bd.md" aria-label="Download text of The Name Was Already There (.md)">Text (.md)</a></div><a class="back-link" href="/essays">Back to essays</a></footer>
+        </div>
+      </div></main><footer class="footer"><p>© 2026 Henry Shin · Refactor</p><div><a href="/papers">Research</a><a href="/expositions">Mathematics</a><a href="/essays">Essays</a><a href="/refactor">The approach</a><a href="/archive">Tensorgami archive</a><a href="/editions">Editions and archives</a><a href="/about#dated-snapshot">Snapshot verification</a><a href="/site-map">Site map</a><a href="/interests">Interests</a><a href="mailto:hkshin@gmail.com">Email</a><a href="/privacy">Privacy</a><a href="/license">Reuse</a></div></footer></div><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a7152e1cfd50f472',t:'MTc5ODUwOTMwMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a7152e1cfd50f472',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>

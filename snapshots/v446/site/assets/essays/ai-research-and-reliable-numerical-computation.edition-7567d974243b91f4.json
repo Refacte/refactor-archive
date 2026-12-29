@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "revision": "e8d022650d5f",
+  "label": "Text revision e8d022650d5f",
+  "source_sha256": "e8d022650d5f88a1d842521cf2a7d2ea87de47b6914d702de2f9ca25ec03bb09",
+  "renderer_sha256": "0722bfb27bb9ece2b94df91223208ae4d4fbba2de2f983728125fba694870b50",
+  "html_sha256": "a9304c34afd9fcec2cb45e49f5b35d40ec5ad631de7aad36253e372766c675f7",
+  "reading_context_sha256": "c525963315dd10ffa52923dfca7bb2ce94789ba9174b63f3761713d4654e7ae1",
+  "title": "Abstraction is no refuge from AI",
+  "artifacts": {
+    "pdf": {
+      "path": "/assets/essays/ai-research-and-reliable-numerical-computation.4970f5304843f2d9.pdf",
+      "sha256": "4970f5304843f2d9c4a0b24d2db5e0742c727bc465d75d1e8854b31bc15c1e63",
+      "bytes": 514157,
+      "alias": "/assets/essays/ai-research-and-reliable-numerical-computation.pdf"
+    },
+    "txt": {
+      "path": "/assets/essays/ai-research-and-reliable-numerical-computation.b760d40735164cbf.txt",
+      "sha256": "b760d40735164cbf6cb576bbca4ca35a2cb275fb9612a1530215be556e7c32fd",
+      "bytes": 279957,
+      "alias": "/assets/essays/ai-research-and-reliable-numerical-computation.txt"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+﻿version,problem,name,body_role,indexed_for_this_problem,index_page,index_link
+51,14.26,A. I. Budkin,proposer,yes,304,https://arxiv.org/pdf/1401.0300v51#page=304
+51,14.26,M. Kinyon,cited preprint writer,no,309,https://arxiv.org/pdf/1401.0300v51#page=309
+51,14.26,J. Urban,cited preprint writer,no,319,https://arxiv.org/pdf/1401.0300v51#page=319
+51,17.91,V. S. Monakhov,proposer,yes,312,https://arxiv.org/pdf/1401.0300v51#page=312
+51,17.91,L. Sabatini,cited preprint writer,no,315,https://arxiv.org/pdf/1401.0300v51#page=315
+51,19.56,V. S. Monakhov,proposer,yes,312,https://arxiv.org/pdf/1401.0300v51#page=312
+51,19.56,M. Kinyon,cited preprint writer,no,309,https://arxiv.org/pdf/1401.0300v51#page=309
+51,19.56,J. Urban,cited preprint writer,no,319,https://arxiv.org/pdf/1401.0300v51#page=319
+51,19.106,F. Wagner,proposer,yes,319,https://arxiv.org/pdf/1401.0300v51#page=319
+51,19.106,B. G. Di Siena,cited preprint writer,no,305,https://arxiv.org/pdf/1401.0300v51#page=305
+52,14.26,A. I. Budkin,proposer and confirmer,yes,310,https://arxiv.org/pdf/1401.0300v52#page=310
+52,14.26,M. Kinyon,cited preprint writer,yes,315,https://arxiv.org/pdf/1401.0300v52#page=315
+52,14.26,J. Urban,cited preprint writer,yes,325,https://arxiv.org/pdf/1401.0300v52#page=325
+52,17.91,V. S. Monakhov,proposer and confirmer,yes,318,https://arxiv.org/pdf/1401.0300v52#page=318
+52,17.91,L. Sabatini,cited preprint writer,yes,321,https://arxiv.org/pdf/1401.0300v52#page=321
+52,19.56,V. S. Monakhov,proposer and confirmer,yes,318,https://arxiv.org/pdf/1401.0300v52#page=318
+52,19.56,M. Kinyon,cited preprint writer,yes,315,https://arxiv.org/pdf/1401.0300v52#page=315
+52,19.56,J. Urban,cited preprint writer,yes,325,https://arxiv.org/pdf/1401.0300v52#page=325
+52,19.106,F. Wagner,proposer and confirmer,yes,325,https://arxiv.org/pdf/1401.0300v52#page=325
+52,19.106,B. G. Di Siena,cited preprint writer,yes,311,https://arxiv.org/pdf/1401.0300v52#page=311
